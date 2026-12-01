@@ -1373,5 +1373,24 @@
   "format": "carousel",
   "bank": "news",
   "motion": "2D مرسوم بـ HTML/CSS"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "آيفون iOS 27: Background Security Improvements — إصلاحات أمنية بين التحديثات (افحص المفتاح)",
+  "metaphor": "المفتاح الأخضر: سطر إعدادات آيفون مرسوم بمفتاح شغّال فوق صورة قفل معدني",
+  "cover_bg": "#FFFFFF إلى #B7D1FF (أبيض مزرق فاتح)",
+  "display_font": "Tajawal 900",
+  "cover_layout": "عنوان أعلى بسطرين (الثاني أزرق)، صورة القفل مائلة يميناً وفوقها بطاقة إعدادات مائلة يساراً، شارة داكنة أسفل",
+  "photos": [
+   "unsplash: 1614064641938-3bbee52942c7 (قفل معدني على لوحة مفاتيح بإضاءة حمراء وخضراء)",
+   "avatar.png"
+  ],
+  "real_assets": [
+   "صورة قفل حقيقية",
+   "صورة علي"
+  ],
+  "format": "carousel",
+  "bank": "news",
+  "motion": "2D مرسوم بـ HTML/CSS"
  }
 ]
