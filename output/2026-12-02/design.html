@@ -1,0 +1,140 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>:root{--ink:#0E1726;--org:#FF7A3D;--orgd:#D9531A;--sky:#5EC8FF;--bg:#F4F8FC;--mu:#56657D;--gr:#1EAA6B;--red:#E5484D;--yel:#FFC933}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;font-family:'IBM Plex Sans Arabic',sans-serif;-webkit-font-smoothing:antialiased}
+.slide{width:1080px;height:1920px;position:relative;overflow:hidden;direction:rtl;color:var(--ink);background:radial-gradient(90% 50% at 50% 40%,#FFFFFF 0%,var(--bg) 62%,#DCE8F5 100%)}
+.en{font-family:'Space Grotesk';direction:ltr;unicode-bidi:isolate;font-weight:700}
+.tag{position:absolute;top:252px;right:80px;padding:8px 28px 12px;border-radius:40px;background:var(--ink);color:#fff;font:700 30px 'IBM Plex Sans Arabic';z-index:3}
+.pg{position:absolute;top:262px;left:80px;font:700 30px 'Space Grotesk';color:var(--mu);direction:ltr;z-index:3}
+h2{position:absolute;top:330px;right:80px;left:80px;font:800 112px/1.2 'Almarai',sans-serif;z-index:2}
+h2 em{font-style:normal;color:var(--orgd)}
+.vis{position:absolute;top:600px;left:80px;right:80px;height:480px;display:flex;align-items:center;justify-content:center}
+.txt{position:absolute;top:1105px;left:80px;right:80px;height:290px;display:flex;flex-direction:column;justify-content:center;gap:14px}
+.big{font:800 44px/1.4 'IBM Plex Sans Arabic';text-align:center}
+.big b{color:var(--orgd)}
+.sm{font:600 30px/1.45 'IBM Plex Sans Arabic';text-align:center;color:var(--mu)}
+.row{display:flex;align-items:center;gap:20px;background:#fff;border-radius:24px;padding:12px 24px 16px;box-shadow:0 10px 24px rgba(14,23,38,.1);font:700 34px/1.35 'IBM Plex Sans Arabic'}
+.row .n{flex:none;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;background:var(--org);color:#fff;font:800 32px 'Space Grotesk'}
+.row b{color:var(--orgd)}
+.lbl{font:600 26px 'IBM Plex Sans Arabic';color:var(--mu);text-align:center;margin-top:8px}
+/* setting cards */
+.set{background:#fff;border-radius:30px;box-shadow:0 24px 46px rgba(14,23,38,.28);padding:22px 28px;display:flex;align-items:center;gap:22px;direction:rtl;width:100%}
+.set .ic{flex:none;width:84px;height:84px;border-radius:22px;background:var(--ink);display:grid;place-items:center;font:900 40px 'Space Grotesk';color:var(--sky)}
+.set .t{font:800 36px/1.3 'IBM Plex Sans Arabic'}
+.set .t small{display:block;font:600 27px 'IBM Plex Sans Arabic';color:var(--mu)}
+.set .tg{margin-right:auto;margin-left:0;width:104px;height:62px;border-radius:32px;background:var(--gr);position:relative;flex:none}
+.set .tg::after{content:"";position:absolute;top:5px;left:5px;width:52px;height:52px;border-radius:50%;background:#fff}
+/* 1 */
+.s1{background:var(--ink);color:#fff}
+.s1 .bgp{position:absolute;inset:0;background:url(assets/wing.jpg) 70% 40%/cover;opacity:.6}
+.s1 .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,23,38,.95) 0%,rgba(14,23,38,.4) 50%,rgba(14,23,38,.92) 100%)}
+.s1 .tag{background:var(--org);color:#fff}
+.s1 .pg{color:#B7C6DA}
+.s1 h1{position:absolute;top:330px;right:80px;left:40px;font:800 112px/1.15 'Almarai',sans-serif}
+.s1 h1 em{font-style:normal;color:var(--org)}
+.s1 .stage{position:absolute;top:770px;left:80px;right:80px;display:flex;flex-direction:column;gap:26px}
+.s1 .set{box-shadow:0 20px 40px rgba(0,0,0,.45)}
+.s1 .chip{position:absolute;top:1322px;left:0;right:0;text-align:center}
+.s1 .chip span{display:inline-block;padding:6px 36px 14px;border-radius:30px;background:#fff;color:var(--ink);font:800 40px 'IBM Plex Sans Arabic'}
+.s1 .swipe{position:absolute;top:1404px;left:80px;padding:8px 24px 12px;border-radius:30px;background:var(--org);font:800 34px/1 'IBM Plex Sans Arabic';color:#fff}
+.s1 .hbar{position:absolute;top:1404px;right:80px;display:flex;gap:26px;align-items:center;padding:12px 28px;border-radius:14px;background:#fff;color:var(--ink);font:700 28px 'IBM Plex Sans Arabic'}
+/* 2 */
+.s2 .vis{gap:30px;justify-content:space-between}
+.s2 .ph{width:520px;height:430px;border-radius:32px;overflow:hidden;box-shadow:0 20px 40px rgba(14,23,38,.3)}
+.s2 .ph img{width:100%;height:100%;object-fit:cover;object-position:60% 50%}
+.s2 .ques{flex:1;text-align:center;display:flex;flex-direction:column;gap:12px;align-items:center}
+.s2 .ques .x{font:800 130px/1 'Almarai';color:var(--org)}
+.s2 .ques .w{font:800 40px/1.35 'IBM Plex Sans Arabic'}
+/* 3,4 compare */
+.s3 .vis,.s4 .vis{gap:24px;align-items:stretch;padding:8px 0}
+.cmp{flex:1;border-radius:28px;padding:20px 22px 24px;display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center;text-align:center;box-shadow:0 16px 30px rgba(14,23,38,.16);background:#fff}
+.cmp.no{border:6px solid var(--red)}.cmp.ok{border:6px solid var(--gr)}
+.cmp .st{align-self:flex-start;color:#fff;font:800 32px 'IBM Plex Sans Arabic';padding:2px 22px 8px;border-radius:20px}
+.cmp.no .st{background:var(--red)}.cmp.ok .st{background:var(--gr)}
+.cmp .ico{font-size:88px;line-height:1}
+.cmp .d{font:800 38px/1.4 'IBM Plex Sans Arabic'}
+.cmp .d small{display:block;font:600 28px 'IBM Plex Sans Arabic';color:var(--mu)}
+/* 5 */
+.pc{width:100%;background:var(--ink);color:#fff;border-radius:34px;padding:30px 36px 36px;box-shadow:0 22px 40px rgba(14,23,38,.3)}
+.pc .lab{display:inline-block;background:var(--yel);color:var(--ink);padding:4px 26px 10px;border-radius:24px;font:800 34px 'IBM Plex Sans Arabic';margin-bottom:18px}
+.pc .stp{display:flex;flex-direction:column;gap:12px;direction:ltr}
+.pc .stp div{font:700 38px/1.35 'Space Grotesk';display:flex;gap:16px;align-items:center}
+.pc .stp b{flex:none;width:50px;height:50px;border-radius:50%;background:var(--org);color:#fff;display:grid;place-items:center;font:800 28px 'Space Grotesk'}
+.pc .stp div:last-child{color:var(--yel)}
+/* 6 */
+.s6 .list{position:absolute;top:610px;left:80px;right:80px;display:flex;flex-direction:column;gap:22px}
+.s6 .ck{display:flex;align-items:center;gap:26px;background:#fff;border-radius:28px;padding:24px 30px 28px;box-shadow:0 12px 26px rgba(14,23,38,.1);font:800 40px/1.3 'IBM Plex Sans Arabic'}
+.s6 .ck i{flex:none;width:76px;height:76px;border-radius:20px;background:var(--org);display:grid;place-items:center;font:900 48px 'Space Grotesk';color:#fff;font-style:normal}
+.s6 .ck.m i{background:var(--yel);color:var(--ink)}
+.s6 .save{position:absolute;top:1300px;left:80px;right:80px;text-align:center;font:800 36px 'IBM Plex Sans Arabic';color:var(--orgd)}
+/* 7 */
+.s7{background:linear-gradient(180deg,#0E1726 0%,#1B2E4D 62%,#FF7A3D 100%);color:#fff}
+.s7 .tag{background:var(--org);color:#fff}
+.s7 .pg{color:#B7C6DA}
+.s7 h2{text-align:center;color:#fff}
+.s7 h2 em{color:var(--yel)}
+.s7 .ring{position:absolute;top:640px;left:50%;width:400px;height:400px;margin-left:-200px;border-radius:50%;background:var(--yel);box-shadow:0 0 0 16px rgba(255,201,51,.25),0 0 80px rgba(255,201,51,.3)}
+.s7 .face{position:absolute;top:14px;left:14px;width:372px;height:372px;border-radius:50%;overflow:hidden;background:var(--ink)}
+.s7 .face img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.s7 .nm{position:absolute;top:1075px;left:0;right:0;text-align:center;font:800 92px/1.15 'Almarai',sans-serif}
+.s7 .ds{position:absolute;top:1205px;left:0;right:0;text-align:center;font:700 34px 'IBM Plex Sans Arabic';color:#DCE6F4}
+.s7 .ask{position:absolute;top:1265px;left:60px;right:60px;text-align:center;font:800 40px/1.4 'IBM Plex Sans Arabic';color:var(--yel)}
+.s7 .soc{position:absolute;top:1340px;left:0;right:0;display:flex;justify-content:center}
+.s7 .soc>div{display:flex;gap:26px;align-items:center;padding:12px 30px;border-radius:14px;background:#fff;color:var(--ink);font:700 30px 'IBM Plex Sans Arabic'}
+.s1 .set{color:var(--ink)}
+.s1 .set .ic{font-size:30px;white-space:nowrap}
+.set .ic.w{font-size:28px}
+.pc{padding:40px 40px 46px}
+.pc .stp{gap:22px}
+.pc .stp div{font-size:46px}
+.pc .stp b{width:62px;height:62px;font-size:34px}
+.pc .lab{font-size:38px;margin-bottom:26px}
+</style></head><body><section class="slide s1"><div class="tag">أندرويد 17 · الحماية المتقدمة</div>
+<div class="bgp"></div><div class="shade"></div>
+<h1>شاحن المطار<br><em>وواي فاي المقهى؟</em></h1>
+<div class="stage">
+<div class="set"><div class="ic en">USB</div><div class="t">حماية USB<small>الشاشة لازم تكون مفتوحة</small></div><div class="tg"></div></div>
+<div class="set"><div class="ic en">Wi-Fi</div><div class="t">لا اتصال تلقائي<small>بالشبكات المفتوحة</small></div><div class="tg"></div></div></div>
+<div class="chip"><span>جديد في تحديث أندرويد 17</span></div>
+<div class="swipe">اسحب ←</div><div class="hbar">{{HANDLES}}</div></section><section class="slide s2"><div class="tag">أندرويد 17 · الحماية المتقدمة</div><div class="pg">2/7</div>
+<h2>وش الجديد<br><em>في أندرويد؟</em></h2>
+<div class="vis"><div class="ph"><img src="assets/wing.jpg" alt=""></div>
+ <div class="ques"><div class="x">؟</div><div class="w">خيارات «الخبراء»<br>للحماية المتقدمة</div></div></div>
+<div class="txt">
+ <div class="row"><span class="n">1</span><span>تفعيل <b>اختياري</b> لكل خيار</span></div>
+ <div class="row"><span class="n">2</span><span>حماية <b>USB</b> للجوال المقفول</span></div>
+ <div class="row"><span class="n">3</span><span>منع الاتصال <b>التلقائي</b> بالواي فاي المفتوح</span></div>
+</div></section><section class="slide s3"><div class="tag">أندرويد 17 · الحماية المتقدمة</div><div class="pg">3/7</div>
+<h2>مثال: شاحن<br><em>في المطار</em></h2>
+<div class="vis"><div class="cmp no"><span class="st">بدونها</span><div class="ico">🔌</div><div class="d">توصّل جوالك بأي منفذ<small>والاتصال ممكن يبدأ</small></div></div>
+<div class="cmp ok"><span class="st">معها</span><div class="ico">🔒</div><div class="d">ما يبدأ اتصال USB<small>إلا بعد فتح الشاشة</small></div></div></div>
+<div class="txt">
+ <div class="big">الشحن <b>نعم</b> والاتصال <b>لا</b></div>
+ <div class="sm">مثال توضيحي لفكرة الميزة</div>
+</div></section><section class="slide s4"><div class="tag">أندرويد 17 · الحماية المتقدمة</div><div class="pg">4/7</div>
+<h2>مثال: واي فاي<br><em>في المقهى</em></h2>
+<div class="vis"><div class="cmp no"><span class="st">بدونها</span><div class="ico">📶</div><div class="d">جوالك يتصل لحاله<small>بشبكة بدون كلمة سر</small></div></div>
+<div class="cmp ok"><span class="st">معها</span><div class="ico">✋</div><div class="d">أنت اللي تقرر<small>متى تتصل</small></div></div></div>
+<div class="txt">
+ <div class="big">لا اتصال <b>بدون علمك</b></div>
+ <div class="sm">مثال توضيحي لفكرة الميزة</div>
+</div></section><section class="slide s5"><div class="tag">أندرويد 17 · الحماية المتقدمة</div><div class="pg">5/7</div>
+<h2>وين<br><em>أفعّلها؟</em></h2>
+<div class="vis"><div class="pc"><span class="lab">قلها كذا</span>
+<div class="stp"><div><b>1</b>Settings</div><div><b>2</b>Security &amp; privacy</div><div><b>3</b>Advanced Protection</div><div><b>4</b>Expert features ✓</div></div></div></div>
+<div class="txt">
+ <div class="big">تحتاج أندرويد <b>16 أو أحدث</b></div>
+ <div class="sm">المسار من تقارير، وأسماء الخيارات قد تختلف</div>
+</div></section><section class="slide s6"><div class="tag">أندرويد 17 · الحماية المتقدمة</div><div class="pg">6/7</div>
+<h2>احفظ<br><em>قبل السفر</em></h2>
+<div class="list">
+ <div class="ck"><i>✓</i>فعّل حماية USB</div>
+ <div class="ck"><i>✓</i>أوقف الاتصال بالواي فاي المفتوح</div>
+ <div class="ck m"><i>3</i>تقدر توقفها 3 ساعات مؤقتاً</div>
+ <div class="ck m"><i>!</i>يصل تدريجياً وبكسل أولاً</div>
+</div>
+<div class="save">اضغط حفظ 🔖 وأرسلها لمن يسافر</div></section><section class="slide s7" data-handles="off"><div class="tag">أندرويد 17 · الحماية المتقدمة</div><div class="pg">7/7</div>
+<h2>جوالك<br><em>أول من يتحصّن</em></h2>
+<div class="ring"><div class="face"><img src="{{AVATAR}}" alt=""></div></div>
+<div class="nm">علي التميمي</div><div class="ds">كل يوم جديد التقنية يوصلك</div>
+<div class="ask">وين أكثر مكان توصل جوالك فيه؟ 👇</div>
+<div class="soc"><div>{{HANDLES}}</div></div></section></body></html>
