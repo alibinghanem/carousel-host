@@ -1430,5 +1430,26 @@
     "format": "carousel",
     "bank": "news",
     "motion": "2D مرسوم بـ HTML/CSS"
+  },
+  {
+    "date": "2026-12-04",
+    "topic": "Claude على ساعة آبل: محادثة صوتية من المعصم (نزل 1 ديسمبر 2026)",
+    "metaphor": "ساعة آبل مائلة بشارة شعار Claude على خلفية كريمية دافئة",
+    "cover_bg": "#F7EFE4 إلى #F0DFC9 (كريمي دافئ)",
+    "display_font": "El Messiri 700",
+    "cover_layout": "عنوان أعلى بسطرين (Claude بلون طيني)، صورة ساعة مائلة داخل بطاقة وشارة الشعار، شارة داكنة أسفل",
+    "photos": [
+      "unsplash: 1546868871-7041f2a55e12 (ساعة على أبيض)",
+      "unsplash: 1434493789847-2f02dc6ca35d (ساعة على معصم)",
+      "avatar.png"
+    ],
+    "real_assets": [
+      "شعار Claude الرسمي",
+      "صورتا ساعة حقيقيتان",
+      "صورة علي"
+    ],
+    "format": "carousel",
+    "bank": "news",
+    "motion": "2D مرسوم بـ HTML/CSS"
   }
 ]
