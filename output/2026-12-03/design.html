@@ -1,0 +1,142 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>:root{--ink:#10231D;--gr:#0C3B2E;--gr2:#17604A;--gold:#E3B85C;--gold2:#B7862A;--bg:#F6F1E4;--mu:#58665F;--red:#D64545;--ok:#1E9E6A}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;font-family:'IBM Plex Sans Arabic',sans-serif}
+.slide{width:1080px;height:1920px;position:relative;overflow:hidden;direction:rtl;color:var(--ink);background:radial-gradient(90% 50% at 50% 40%,#FFFFFF 0%,var(--bg) 62%,#E7DFC8 100%)}
+.en{font-family:'Space Grotesk';direction:ltr;unicode-bidi:isolate;font-weight:700}
+.tag{position:absolute;top:252px;right:80px;padding:8px 28px 12px;border-radius:40px;background:var(--gr);color:#fff;font:700 30px 'IBM Plex Sans Arabic';z-index:3}
+.pg{position:absolute;top:262px;left:80px;font:700 30px 'Space Grotesk';color:var(--mu);direction:ltr;z-index:3}
+h2{position:absolute;top:330px;right:80px;left:80px;font:800 112px/1.2 'Changa',sans-serif;z-index:2}
+h2 em{font-style:normal;color:var(--gold2)}
+.vis{position:absolute;top:600px;left:80px;right:80px;height:480px;display:flex;align-items:center;justify-content:center;gap:22px}
+.txt{position:absolute;top:1105px;left:80px;right:80px;height:290px;display:flex;flex-direction:column;justify-content:center;gap:14px}
+.big{font:800 46px/1.4 'IBM Plex Sans Arabic';text-align:center}
+.big b{color:var(--gold2)}
+.sm{font:600 30px/1.45 'IBM Plex Sans Arabic';text-align:center;color:var(--mu)}
+.row{display:flex;align-items:center;gap:20px;background:#fff;border-radius:24px;padding:12px 24px 16px;box-shadow:0 10px 24px rgba(16,35,29,.12);font:700 34px/1.35 'IBM Plex Sans Arabic'}
+.row .n{flex:none;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;background:var(--gr);color:#fff;font:800 32px 'Space Grotesk'}
+.row b{color:var(--gold2)}
+/* tiles */
+.tile{flex:1;height:420px;border-radius:32px;background:#fff;box-shadow:0 18px 36px rgba(16,35,29,.18);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center;border:5px solid var(--gold)}
+.tile .ico{font-size:120px;line-height:1}
+.tile .t{font:800 40px/1.3 'IBM Plex Sans Arabic'}
+.arr{font:900 60px 'Space Grotesk';color:var(--gold2);flex:none}
+/* id card */
+.idc{width:100%;border-radius:36px;background:linear-gradient(135deg,#FFFFFF,#EFE8D2);box-shadow:0 26px 50px rgba(0,0,0,.45);overflow:hidden;color:var(--ink)}
+.idc .hd{background:var(--gr);color:#fff;font:800 34px 'IBM Plex Sans Arabic';padding:10px 34px 16px;display:flex;justify-content:space-between}
+.idc .bd{display:flex;gap:34px;align-items:center;padding:30px 34px 34px}
+.sil{flex:none;width:230px;height:290px;border-radius:24px;background:#CDD8D2;position:relative;overflow:hidden}
+.sil::before{content:"";position:absolute;left:50%;top:48px;width:112px;height:112px;margin-left:-56px;border-radius:50%;background:#8EA59A}
+.sil::after{content:"";position:absolute;left:50%;top:150px;width:210px;height:200px;margin-left:-105px;border-radius:50%;background:#8EA59A}
+.lines{flex:1;display:flex;flex-direction:column;gap:22px}
+.lines i{display:block;height:26px;border-radius:13px;background:#D2CDB9}
+.lines i:nth-child(2){width:80%}.lines i:nth-child(3){width:60%}
+.pill{position:absolute;padding:8px 28px 14px;border-radius:40px;background:var(--ok);color:#fff;font:800 40px 'IBM Plex Sans Arabic';box-shadow:0 10px 24px rgba(0,0,0,.3)}
+/* 1 */
+.s1{background:var(--gr);color:#fff}
+.s1 .bgp{position:absolute;inset:0;background:url(assets/phone.jpg) 40% 50%/cover;opacity:.35}
+.s1 .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,59,46,.96) 0%,rgba(12,59,46,.55) 55%,rgba(12,59,46,.95) 100%)}
+.s1 .tag{background:var(--gold);color:var(--ink)}
+.s1 .pg{color:#BFD6CC}
+.s1 h1{position:absolute;top:330px;right:80px;left:40px;font:800 112px/1.15 'Changa',sans-serif}
+.s1 h1 em{font-style:normal;color:var(--gold)}
+.s1 .stage{position:absolute;top:760px;left:80px;right:80px;transform:rotate(-3deg)}
+.s1 .pill{top:-36px;left:10px;transform:rotate(3deg)}
+.s1 .cap{position:absolute;top:1235px;left:0;right:0;text-align:center;font:600 28px 'IBM Plex Sans Arabic';color:#BFD6CC}
+.s1 .chip{position:absolute;top:1300px;left:0;right:0;text-align:center}
+.s1 .chip span{display:inline-block;padding:6px 36px 14px;border-radius:30px;background:#fff;color:var(--ink);font:800 38px 'IBM Plex Sans Arabic'}
+.s1 .swipe{position:absolute;top:1404px;left:80px;padding:8px 24px 12px;border-radius:30px;background:var(--gold);font:800 34px/1 'IBM Plex Sans Arabic';color:var(--ink)}
+.s1 .hbar{position:absolute;top:1404px;right:80px;display:flex;gap:26px;align-items:center;padding:12px 28px;border-radius:14px;background:#fff;color:var(--ink);font:700 28px 'IBM Plex Sans Arabic'}
+/* cmp */
+.cmp{flex:1;border-radius:28px;padding:20px 22px 24px;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;text-align:center;box-shadow:0 16px 30px rgba(16,35,29,.16);background:#fff;height:440px}
+.cmp.no{border:6px solid var(--red)}.cmp.ok{border:6px solid var(--ok)}
+.cmp .st{align-self:flex-start;color:#fff;font:800 32px 'IBM Plex Sans Arabic';padding:2px 22px 8px;border-radius:20px}
+.cmp.no .st{background:var(--red)}.cmp.ok .st{background:var(--ok)}
+.cmp .sil{width:170px;height:210px}
+.cmp .sil::before{top:34px;width:80px;height:80px;margin-left:-40px}.cmp .sil::after{top:108px;width:150px;height:150px;margin-left:-75px}
+.cmp.no .sil{filter:sepia(.8) contrast(.8) brightness(1.05)}
+.cmp .d{font:800 38px/1.4 'IBM Plex Sans Arabic'}
+.cmp .d small{display:block;font:600 28px 'IBM Plex Sans Arabic';color:var(--mu)}
+/* path */
+.pc{width:100%;background:var(--gr);color:#fff;border-radius:34px;padding:30px 36px 34px;box-shadow:0 22px 40px rgba(16,35,29,.3)}
+.pc .lab{display:inline-block;background:var(--gold);color:var(--ink);padding:4px 26px 10px;border-radius:24px;font:800 36px 'IBM Plex Sans Arabic';margin-bottom:20px}
+.pc .stp{display:flex;flex-direction:column;gap:14px}
+.pc .stp div{font:700 42px/1.3 'IBM Plex Sans Arabic';display:flex;gap:18px;align-items:center}
+.pc .stp b{flex:none;width:56px;height:56px;border-radius:50%;background:var(--gold);color:var(--ink);display:grid;place-items:center;font:800 32px 'Space Grotesk'}
+.pc .stp div:last-child{color:var(--gold)}
+/* 6 */
+.s6 .list{position:absolute;top:610px;left:80px;right:80px;display:flex;flex-direction:column;gap:22px}
+.s6 .ck{display:flex;align-items:center;gap:26px;background:#fff;border-radius:28px;padding:24px 30px 28px;box-shadow:0 12px 26px rgba(16,35,29,.12);font:800 40px/1.3 'IBM Plex Sans Arabic'}
+.s6 .ck i{flex:none;width:76px;height:76px;border-radius:20px;background:var(--gr);display:grid;place-items:center;font:900 48px 'Space Grotesk';color:#fff;font-style:normal}
+.s6 .ck.m i{background:var(--gold);color:var(--ink)}
+.s6 .save{position:absolute;top:1300px;left:80px;right:80px;text-align:center;font:800 36px 'IBM Plex Sans Arabic';color:var(--gold2)}
+/* 7 */
+.s7{background:linear-gradient(180deg,#0C3B2E 0%,#145241 62%,#B7862A 100%);color:#fff}
+.s7 .tag{background:var(--gold);color:var(--ink)}
+.s7 .pg{color:#BFD6CC}
+.s7 h2{text-align:center;color:#fff}
+.s7 h2 em{color:var(--gold)}
+.s7 .ring{position:absolute;top:640px;left:50%;width:400px;height:400px;margin-left:-200px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 16px rgba(227,184,92,.25),0 0 80px rgba(227,184,92,.3)}
+.s7 .face{position:absolute;top:14px;left:14px;width:372px;height:372px;border-radius:50%;overflow:hidden;background:var(--ink)}
+.s7 .face img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.s7 .nm{position:absolute;top:1075px;left:0;right:0;text-align:center;font:800 92px/1.15 'Changa',sans-serif}
+.s7 .ds{position:absolute;top:1205px;left:0;right:0;text-align:center;font:700 34px 'IBM Plex Sans Arabic';color:#DCE9E3}
+.s7 .ask{position:absolute;top:1265px;left:60px;right:60px;text-align:center;font:800 40px/1.4 'IBM Plex Sans Arabic';color:var(--gold)}
+.s7 .soc{position:absolute;top:1340px;left:0;right:0;display:flex;justify-content:center}
+.s7 .soc>div{display:flex;gap:26px;align-items:center;padding:12px 30px;border-radius:14px;background:#fff;color:var(--ink);font:700 30px 'IBM Plex Sans Arabic'}
+.pc{padding:40px 40px 46px}
+.pc .stp{gap:24px}
+.pc .stp div{font-size:48px}
+.pc .stp b{width:66px;height:66px;font-size:36px}
+.pc .lab{font-size:38px;margin-bottom:26px}
+</style></head><body><section class="slide s1"><div class="tag">خدمات · أبشر</div>
+<div class="bgp"></div><div class="shade"></div>
+<h1>غيّر صورة هويتك<br><em>من جوالك؟</em></h1>
+<div class="stage"><div class="pill">✓ تم التحديث</div>
+<div class="idc"><div class="hd"><span>بطاقة توضيحية</span><span class="en">ID</span></div>
+<div class="bd"><div class="sil"></div><div class="lines"><i></i><i></i><i></i><i></i></div></div></div></div>
+<div class="cap">بطاقة توضيحية وليست التصميم الرسمي</div>
+<div class="chip"><span>جديد في أبشر · أُعلن 2 ديسمبر</span></div>
+<div class="swipe">اسحب ←</div><div class="hbar">{{HANDLES}}</div></section><section class="slide s2"><div class="tag">خدمات · أبشر</div><div class="pg">2/7</div>
+<h2>وش الجديد<br><em>في أبشر؟</em></h2>
+<div class="vis"><div class="tile"><div class="ico">📱</div><div class="t">من جوالك</div></div><div class="arr">←</div>
+<div class="tile"><div class="ico">🪪</div><div class="t">صورة جديدة</div></div><div class="arr">←</div>
+<div class="tile"><div class="ico">🚚</div><div class="t">توصيل لبيتك</div></div></div>
+<div class="txt">
+ <div class="big">تحديث صورة الهوية <b>إلكترونياً</b></div>
+ <div class="sm">بدون زيارة مكتب الأحوال · الإتاحة تدريجية</div>
+</div></section><section class="slide s3"><div class="tag">خدمات · أبشر</div><div class="pg">3/7</div>
+<h2>كيف يتأكدون<br><em>إنه أنت؟</em></h2>
+<div class="vis"><div class="tile"><div class="ico">🤳</div><div class="t">ترفع الصورة</div></div><div class="arr">←</div>
+<div class="tile"><div class="ico">🔍</div><div class="t">مراجعة رقمية</div></div><div class="arr">←</div>
+<div class="tile"><div class="ico">✅</div><div class="t">توثيق نفاذ</div></div></div>
+<div class="txt">
+ <div class="big">التحقق بسماتك الحيوية عبر <b>نفاذ</b></div>
+ <div class="sm">حسب إعلان الأحوال المدنية</div>
+</div></section><section class="slide s4"><div class="tag">خدمات · أبشر</div><div class="pg">4/7</div>
+<h2>مثال: ملامحك<br><em>تغيّرت</em></h2>
+<div class="vis" style="gap:24px"><div class="cmp no"><span class="st">القديمة</span><div class="sil"></div><div class="d">صورة قبل سنوات</div></div>
+<div class="cmp ok"><span class="st">الجديدة</span><div class="sil"></div><div class="d">تشبهك اليوم</div></div></div>
+<div class="txt">
+ <div class="big">الصورة لازم <b>تشبهك الآن</b></div>
+ <div class="sm">مثال توضيحي · القبول حسب ضوابط الأحوال</div>
+</div></section><section class="slide s5"><div class="tag">خدمات · أبشر</div><div class="pg">5/7</div>
+<h2>وين<br><em>ألقاها؟</em></h2>
+<div class="vis"><div class="pc"><span class="lab">قلها كذا</span>
+<div class="stp"><div><b>1</b>خدماتي</div><div><b>2</b>الأحوال المدنية</div><div><b>3</b>خدمات الهوية الوطنية</div><div><b>4</b>تحديث صورة الهوية الوطنية</div></div></div></div>
+<div class="txt">
+ <div class="big">من <b>أبشر</b> بعد تسجيل الدخول</div>
+ <div class="sm">لو ما ظهرت لك، حاول لاحقاً (إتاحة تدريجية)</div>
+</div></section><section class="slide s6"><div class="tag">خدمات · أبشر</div><div class="pg">6/7</div>
+<h2>احفظ<br><em>قبل ما تبدأ</em></h2>
+<div class="list">
+ <div class="ck"><i>✓</i>صورة حديثة وواضحة</div>
+ <div class="ck"><i>✓</i>بدون فلاتر أو برامج تعديل</div>
+ <div class="ck m"><i>✓</i>تطبيق نفاذ جاهز في جوالك</div>
+ <div class="ck m"><i>!</i>مو كل طلب يُقبل، تأكد من الشروط</div>
+</div>
+<div class="save">اضغط حفظ 🔖 وأرسلها لمن تنتهي هويته</div></section><section class="slide s7" data-handles="off"><div class="tag">خدمات · أبشر</div><div class="pg">7/7</div>
+<h2>خدمات حكومية<br><em>بين يديك</em></h2>
+<div class="ring"><div class="face"><img src="{{AVATAR}}" alt=""></div></div>
+<div class="nm">علي التميمي</div><div class="ds">كل يوم جديد التقنية يوصلك</div>
+<div class="ask">متى آخر مرة غيّرت صورة هويتك؟ 👇</div>
+<div class="soc"><div>{{HANDLES}}</div></div></section></body></html>
