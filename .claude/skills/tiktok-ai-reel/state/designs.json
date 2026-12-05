@@ -1451,5 +1451,25 @@
     "format": "carousel",
     "bank": "news",
     "motion": "2D مرسوم بـ HTML/CSS"
+  },
+  {
+    "date": "2026-12-05",
+    "topic": "ChatGPT: الـ GPTs المخصصة تتوقف 11 ديسمبر 2026 والنقل إلى Plugins",
+    "metaphor": "ورقة تقويم مائلة بتاريخ 11 مع شعار OpenAI",
+    "cover_bg": "#2A1A7A إلى #140A3C (بنفسجي عميق) مع صورة دفتر معتّمة",
+    "display_font": "Mada 900",
+    "cover_layout": "عنوان أعلى بسطرين (الثاني ليموني)، تقويم مائل وسط وشعار OpenAI، شارة بيضاء أسفل",
+    "photos": [
+      "unsplash: 1506784983877-45594efa4cbe (دفتر تقويم وقهوة، مقصوصة ومعتّمة)",
+      "avatar.png"
+    ],
+    "real_assets": [
+      "شعار OpenAI الرسمي",
+      "صورة دفتر حقيقية",
+      "صورة علي"
+    ],
+    "format": "carousel",
+    "bank": "news",
+    "motion": "2D مرسوم بـ HTML/CSS"
   }
 ]
