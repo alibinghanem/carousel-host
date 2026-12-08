@@ -1,0 +1,118 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>:root{--ink:#2B0F3A;--pk:#E1306C;--pk2:#B81F52;--yel:#FFC93C;--bg:#FFF6F0;--mu:#6F5A78;--ok:#1E9E6A;--red:#D93A3A;--line:#F0DCE0}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;font-family:'IBM Plex Sans Arabic',sans-serif}
+.slide{width:1080px;height:1920px;position:relative;overflow:hidden;direction:rtl;color:var(--ink);background:radial-gradient(90% 50% at 50% 40%,#FFFFFF 0%,var(--bg) 62%,#F6E3E6 100%)}
+.en{font-family:'Space Grotesk';direction:ltr;unicode-bidi:isolate;font-weight:700}
+.tag{position:absolute;top:252px;right:80px;padding:8px 28px 12px;border-radius:40px;background:var(--ink);color:#fff;font:700 30px 'IBM Plex Sans Arabic';z-index:3}
+.pg{position:absolute;top:262px;left:80px;font:600 30px 'Space Grotesk';color:var(--mu);direction:ltr;z-index:3}
+h2{position:absolute;top:330px;right:80px;left:80px;font:400 128px/1.12 'Lalezar',sans-serif;z-index:2}
+h2 em{font-style:normal;color:var(--pk)}
+.vis{position:absolute;top:620px;left:80px;right:80px;height:460px;display:flex;align-items:center;justify-content:center;gap:22px}
+.txt{position:absolute;top:1105px;left:80px;right:80px;height:290px;display:flex;flex-direction:column;justify-content:center;gap:14px}
+.big{font:800 46px/1.45 'IBM Plex Sans Arabic';text-align:center}
+.big b{color:var(--pk2)}
+.sm{font:600 30px/1.5 'IBM Plex Sans Arabic';text-align:center;color:var(--mu)}
+.card{background:#fff;border-radius:30px;box-shadow:0 14px 34px rgba(43,15,58,.12);border:2px solid var(--line)}
+.rows{display:flex;flex-direction:column;gap:20px;width:100%}
+.it{display:flex;align-items:center;gap:24px;padding:24px 30px 28px;font:700 40px/1.35 'IBM Plex Sans Arabic'}
+.it .n{flex:none;width:68px;height:68px;border-radius:50%;background:var(--pk);color:#fff;display:grid;place-items:center;font:800 38px 'Space Grotesk'}
+.it b{color:var(--pk2)}
+/* cmp */
+.cmp{flex:1;border-radius:28px;padding:22px 24px 28px;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;text-align:center;box-shadow:0 16px 30px rgba(43,15,58,.14);background:#fff;height:440px}
+.cmp.no{border:6px solid var(--red)}.cmp.ok{border:6px solid var(--ok)}
+.cmp .st{align-self:flex-start;color:#fff;font:800 32px 'IBM Plex Sans Arabic';padding:2px 22px 8px;border-radius:20px}
+.cmp.no .st{background:var(--red)}.cmp.ok .st{background:var(--ok)}
+.cmp .ico{font-size:96px;line-height:1}
+.cmp .d{font:800 38px/1.4 'IBM Plex Sans Arabic'}
+.cmp .d small{display:block;font:600 28px 'IBM Plex Sans Arabic';color:var(--mu)}
+/* steps */
+.pc{width:100%;background:var(--ink);color:#fff;border-radius:34px;padding:38px 40px 42px;box-shadow:0 22px 40px rgba(43,15,58,.28)}
+.pc .lab{display:inline-block;background:var(--yel);color:var(--ink);padding:4px 26px 10px;border-radius:24px;font:800 36px 'IBM Plex Sans Arabic';margin-bottom:24px}
+.pc .stp{display:flex;flex-direction:column;gap:22px}
+.pc .stp div{font:700 42px/1.35 'IBM Plex Sans Arabic';display:flex;gap:18px;align-items:flex-start}
+.pc .stp b{flex:none;width:62px;height:62px;border-radius:50%;background:var(--pk);color:#fff;display:grid;place-items:center;font:800 34px 'Space Grotesk'}
+.pc .stp div:last-child{color:var(--yel)}
+/* 1 */
+.s1{background:var(--ink);color:#fff}
+.s1 .tag{background:var(--yel);color:var(--ink)}
+.s1 .pg{color:#D9C4E2}
+.s1 h1{position:absolute;top:330px;right:80px;left:30px;font:400 112px/1.15 'Lalezar',sans-serif}
+.s1 h1 em{font-style:normal;color:var(--yel)}
+.s1 .ph{position:absolute;top:800px;left:80px;right:80px;height:470px;border-radius:44px;overflow:hidden;box-shadow:0 26px 60px rgba(0,0,0,.55)}
+.s1 .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 52%}
+.s1 .ai{position:absolute;top:1235px;left:50%;margin-left:-190px;width:380px;text-align:center;background:#fff;color:var(--ink);border-radius:30px;padding:8px 0 14px;font:800 44px 'IBM Plex Sans Arabic';box-shadow:0 14px 34px rgba(0,0,0,.4);z-index:3}
+.s1 .ai span{color:var(--pk2)}
+.s1 .chip{position:absolute;top:1332px;left:0;right:0;text-align:center}
+.s1 .chip span{display:inline-block;padding:6px 36px 12px;border-radius:30px;background:var(--pk);color:#fff;font:800 34px 'IBM Plex Sans Arabic'}
+.s1 .swipe{position:absolute;top:1404px;left:80px;padding:8px 24px 12px;border-radius:30px;background:var(--yel);font:800 32px/1 'IBM Plex Sans Arabic';color:var(--ink)}
+.s1 .hbar{position:absolute;top:1404px;right:80px;display:flex;gap:26px;align-items:center;padding:12px 28px;border-radius:14px;background:#fff;color:var(--ink);font:700 28px 'IBM Plex Sans Arabic'}
+/* 6 */
+.s6 .list{position:absolute;top:620px;left:80px;right:80px;display:flex;flex-direction:column;gap:22px}
+.s6 .ck{display:flex;align-items:center;gap:26px;padding:22px 30px 26px;font:800 38px/1.35 'IBM Plex Sans Arabic'}
+.s6 .ck i{flex:none;width:72px;height:72px;border-radius:20px;background:var(--pk);display:grid;place-items:center;font:900 44px 'Space Grotesk';color:#fff;font-style:normal}
+.s6 .ck.m i{background:var(--yel);color:var(--ink)}
+.s6 .save{position:absolute;top:1330px;left:80px;right:80px;text-align:center;font:800 36px 'IBM Plex Sans Arabic';color:var(--pk2)}
+/* 7 */
+.s7{background:linear-gradient(180deg,#2B0F3A 0%,#5A1A5E 62%,#E1306C 100%);color:#fff}
+.s7 .tag{background:var(--yel);color:var(--ink)}
+.s7 .pg{color:#D9C4E2}
+.s7 h2{text-align:center;color:#fff}
+.s7 h2 em{color:var(--yel)}
+.s7 .ring{position:absolute;top:640px;left:50%;width:400px;height:400px;margin-left:-200px;border-radius:50%;background:var(--yel);box-shadow:0 0 0 16px rgba(255,201,60,.25),0 0 80px rgba(255,201,60,.3)}
+.s7 .face{position:absolute;top:14px;left:14px;width:372px;height:372px;border-radius:50%;overflow:hidden;background:var(--ink)}
+.s7 .face img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.s7 .nm{position:absolute;top:1070px;left:0;right:0;text-align:center;font:400 104px/1.2 'Lalezar',sans-serif}
+.s7 .ds{position:absolute;top:1205px;left:0;right:0;text-align:center;font:700 34px 'IBM Plex Sans Arabic';color:#EBDDF1}
+.s7 .ask{position:absolute;top:1268px;left:60px;right:60px;text-align:center;font:800 40px/1.45 'IBM Plex Sans Arabic';color:var(--yel)}
+.s7 .soc{position:absolute;top:1345px;left:0;right:0;display:flex;justify-content:center}
+.s7 .soc>div{display:flex;gap:26px;align-items:center;padding:12px 30px;border-radius:14px;background:#fff;color:var(--ink);font:700 30px 'IBM Plex Sans Arabic'}
+.s1 .ai{top:1222px}.s1 .chip{top:1335px}
+</style></head><body><section class="slide s1"><div class="tag">إنستقرام · وسم الذكاء الاصطناعي</div>
+<h1>صور مولّدة بدون إفصاح<br>خارج <em>الترشيحات</em></h1>
+<div class="ph"><img src="assets/ig.jpg" alt=""></div>
+<div class="ai">✓ <span class="en">AI info</span></div>
+<div class="chip"><span>قاعدة جديدة من 2 ديسمبر</span></div>
+<div class="swipe">اسحب ←</div><div class="hbar">{{HANDLES}}</div></section><section class="slide s2"><div class="tag">إنستقرام · وسم الذكاء الاصطناعي</div><div class="pg">2/7</div>
+<h2>وش اللي<br><em>تغيّر؟</em></h2>
+<div class="vis"><div class="rows">
+<div class="card it"><span class="n">1</span><span>الصور الواقعية المولّدة تحتاج <b>إفصاحاً</b></span></div>
+<div class="card it"><span class="n">2</span><span>بدونه: <b>لا تُرشَّح</b> لغير متابعيك</span></div>
+<div class="card it"><span class="n">3</span><span>الفيديو والصوت كانا <b>مشمولين</b> قبلها</span></div></div></div>
+<div class="txt">
+ <div class="big">الصور دخلت القاعدة <b>الآن</b></div>
+ <div class="sm">حسب <span class="en">TechCrunch</span> · <span class="en">MacRumors</span></div>
+</div></section><section class="slide s3"><div class="tag">إنستقرام · وسم الذكاء الاصطناعي</div><div class="pg">3/7</div>
+<h2>وش يحتاج<br><em>إفصاح؟</em></h2>
+<div class="vis"><div class="cmp no"><span class="st">يحتاج</span><div class="ico">📷</div><div class="d">صورة واقعية مولّدة<small>قد تُظنّ حقيقية</small></div></div>
+<div class="cmp ok"><span class="st">ما يحتاج</span><div class="ico">🎨</div><div class="d">كرتون أو رسم<small>أو تعديل بسيط</small></div></div></div>
+<div class="txt">
+ <div class="big">المهم: <b>هل ينخدع المشاهد؟</b></div>
+ <div class="sm">الإعفاء حسب ما نُشر عن القاعدة</div>
+</div></section><section class="slide s4"><div class="tag">إنستقرام · وسم الذكاء الاصطناعي</div><div class="pg">4/7</div>
+<h2>مثال:<br><em>صورة منتج</em></h2>
+<div class="vis"><div class="cmp no"><span class="st">أفصح</span><div class="ico">🛍️</div><div class="d">صورة منتج واقعية<small>ولّدتها بالذكاء الاصطناعي</small></div></div>
+<div class="cmp ok"><span class="st">عادي</span><div class="ico">🐱</div><div class="d">شعار كرتوني<small>واضح أنه مرسوم</small></div></div></div>
+<div class="txt">
+ <div class="big">الواقعي = <b>إفصاح</b></div>
+ <div class="sm">مثال توضيحي</div>
+</div></section><section class="slide s5"><div class="tag">إنستقرام · وسم الذكاء الاصطناعي</div><div class="pg">5/7</div>
+<h2>وش<br><em>أسوي؟</em></h2>
+<div class="vis"><div class="pc"><span class="lab">خطوات</span>
+<div class="stp"><div><b>1</b>أفصح عن الذكاء الاصطناعي عند النشر</div><div><b>2</b>وصلك تنبيه؟ أفصح أو اطلب مراجعة</div><div><b>3</b>لا تكرر المخالفة</div></div></div></div>
+<div class="txt">
+ <div class="big">الإفصاح <b>يرجّع الأهلية</b> للترشيحات</div>
+ <div class="sm">لم أجد مسار الزر حرفياً، اتبع تنبيهات التطبيق</div>
+</div></section><section class="slide s6"><div class="tag">إنستقرام · وسم الذكاء الاصطناعي</div><div class="pg">6/7</div>
+<h2>احفظ<br><em>قبل ما تنشر</em></h2>
+<div class="list">
+ <div class="card ck"><i>✓</i>صورة واقعية مولّدة؟ أفصح</div>
+ <div class="card ck"><i>✓</i>كرتون أو رسم؟ ما تحتاج</div>
+ <div class="card ck"><i>✓</i>وصلك تنبيه؟ اطلب مراجعة</div>
+ <div class="card ck m"><i>!</i>التكرار قد يوقف ترشيح حسابك كله</div>
+</div>
+<div class="save">اضغط حفظ 🔖 وأرسلها لصانع محتوى</div></section><section class="slide s7" data-handles="off"><div class="tag">إنستقرام · وسم الذكاء الاصطناعي</div><div class="pg">7/7</div>
+<h2>شفافيتك<br><em>تحمي ريتشك</em></h2>
+<div class="ring"><div class="face"><img src="{{AVATAR}}" alt=""></div></div>
+<div class="nm">علي التميمي</div><div class="ds">كل يوم جديد التقنية يوصلك</div>
+<div class="ask">تستخدم الذكاء الاصطناعي في صورك؟ 👇</div>
+<div class="soc"><div>{{HANDLES}}</div></div></section></body></html>
