@@ -1549,5 +1549,25 @@
     "format": "carousel",
     "bank": "news",
     "motion": "2D مرسوم بـ HTML/CSS"
+  },
+  {
+    "date": "2026-12-09",
+    "topic": "جوجل Nano Banana 3: نموذج صور يفصل الصورة إلى طبقات قابلة للتعديل (أعلنته جوجل 8 ديسمبر 2026)",
+    "metaphor": "موزة على أصفر وبطاقات طبقات تطفو فوقها",
+    "cover_bg": "#FFD60A أصفر موزي",
+    "display_font": "Cairo 900",
+    "cover_layout": "عنوان أعلى بسطرين (الكلمة الأخيرة في صندوق أسود)، صورة موز وشعار Gemini وبطاقتا طبقات، شارة داكنة أسفل",
+    "photos": [
+      "unsplash: 1571771894821-ce9b6c11b08e (موز على خلفية صفراء)",
+      "avatar.png"
+    ],
+    "real_assets": [
+      "شعار Gemini الرسمي",
+      "صورة موز حقيقية",
+      "صورة علي"
+    ],
+    "format": "carousel",
+    "bank": "news",
+    "motion": "2D مرسوم بـ HTML/CSS"
   }
 ]
