@@ -1588,5 +1588,25 @@
     "format": "carousel",
     "bank": "news",
     "motion": "2D مرسوم بـ HTML/CSS"
+  },
+  {
+    "date": "2026-12-10",
+    "topic": "ChatGPT Dotmail: لكل Dot عنوان إيميل @dotmail.com (أعلنته OpenAI 8 ديسمبر 2026) — إضافي بطلب المستخدم: منشور مميز",
+    "metaphor": "البريد الجوي: إطار مخطط وظرف وطابع بشعار OpenAI وختم بريد",
+    "cover_bg": "#F4EAD3 ورقي كريمي مع صورة ظروف خافتة",
+    "display_font": "Amiri 700",
+    "cover_layout": "عنوان أعلى بسطرين (الثاني أحمر)، ظرف مائل بطابع وختم وعنوان، شارة حمراء أسفل، إطار بريد جوي أعلى وأسفل",
+    "photos": [
+      "unsplash: 1526554850534-7c78330d5f90 (ظروف ورقية، خلفية خافتة)",
+      "avatar.png"
+    ],
+    "real_assets": [
+      "شعار OpenAI الرسمي",
+      "صورة ظروف حقيقية",
+      "صورة علي"
+    ],
+    "format": "carousel",
+    "bank": "news",
+    "motion": "2D مرسوم بـ HTML/CSS"
   }
 ]
