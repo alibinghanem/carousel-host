@@ -1608,5 +1608,27 @@
     "format": "carousel",
     "bank": "news",
     "motion": "2D مرسوم بـ HTML/CSS"
+  },
+  {
+    "date": "2026-12-10",
+    "topic": "ملخصات سنتك 2026: Google Photos Recap وYouTube Recap وSpotify Wrapped وApple Music Replay وأين تجدها — بطلب المستخدم: منشور يحصد مشاهدات",
+    "metaphor": "صور بولارويد لذكريات السنة بشارة 2026",
+    "cover_bg": "#FF4B2B أحمر طماطمي",
+    "display_font": "Marhey 700",
+    "cover_layout": "عنوان أعلى بسطرين (الثاني في صندوق أسود)، ثلاث صور بولارويد مائلة وشارة 2026، شارة سوداء أسفل",
+    "photos": [
+      "unsplash: 1506869640319-fe1a24fd76dc (ظلال أصدقاء عند الغروب)",
+      "unsplash: 1529156069898-49953e39b3ac (أصدقاء من الخلف)",
+      "unsplash: 1501426026826-31c667bdf23d (عوامة فلامنغو)",
+      "avatar.png"
+    ],
+    "real_assets": [
+      "شعارات YouTube وSpotify وApple Music وGoogle Photos (simple-icons)",
+      "3 صور حقيقية",
+      "صورة علي"
+    ],
+    "format": "carousel",
+    "bank": "news",
+    "motion": "2D مرسوم بـ HTML/CSS"
   }
 ]

@@ -1,0 +1,140 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>:root{--ink:#161616;--tm:#FF4B2B;--tm2:#D9351A;--cr:#FFF3DC;--cr2:#F6E3BF;--tl:#00A892;--mu:#6B5E48;--line:#EAD9B4}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;font-family:'IBM Plex Sans Arabic',sans-serif}
+.slide{width:1080px;height:1920px;position:relative;overflow:hidden;direction:rtl;color:var(--ink);background:radial-gradient(90% 55% at 50% 40%,#FFFBF0 0%,var(--cr) 60%,var(--cr2) 100%)}
+.en{font-family:'Space Grotesk';direction:ltr;unicode-bidi:isolate;font-weight:700}
+.tag{position:absolute;top:252px;right:80px;padding:8px 28px 12px;border-radius:40px;background:var(--ink);color:var(--cr);font:700 30px 'IBM Plex Sans Arabic';z-index:3}
+.pg{position:absolute;top:262px;left:80px;font:600 30px 'Space Grotesk';color:var(--mu);direction:ltr;z-index:3}
+h2{position:absolute;top:330px;right:80px;left:80px;font:700 104px/1.3 'Marhey',sans-serif;z-index:2}
+h2 em{font-style:normal;color:var(--tm)}
+.vis{position:absolute;top:620px;left:80px;right:80px;height:460px;display:flex;align-items:center;justify-content:center;gap:24px}
+.txt{position:absolute;top:1105px;left:80px;right:80px;height:290px;display:flex;flex-direction:column;justify-content:center;gap:16px}
+.big{font:700 44px/1.45 'IBM Plex Sans Arabic';text-align:center}
+.big b{color:var(--tm2)}
+.sm{font:500 30px/1.5 'IBM Plex Sans Arabic';text-align:center;color:var(--mu)}
+.card{background:#fff;border-radius:30px;box-shadow:0 14px 34px rgba(22,22,22,.12);border:3px solid var(--ink)}
+/* path pill */
+.path{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;background:var(--ink);color:var(--cr);border-radius:26px;padding:18px 26px 22px;font:700 36px/1.3 'IBM Plex Sans Arabic'}
+.path .w{background:var(--tm);color:#fff;border-radius:14px;padding:2px 18px 8px;font-size:32px}
+.path .a{color:#FFC7B8;font-family:'Space Grotesk'}
+/* polaroid */
+.pol{background:#fff;padding:18px 18px 74px;box-shadow:0 20px 44px rgba(0,0,0,.35);position:absolute}
+.pol img{display:block;width:100%;height:100%;object-fit:cover}
+.pol span{position:absolute;left:0;right:0;bottom:14px;text-align:center;font:700 34px 'Marhey';color:var(--ink)}
+/* app tile */
+.app{flex:1;height:420px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;padding:0 18px}
+.app svg{width:130px;height:130px}
+.app .nm{font:700 40px 'Space Grotesk';direction:ltr}
+.app .d{font:600 30px/1.4 'IBM Plex Sans Arabic';color:var(--mu)}
+.app .dt{background:var(--cr);border:2px solid var(--ink);border-radius:20px;padding:2px 20px 8px;font:700 28px 'IBM Plex Sans Arabic'}
+.lg{flex:none;width:300px;height:420px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px}
+.lg svg{width:150px;height:150px}
+.lg .nm{font:700 36px 'Space Grotesk';direction:ltr;text-align:center}
+.lg .dt{background:var(--cr);border:2px solid var(--ink);border-radius:20px;padding:2px 20px 8px;font:700 28px 'IBM Plex Sans Arabic'}
+.feat{flex:1;display:flex;flex-direction:column;gap:18px}
+.feat div{background:#fff;border:3px solid var(--ink);border-radius:24px;padding:18px 26px 22px;font:700 38px/1.35 'IBM Plex Sans Arabic';display:flex;gap:16px;align-items:center}
+.feat div i{font-style:normal;font-size:46px;flex:none}
+.rows{display:flex;flex-direction:column;gap:22px;width:100%}
+.it{display:flex;align-items:center;gap:24px;padding:26px 30px 30px;font:700 42px/1.35 'IBM Plex Sans Arabic'}
+.it .n{flex:none;width:70px;height:70px;border-radius:50%;background:var(--tm);color:#fff;display:grid;place-items:center;font:700 38px 'Space Grotesk'}
+/* 1 */
+.s1{background:radial-gradient(100% 60% at 50% 55%,#FF6A3D 0%,var(--tm) 55%,#D9351A 100%);color:var(--cr)}
+.s1 .tag{background:var(--ink);color:var(--cr)}
+.s1 .pg{color:#FFD9CC}
+.s1 .yr{position:absolute;top:640px;left:-20px;right:-20px;text-align:center;font:700 430px/1 'Space Grotesk';color:transparent;-webkit-text-stroke:5px rgba(255,243,220,.28);letter-spacing:-12px;direction:ltr}
+.s1 h1{position:absolute;top:330px;right:80px;left:40px;font:700 108px/1.3 'Marhey',sans-serif;color:var(--cr)}
+.s1 h1 em{font-style:normal;background:var(--ink);color:var(--cr);padding:0 22px 8px;border-radius:22px;display:inline-block;line-height:1.2}
+.s1 .p1{top:770px;left:90px;width:400px;height:470px;transform:rotate(-7deg)}
+.s1 .p2{top:800px;left:590px;width:400px;height:470px;transform:rotate(6deg)}
+.s1 .p3{top:850px;left:340px;width:400px;height:470px;transform:rotate(-1deg);z-index:2}
+.s1 .chip{position:absolute;top:1336px;left:0;right:0;text-align:center;z-index:4}
+.s1 .chip span{display:inline-block;padding:6px 36px 12px;border-radius:30px;background:var(--ink);color:var(--cr);font:700 38px 'IBM Plex Sans Arabic'}
+.s1 .swipe{position:absolute;top:1404px;left:80px;padding:8px 24px 12px;border-radius:30px;background:var(--cr);font:700 32px/1 'IBM Plex Sans Arabic';color:var(--ink)}
+.s1 .hbar{position:absolute;top:1404px;right:80px;display:flex;gap:26px;align-items:center;padding:12px 28px;border-radius:14px;background:var(--ink);color:var(--cr);font:600 28px 'IBM Plex Sans Arabic'}
+/* 2 photo */
+.s2 .pol{position:relative;flex:none;width:400px;height:440px;transform:rotate(-4deg)}
+/* 6 */
+.s6 .list{position:absolute;top:620px;left:80px;right:80px;display:flex;flex-direction:column;gap:20px}
+.s6 .ck{display:flex;align-items:center;gap:22px;padding:18px 26px 22px;font:700 36px/1.35 'IBM Plex Sans Arabic'}
+.s6 .ck svg{flex:none;width:64px;height:64px}
+.s6 .ck i{flex:none;width:64px;height:64px;border-radius:50%;background:var(--tm);display:grid;place-items:center;font:700 40px 'Space Grotesk';color:#fff;font-style:normal}
+.s6 .ck small{display:block;font:600 28px 'IBM Plex Sans Arabic';color:var(--mu)}
+.s6 .save{position:absolute;top:1336px;left:80px;right:80px;text-align:center;font:700 36px 'IBM Plex Sans Arabic';color:var(--tm2)}
+/* 7 */
+.s7{background:radial-gradient(100% 60% at 50% 45%,#FF6A3D 0%,var(--tm) 55%,#C22E15 100%);color:var(--cr)}
+.s7 .pg{color:#FFD9CC}
+.s7 h2{text-align:center;color:var(--cr)}
+.s7 h2 em{color:var(--ink)}
+.s7 .ring{position:absolute;top:640px;left:50%;width:400px;height:400px;margin-left:-200px;border-radius:50%;background:var(--cr);box-shadow:0 0 0 14px var(--ink)}
+.s7 .face{position:absolute;top:14px;left:14px;width:372px;height:372px;border-radius:50%;overflow:hidden;background:var(--ink)}
+.s7 .face img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.s7 .nm{position:absolute;top:1075px;left:0;right:0;text-align:center;font:700 84px/1.3 'Marhey',sans-serif}
+.s7 .ds{position:absolute;top:1205px;left:0;right:0;text-align:center;font:600 34px 'IBM Plex Sans Arabic';color:#FFE7DC}
+.s7 .ask{position:absolute;top:1268px;left:60px;right:60px;text-align:center;font:700 42px/1.45 'IBM Plex Sans Arabic';color:var(--ink)}
+.s7 .soc{position:absolute;top:1345px;left:0;right:0;display:flex;justify-content:center}
+.s7 .soc>div{display:flex;gap:26px;align-items:center;padding:12px 30px;border-radius:14px;background:var(--cr);color:var(--ink);font:600 30px 'IBM Plex Sans Arabic'}
+.s1 .yr{display:none}
+.s1 .p1{top:760px;left:50px;width:380px;height:450px;transform:rotate(-8deg)}
+.s1 .p2{top:770px;left:650px;width:380px;height:450px;transform:rotate(8deg)}
+.s1 .p3{top:850px;left:330px;width:420px;height:480px}
+.s1 .p1 span{text-align:right;padding-right:26px}
+.s1 .p2 span{text-align:left;padding-left:26px}
+.s1 .bdg{position:absolute;top:800px;left:300px;z-index:3;background:var(--ink);color:var(--cr);font:700 54px 'Space Grotesk';padding:4px 26px 8px;border-radius:18px;transform:rotate(-9deg);box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.s1 .chip{top:1344px}
+.it{font-size:44px;padding:30px 32px 34px}
+.s1 .p1 span,.s1 .p2 span{display:none}
+.s1 .p1{top:740px}.s1 .p2{top:750px}
+.s1 .p3{top:815px;height:470px}
+.s1 .bdg{top:770px}
+.s1 .chip{top:1316px}
+</style></head><body><section class="slide s1"><div class="tag">تقنية · ملخص سنتك 2026</div>
+<div class="bdg">2026</div>
+<h1>جوالك حافظ<br><em>سنتك كلها!</em></h1>
+<div class="pol p1"><img src="assets/sea.jpg" alt=""><span>الصيف</span></div>
+<div class="pol p2"><img src="assets/friends.jpg" alt=""><span>الشلة</span></div>
+<div class="pol p3"><img src="assets/sun.jpg" alt=""><span>أحلى يوم</span></div>
+<div class="chip"><span>4 ملخصات تفتحها اليوم</span></div>
+<div class="swipe">اسحب ←</div><div class="hbar">{{HANDLES}}</div></section><section class="slide s2"><div class="tag">تقنية · ملخص سنتك 2026</div><div class="pg">2/7</div>
+<h2>صور سنتك<br><em>في قصة وحدة</em></h2>
+<div class="vis"><div class="card lg"><svg fill="#4285F4" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.678 16.672c0 2.175.002 4.565-.001 6.494-.001.576-.244.814-.817.833-7.045.078-8.927-7.871-4.468-11.334-1.95.016-4.019.007-5.986.007-1.351 0-1.414-.01-1.405-1.351.258-6.583 7.946-8.275 11.323-3.936L11.308.928c-.001-.695.212-.906.906-.925 6.409-.187 9.16 7.308 4.426 11.326l6.131.002c1.097 0 1.241.105 1.228 1.217-.223 6.723-7.802 8.376-11.321 4.124zm.002-15.284l-.003 9.972c6.56-.465 6.598-9.532.003-9.972zm-1.36 21.224l-.001-9.97c-6.927.598-6.29 9.726.002 9.97zM1.4 11.315l9.95.008c-.527-6.829-9.762-6.367-9.95-.008zm11.238 1.365c.682 6.875 9.67 6.284 9.977.01z"/></svg><div class="nm">Google Photos<br>Recap</div><div class="dt">من 7 ديسمبر</div></div>
+<div class="feat"><div><i>🎞️</i>قصة من صورك وفيديوهاتك</div><div><i>🤳</i>كم سيلفي صوّرت</div><div><i>👥</i>أكثر ناس صوّرتهم</div></div></div>
+<div class="txt">
+ <div class="path"><span class="w">وينه؟</span><span class="en">Photos</span><span class="a">←</span><span>صف <span class="en">Memories</span> أعلى الشاشة</span></div>
+ <div class="sm">في التطبيق فقط (أندرويد وآيفون) · يوصل تدريجياً</div>
+</div></section><section class="slide s3"><div class="tag">تقنية · ملخص سنتك 2026</div><div class="pg">3/7</div>
+<h2>وش أكثر شي<br><em>شفته؟</em></h2>
+<div class="vis"><div class="card lg"><svg fill="#FF0000" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg><div class="nm">YouTube<br>Recap</div><div class="dt">من 1 ديسمبر</div></div>
+<div class="feat"><div><i>📺</i>ملخص مشاهداتك في 2026</div><div><i>🔗</i>شاركه أو احفظ بطاقاته</div><div><i>⏳</i>متاح لنهاية السنة تقريباً</div></div></div>
+<div class="txt">
+ <div class="path"><span class="w">وينه؟</span><span>صورة حسابك</span><span class="a">←</span><span>بانر <span class="en">Recap</span></span></div>
+ <div class="sm">أو من المتصفح: <span class="en">youtube.com/recap</span></div>
+</div></section><section class="slide s4"><div class="tag">تقنية · ملخص سنتك 2026</div><div class="pg">4/7</div>
+<h2>وأغانيك<br><em>طول السنة</em></h2>
+<div class="vis"><div class="card app"><svg fill="#1ED760" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg><div class="nm">Spotify Wrapped</div><div class="dt">من 2 ديسمبر</div><div class="d">داخل التطبيق</div></div>
+<div class="card app"><svg fill="#FA243C" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M23.994 6.124a9.23 9.23 0 00-.24-2.19c-.317-1.31-1.062-2.31-2.18-3.043a5.022 5.022 0 00-1.877-.726 10.496 10.496 0 00-1.564-.15c-.04-.003-.083-.01-.124-.013H5.986c-.152.01-.303.017-.455.026-.747.043-1.49.123-2.193.4-1.336.53-2.3 1.452-2.865 2.78-.192.448-.292.925-.363 1.408-.056.392-.088.785-.1 1.18 0 .032-.007.062-.01.093v12.223c.01.14.017.283.027.424.05.815.154 1.624.497 2.373.65 1.42 1.738 2.353 3.234 2.801.42.127.856.187 1.293.228.555.053 1.11.06 1.667.06h11.03a12.5 12.5 0 001.57-.1c.822-.106 1.596-.35 2.295-.81a5.046 5.046 0 001.88-2.207c.186-.42.293-.87.37-1.324.113-.675.138-1.358.137-2.04-.002-3.8 0-7.595-.003-11.393zm-6.423 3.99v5.712c0 .417-.058.827-.244 1.206-.29.59-.76.962-1.388 1.14-.35.1-.706.157-1.07.173-.95.045-1.773-.6-1.943-1.536a1.88 1.88 0 011.038-2.022c.323-.16.67-.25 1.018-.324.378-.082.758-.153 1.134-.24.274-.063.457-.23.51-.516a.904.904 0 00.02-.193c0-1.815 0-3.63-.002-5.443a.725.725 0 00-.026-.185c-.04-.15-.15-.243-.304-.234-.16.01-.318.035-.475.066-.76.15-1.52.303-2.28.456l-2.325.47-1.374.278c-.016.003-.032.01-.048.013-.277.077-.377.203-.39.49-.002.042 0 .086 0 .13-.002 2.602 0 5.204-.003 7.805 0 .42-.047.836-.215 1.227-.278.64-.77 1.04-1.434 1.233-.35.1-.71.16-1.075.172-.96.036-1.755-.6-1.92-1.544-.14-.812.23-1.685 1.154-2.075.357-.15.73-.232 1.108-.31.287-.06.575-.116.86-.177.383-.083.583-.323.6-.714v-.15c0-2.96 0-5.922.002-8.882 0-.123.013-.25.042-.37.07-.285.273-.448.546-.518.255-.066.515-.112.774-.165.733-.15 1.466-.296 2.2-.444l2.27-.46c.67-.134 1.34-.27 2.01-.403.22-.043.442-.088.663-.106.31-.025.523.17.554.482.008.073.012.148.012.223.002 1.91.002 3.822 0 5.732z"/></svg><div class="nm">Apple Music Replay</div><div class="dt">من 30 نوفمبر</div><div class="d">تبويب <span class="en">Home</span></div></div></div>
+<div class="txt">
+ <div class="big">افتح التطبيق وبتلقاه <b>قدامك</b></div>
+ <div class="sm">آبل ميوزك من المتصفح: <span class="en">replay.music.apple.com</span></div>
+</div></section><section class="slide s5"><div class="tag">تقنية · ملخص سنتك 2026</div><div class="pg">5/7</div>
+<h2>ما ظهر<br><em>لك الملخص؟</em></h2>
+<div class="vis"><div class="rows">
+<div class="card it"><span class="n">1</span><span>حدّث التطبيق من المتجر</span></div>
+<div class="card it"><span class="n">2</span><span>تأكد إنك على حسابك الصحيح</span></div>
+<div class="card it"><span class="n">3</span><span>انتظر، الإتاحة تدريجية</span></div></div></div>
+<div class="txt">
+ <div class="big">يوتيوب: فعّل <b>سجل المشاهدة</b></div>
+ <div class="sm">مو كل حساب يطلع له ملخص · حسب أدلة تقنية</div>
+</div></section><section class="slide s6"><div class="tag">تقنية · ملخص سنتك 2026</div><div class="pg">6/7</div>
+<h2>احفظها<br><em>قبل تختفي</em></h2>
+<div class="list">
+ <div class="card ck"><svg fill="#4285F4" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.678 16.672c0 2.175.002 4.565-.001 6.494-.001.576-.244.814-.817.833-7.045.078-8.927-7.871-4.468-11.334-1.95.016-4.019.007-5.986.007-1.351 0-1.414-.01-1.405-1.351.258-6.583 7.946-8.275 11.323-3.936L11.308.928c-.001-.695.212-.906.906-.925 6.409-.187 9.16 7.308 4.426 11.326l6.131.002c1.097 0 1.241.105 1.228 1.217-.223 6.723-7.802 8.376-11.321 4.124zm.002-15.284l-.003 9.972c6.56-.465 6.598-9.532.003-9.972zm-1.36 21.224l-.001-9.97c-6.927.598-6.29 9.726.002 9.97zM1.4 11.315l9.95.008c-.527-6.829-9.762-6.367-9.95-.008zm11.238 1.365c.682 6.875 9.67 6.284 9.977.01z"/></svg><span>صورك<small>تبويب Photos ← أعلى الشاشة</small></span></div>
+ <div class="card ck"><svg fill="#FF0000" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg><span>مشاهداتك<small>صورة حسابك ← Recap</small></span></div>
+ <div class="card ck"><svg fill="#1ED760" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg><span>أغانيك<small>سبوتيفاي وآبل ميوزك: داخل التطبيق</small></span></div>
+ <div class="card ck"><i>!</i><span>راجع خصوصيتك قبل ما تشارك</span></div>
+</div>
+<div class="save">اضغط حفظ 🔖 وأرسلها لشلتك</div></section><section class="slide s7" data-handles="off"><div class="tag">تقنية · ملخص سنتك 2026</div><div class="pg">7/7</div>
+<h2>سنتك كلها<br><em>في جوالك</em></h2>
+<div class="ring"><div class="face"><img src="{{AVATAR}}" alt=""></div></div>
+<div class="nm">علي التميمي</div><div class="ds">كل يوم جديد التقنية يوصلك</div>
+<div class="ask">أي ملخص فاجأك أكثر؟ 👇</div>
+<div class="soc"><div>{{HANDLES}}</div></div></section></body></html>
