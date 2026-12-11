@@ -1630,5 +1630,25 @@
     "format": "carousel",
     "bank": "news",
     "motion": "2D مرسوم بـ HTML/CSS"
+  },
+  {
+    "date": "2026-12-11",
+    "topic": "Google Translate: ترجمة فورية بأي سماعة (Live translate) — تسريع Gemini 4 Live Translate المعلن 2 ديسمبر 2026",
+    "metaphor": "سماعة حقيقية في بطاقة مائلة وفقاعتا Hello/مرحباً",
+    "cover_bg": "#2563EB أزرق جريء",
+    "display_font": "Tajawal 900",
+    "cover_layout": "عنوان أعلى بسطرين (الثاني ليموني)، بطاقة صورة سماعات مائلة وشعار Translate وفقاعتان، شارة كحلية أسفل",
+    "photos": [
+      "unsplash: 1600294037681-c80b4cb5b434 (سماعات بيضاء وعلبتها)",
+      "avatar.png"
+    ],
+    "real_assets": [
+      "شعار Google Translate (simple-icons)",
+      "صورة سماعات حقيقية",
+      "صورة علي"
+    ],
+    "format": "carousel",
+    "bank": "news",
+    "motion": "2D مرسوم بـ HTML/CSS"
   }
 ]
