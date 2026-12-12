@@ -1650,5 +1650,25 @@
     "format": "carousel",
     "bank": "news",
     "motion": "2D مرسوم بـ HTML/CSS"
+  },
+  {
+    "date": "2026-12-12",
+    "topic": "ميزة تخفيف دوخة السيارة: Vehicle Motion Cues في آيفون وMotion Assist في Android 17 (ميزة غير معروفة، ليست خبر الأسبوع)",
+    "metaphor": "رحلة طريق بفان أصفر ووجه دائخ ورسم جوال بنقاط على الأطراف",
+    "cover_bg": "#12B886 أخضر نعناعي",
+    "display_font": "Changa 800",
+    "cover_layout": "عنوان أعلى بسطرين (الثاني في صندوق داكن)، بطاقة صورة فان مائلة وإيموجي دائخ، شارة بيضاء أسفل",
+    "photos": [
+      "unsplash: 1469854523086-cc02fe5d8800 (فان أصفر على طريق صحراوي)",
+      "avatar.png"
+    ],
+    "real_assets": [
+      "شعارا Apple وAndroid (simple-icons)",
+      "صورة طريق حقيقية",
+      "صورة علي"
+    ],
+    "format": "carousel",
+    "bank": "news",
+    "motion": "2D مرسوم بـ HTML/CSS"
   }
 ]
