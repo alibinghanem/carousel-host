@@ -1709,5 +1709,25 @@
     "format": "carousel",
     "bank": "news",
     "motion": "2D مرسوم بـ HTML/CSS"
+  },
+  {
+    "date": "2026-12-15",
+    "topic": "ChatGPT: الوضع المستمر (Persistent mode) مع GPT-6.3 Astra — يعمل على طلب واحد لساعات (أُعلن 11 ديسمبر 2026)",
+    "metaphor": "ساعة رملية حقيقية ورمز ∞ كهرماني على أسود",
+    "cover_bg": "#0E1116 فحمي داكن",
+    "display_font": "Mada 900",
+    "cover_layout": "عنوان أعلى بسطرين (الثاني كهرماني)، صورة ساعة رملية بعرض الشاشة مع ∞ كبير وشعار OpenAI، شارة كهرمانية أسفل",
+    "photos": [
+      "unsplash: 1501139083538-0139583c060f (ساعة رملية على حصى)",
+      "avatar.png"
+    ],
+    "real_assets": [
+      "شعار OpenAI الرسمي",
+      "صورة ساعة رملية حقيقية",
+      "صورة علي"
+    ],
+    "format": "carousel",
+    "bank": "news",
+    "motion": "2D مرسوم بـ HTML/CSS"
   }
 ]
