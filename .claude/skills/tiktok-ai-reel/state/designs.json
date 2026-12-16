@@ -1729,5 +1729,21 @@
     "format": "carousel",
     "bank": "news",
     "motion": "2D مرسوم بـ HTML/CSS"
+  },
+  {
+    "date": "2026-12-16",
+    "topic": "يوتيوب: الأغلفة الديناميكية — حتى 3 أغلفة للفيديو ويوتيوب يختار لكل مشاهد (بدأ الطرح ~9 ديسمبر 2026)",
+    "metaphor": "ثلاث بطاقات أغلفة متراصة (فيديو واحد، 3 أغلفة)",
+    "cover_bg": "#16131D داكن بنفسجي مع أصفر وأحمر",
+    "display_font": "Vazirmatn 900",
+    "cover_layout": "عنوان علوي + ثلاث بطاقات مائلة + شعار يوتيوب",
+    "photos": [],
+    "real_assets": [
+      "youtube.svg (simple-icons)",
+      "avatar.png"
+    ],
+    "format": "carousel",
+    "bank": "news",
+    "motion": "static"
   }
 ]
