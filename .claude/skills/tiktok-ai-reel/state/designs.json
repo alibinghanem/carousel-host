@@ -1745,5 +1745,23 @@
     "format": "carousel",
     "bank": "news",
     "motion": "static"
+  },
+  {
+    "date": "2026-12-17",
+    "topic": "واتساب أندرويد: ثغرة CVE-2026-23871 تكشف IP الجوال برسالة رد إعلان مصمّمة — مستغلة فعلياً (CISA 9 ديسمبر)، الحل التحديث لـ 2.26.17.4",
+    "metaphor": "نبضات رادار حمراء حول جوال فيه IP مضيء",
+    "cover_bg": "#F1F9F4 نعناعي فاتح",
+    "display_font": "Rubik 900",
+    "cover_layout": "عنوان علوي + جوال داكن بصورة المصفوفة + حلقات حمراء + شارة تنبيه",
+    "photos": [
+      "unsplash 1526374965328-7f61d4dc18c5 (matrix green)"
+    ],
+    "real_assets": [
+      "whatsapp-color.svg",
+      "avatar.png"
+    ],
+    "format": "carousel",
+    "bank": "news",
+    "motion": "static"
   }
 ]
