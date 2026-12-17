@@ -1,0 +1,135 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>:root{--ink:#0E1250;--cob:#1E3BFF;--navy:#0A1470;--mint:#7CF2C0;--bg:#F4F6FF;--mu:#5A5F9A;--amb:#FFC933;--red:#E5484D;--gr:#18A36B}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;font-family:'IBM Plex Sans Arabic',sans-serif;-webkit-font-smoothing:antialiased}
+.slide{width:1080px;height:1920px;position:relative;overflow:hidden;direction:rtl;color:var(--ink);background:radial-gradient(90% 50% at 50% 40%,#FFFFFF 0%,var(--bg) 62%,#DCE2FF 100%)}
+.en{font-family:'Space Grotesk';direction:ltr;unicode-bidi:isolate;font-weight:700}
+.tag{position:absolute;top:252px;right:80px;display:flex;align-items:center;gap:12px;padding:8px 26px 12px 20px;border-radius:40px;background:var(--ink);color:#fff;font:700 30px 'IBM Plex Sans Arabic';z-index:3}
+.tag img{width:36px;height:36px}
+.pg{position:absolute;top:262px;left:80px;font:700 30px 'Space Grotesk';color:var(--mu);direction:ltr;z-index:3}
+h2{position:absolute;top:330px;right:80px;left:80px;font:900 108px/1.2 'Cairo',sans-serif;z-index:2}
+h2 em{font-style:normal;color:var(--cob)}
+.vis{position:absolute;top:600px;left:80px;right:80px;height:480px;display:flex;align-items:center;justify-content:center}
+.txt{position:absolute;top:1105px;left:80px;right:80px;height:290px;display:flex;flex-direction:column;justify-content:center;gap:14px}
+.big{font:800 44px/1.4 'IBM Plex Sans Arabic';text-align:center}
+.big b{color:var(--cob)}
+.sm{font:600 30px/1.45 'IBM Plex Sans Arabic';text-align:center;color:var(--mu)}
+.row{display:flex;align-items:center;gap:20px;background:#fff;border-radius:24px;padding:12px 24px 16px;box-shadow:0 10px 24px rgba(14,18,80,.1);font:700 34px/1.35 'IBM Plex Sans Arabic'}
+.row .n{flex:none;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:#fff;font:800 32px 'Space Grotesk'}
+.row b{color:var(--cob)}
+.lbl{font:600 26px 'IBM Plex Sans Arabic';color:var(--mu);text-align:center;margin-top:8px}
+/* chat bubble mock */
+.wa{width:100%;background:#EFE6D8;border-radius:30px;overflow:hidden;box-shadow:0 24px 46px rgba(14,18,80,.28)}
+.wa .hd{background:#1D6F5C;color:#fff;padding:16px 24px 20px;display:flex;align-items:center;gap:16px;font:800 34px 'IBM Plex Sans Arabic'}
+.wa .hd i{width:54px;height:54px;border-radius:50%;background:#A9D8C9;display:block}
+.wa .bd{padding:22px 20px 26px;display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.wa .m{background:#D8F5C9;border-radius:20px 20px 20px 6px;padding:12px 20px 16px;font:700 38px/1.4 'IBM Plex Sans Arabic'}
+.wa .sc{display:flex;align-items:center;gap:12px;background:#fff;border-radius:18px;padding:8px 18px 12px;font:800 30px 'IBM Plex Sans Arabic';color:var(--cob)}
+.wa .sc span{font-size:36px;line-height:1}
+/* 1 */
+.s1{background:radial-gradient(90% 60% at 50% 42%,#4A66FF 0%,var(--cob) 45%,var(--navy) 100%);color:#fff}
+.s1 .tag{background:#fff;color:var(--ink)}
+.s1 .pg{color:#C6CEFF}
+.s1 h1{position:absolute;top:330px;right:80px;left:40px;font:900 100px/1.2 'Cairo',sans-serif}
+.s1 h1 em{font-style:normal;color:var(--mint)}
+.s1 .clock{position:absolute;left:120px;top:760px;width:430px;height:430px;border-radius:50%;overflow:hidden;border:12px solid #fff;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.s1 .clock img{width:100%;height:100%;object-fit:cover;object-position:10% 60%;transform:scale(1.15)}
+.s1 .bub{position:absolute;right:70px;top:960px;width:470px;background:#D8F5C9;color:var(--ink);border-radius:30px 30px 6px 30px;padding:18px 26px 22px;font:800 42px/1.35 'IBM Plex Sans Arabic';box-shadow:0 22px 44px rgba(0,0,0,.35)}
+.s1 .bub small{display:flex;align-items:center;gap:10px;margin-top:8px;font:700 28px 'Space Grotesk';color:var(--cob);direction:ltr;justify-content:flex-end}
+.s1 .chip{position:absolute;top:1318px;left:0;right:0;text-align:center}
+.s1 .chip span{display:inline-block;padding:6px 36px 14px;border-radius:30px;background:var(--mint);color:var(--ink);font:800 42px 'IBM Plex Sans Arabic'}
+.s1 .swipe{position:absolute;top:1404px;left:80px;padding:8px 24px 12px;border-radius:30px;background:#fff;font:800 34px/1 'IBM Plex Sans Arabic';color:var(--ink)}
+.s1 .hbar{position:absolute;top:1404px;right:80px;display:flex;gap:26px;align-items:center;padding:12px 28px;border-radius:14px;background:#fff;color:var(--ink);font:700 28px 'IBM Plex Sans Arabic'}
+/* 2 */
+.s2 .vis{gap:30px;justify-content:space-between}
+.s2 .ph{width:480px;height:440px;border-radius:32px;overflow:hidden;box-shadow:0 20px 40px rgba(14,18,80,.3)}
+.s2 .ph img{width:100%;height:100%;object-fit:cover;object-position:30% 60%}
+.s2 .ques{flex:1;text-align:center;display:flex;flex-direction:column;gap:14px;align-items:center}
+.s2 .ques .x{font:900 150px/1 'Cairo';color:var(--cob)}
+.s2 .ques .w{font:800 40px/1.35 'IBM Plex Sans Arabic'}
+/* 4 path */
+.pc{width:100%;background:var(--ink);color:#fff;border-radius:34px;padding:30px 36px 36px;box-shadow:0 22px 40px rgba(14,18,80,.3)}
+.pc .lab{display:inline-block;background:var(--amb);color:var(--ink);padding:4px 26px 10px;border-radius:24px;font:800 34px 'IBM Plex Sans Arabic';margin-bottom:18px}
+.pc .stp{display:flex;flex-direction:column;gap:12px}
+.pc .stp div{font:800 42px/1.4 'IBM Plex Sans Arabic';display:flex;gap:16px;align-items:center}
+.pc .stp b{flex:none;width:52px;height:52px;border-radius:50%;background:var(--mint);color:var(--ink);display:grid;place-items:center;font:800 30px 'Space Grotesk'}
+/* 5 list */
+.sl{width:100%;background:#fff;border-radius:30px;box-shadow:0 22px 40px rgba(14,18,80,.2);padding:8px 28px}
+.sl .it{display:flex;align-items:center;gap:18px;padding:18px 0;border-bottom:2px solid #E6E9FF;font:700 34px/1.3 'IBM Plex Sans Arabic'}
+.sl .it:last-child{border:none}
+.sl .it small{display:block;font:600 26px 'IBM Plex Sans Arabic';color:var(--mu)}
+.sl .it .t{margin-right:auto;margin-left:0;font:800 28px 'Space Grotesk';color:var(--cob);direction:ltr;white-space:nowrap}
+.sl .it .x{flex:none;width:44px;height:44px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font:900 26px 'Space Grotesk'}
+/* 6 */
+.s6 .list{position:absolute;top:610px;left:80px;right:80px;display:flex;flex-direction:column;gap:22px}
+.s6 .ck{display:flex;align-items:center;gap:26px;background:#fff;border-radius:28px;padding:24px 30px 28px;box-shadow:0 12px 26px rgba(14,18,80,.1);font:800 42px/1.3 'IBM Plex Sans Arabic'}
+.s6 .ck i{flex:none;width:76px;height:76px;border-radius:20px;background:var(--cob);display:grid;place-items:center;font:900 48px 'Space Grotesk';color:#fff;font-style:normal}
+.s6 .ck.x i{background:var(--red)}
+.s6 .save{position:absolute;top:1300px;left:80px;right:80px;text-align:center;font:800 36px 'IBM Plex Sans Arabic';color:var(--cob)}
+/* 7 */
+.s7{background:linear-gradient(180deg,#0A1470 0%,#1E3BFF 70%,#4A66FF 100%);color:#fff}
+.s7 .tag{background:#fff;color:var(--ink)}
+.s7 .pg{color:#C6CEFF}
+.s7 h2{text-align:center;color:#fff}
+.s7 h2 em{color:var(--mint)}
+.s7 .ring{position:absolute;top:640px;left:50%;width:400px;height:400px;margin-left:-200px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 16px rgba(124,242,192,.25),0 0 80px rgba(124,242,192,.3)}
+.s7 .face{position:absolute;top:14px;left:14px;width:372px;height:372px;border-radius:50%;overflow:hidden;background:var(--ink)}
+.s7 .face img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.s7 .nm{position:absolute;top:1075px;left:0;right:0;text-align:center;font:900 92px/1.15 'Cairo',sans-serif}
+.s7 .ds{position:absolute;top:1200px;left:0;right:0;text-align:center;font:700 34px 'IBM Plex Sans Arabic';color:#DDE2FF}
+.s7 .ask{position:absolute;top:1262px;left:60px;right:60px;text-align:center;font:800 40px/1.4 'IBM Plex Sans Arabic';color:var(--amb)}
+.s7 .soc{position:absolute;top:1340px;left:0;right:0;display:flex;justify-content:center}
+.s7 .soc>div{display:flex;gap:26px;align-items:center;padding:12px 30px;border-radius:14px;background:#fff;color:var(--ink);font:700 30px 'IBM Plex Sans Arabic'}
+.sl .it{font-size:40px;padding:24px 0}
+.sl .it small{font-size:28px}
+.sl .it .t{font-size:30px}
+.sl .it .x{width:56px;height:56px;font-size:32px}
+.sl{padding:14px 30px}
+</style></head><body><section class="slide s1"><div class="tag"><img src="assets/whatsapp-color.svg" alt="">واتساب · جدولة الرسائل</div>
+<h1>رسالة وأنت نايم؟<br><em>واتساب يجدولها</em></h1>
+<div class="clock"><img src="assets/clock.jpg" alt=""></div>
+<div class="bub">صباح الخير يا غالي ☀️<small>⏰ 6:00 AM</small></div>
+<div class="chip"><span>جديد: جدولة رسائل واتساب</span></div>
+<div class="swipe">اسحب ←</div><div class="hbar">{{HANDLES}}</div></section><section class="slide s2"><div class="tag"><img src="assets/whatsapp-color.svg" alt="">واتساب · جدولة الرسائل</div><div class="pg">2/7</div>
+<h2>وش الجديد<br><em>في واتساب؟</em></h2>
+<div class="vis"><div class="ph"><img src="assets/cat.jpg" alt=""></div>
+ <div class="ques"><div class="x">⏰</div><div class="w">رسالتك تطلع<br>وأنت نايم</div></div></div>
+<div class="txt">
+ <div class="row"><span class="n">1</span><span>من <b>10 دقائق</b> إلى <b>14 يوم</b></span></div>
+ <div class="row"><span class="n">2</span><span>في المحادثات <b>الفردية والقروبات</b></span></div>
+ <div class="row"><span class="n">3</span><span>تنرسل حتى لو <b>جوالك مطفي</b></span></div>
+</div></section><section class="slide s3"><div class="tag"><img src="assets/whatsapp-color.svg" alt="">واتساب · جدولة الرسائل</div><div class="pg">3/7</div>
+<h2>مثال: تهنئة<br><em>الساعة 6 الصبح</em></h2>
+<div class="vis"><div class="wa"><div class="hd"><i></i>أبو خالد</div>
+<div class="bd"><div class="m">كل عام وأنت بخير يا بو خالد 🎂</div><div class="sc"><span>⏰</span>مجدولة: الخميس 6:00 ص</div></div></div></div>
+<div class="txt">
+ <div class="big">تكتبها الليلة <b>وتوصله وقت ما تبغى</b></div>
+ <div class="sm">مثال توضيحي</div>
+</div></section><section class="slide s4"><div class="tag"><img src="assets/whatsapp-color.svg" alt="">واتساب · جدولة الرسائل</div><div class="pg">4/7</div>
+<h2>جدولها<br><em>في 3 خطوات</em></h2>
+<div class="vis"><div class="pc"><span class="lab">قلها كذا</span>
+<div class="stp"><div><b>1</b>اكتب الرسالة</div><div><b>2</b>اضغط مطولاً على زر الإرسال</div><div><b>3</b>اختر الوقت</div></div></div></div>
+<div class="txt">
+ <div class="big">تدعم <b>النص والروابط والصور والفيديو</b></div>
+ <div class="sm">المستندات غير مدعومة حالياً بحسب التغطية</div>
+</div></section><section class="slide s5"><div class="tag"><img src="assets/whatsapp-color.svg" alt="">واتساب · جدولة الرسائل</div><div class="pg">5/7</div>
+<h2>غيّرت رأيك؟<br><em>ألغها</em></h2>
+<div class="vis"><div class="sl">
+<div class="it"><div>كل عام وأنت بخير<small>أبو خالد</small></div><span class="t">Thu 6:00 AM</span><span class="x">×</span></div>
+<div class="it"><div>لا تنسى الموعد<small>قروب العائلة</small></div><span class="t">Sat 9:00 PM</span><span class="x">×</span></div></div></div>
+<div class="txt">
+ <div class="big">القائمة تحت <b>صورة حسابك ← الرسائل المجدولة</b></div>
+ <div class="sm">بحسب مركز المساعدة (قد يختلف المكان) · واجهة توضيحية</div>
+</div></section><section class="slide s6"><div class="tag"><img src="assets/whatsapp-color.svg" alt="">واتساب · جدولة الرسائل</div><div class="pg">6/7</div>
+<h2>احفظ<br><em>قبل ما تجدول</em></h2>
+<div class="list">
+ <div class="ck"><i>✓</i>جدول التهاني والمواعيد</div>
+ <div class="ck"><i>✓</i>في القروب: يصلها من كانوا أعضاء</div>
+ <div class="ck x"><i>✗</i>لا تجدول مستندات</div>
+ <div class="ck"><i>✓</i>حدّث واتساب أولاً</div>
+</div>
+<div class="save">اضغط حفظ 🔖 وأرسلها لمن ينسى المواعيد</div></section><section class="slide s7" data-handles="off"><div class="tag"><img src="assets/whatsapp-color.svg" alt="">واتساب · جدولة الرسائل</div><div class="pg">7/7</div>
+<h2>رسائلك<br><em>تشتغل بدالك</em></h2>
+<div class="ring"><div class="face"><img src="{{AVATAR}}" alt=""></div></div>
+<div class="nm">علي التميمي</div><div class="ds">كل يوم جديد التقنية يوصلك</div>
+<div class="ask">لمن بتجدول أول رسالة؟ 👇</div>
+<div class="soc"><div>{{HANDLES}}</div></div></section></body></html>

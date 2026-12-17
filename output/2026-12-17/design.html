@@ -1,0 +1,167 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>:root{--ink:#08140E;--am:#3DDC84;--am2:#0B7A3E;--ic:#E7F4EC;--bg:#F1F9F4;--mu:#4F6258;--line:#CFE5D8;--ok:#0B7A3E;--rd:#E5383B;--yl:#FFC933;--bl:#2F6BFF}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;font-family:'Rubik',sans-serif}
+.slide{width:1080px;height:1920px;position:relative;overflow:hidden;direction:rtl;color:var(--ink);background:linear-gradient(180deg,#FFFFFF 0%,var(--bg) 100%)}
+.en{font-family:'Space Grotesk';direction:ltr;unicode-bidi:isolate;font-weight:700}
+.tag{position:absolute;top:252px;right:80px;padding:8px 28px 12px;border-radius:40px;background:var(--ink);color:var(--am);font:700 30px 'Rubik';z-index:3}
+.pg{position:absolute;top:262px;left:80px;font:600 30px 'Space Grotesk';color:var(--mu);direction:ltr;z-index:3}
+h2{position:absolute;top:330px;right:80px;left:80px;font:900 112px/1.22 'Rubik',sans-serif;z-index:2}
+h2 em{font-style:normal;color:var(--am2)}
+.vis{position:absolute;top:620px;left:80px;right:80px;height:460px;display:flex;align-items:center;justify-content:center;gap:22px}
+.txt{position:absolute;top:1105px;left:80px;right:80px;height:290px;display:flex;flex-direction:column;justify-content:center;gap:16px}
+.big{font:700 46px/1.45 'Rubik';text-align:center}
+.big b{color:var(--am2)}
+.sm{font:500 30px/1.5 'Rubik';text-align:center;color:var(--mu)}
+.card{background:#fff;border-radius:30px;box-shadow:0 14px 34px rgba(14,17,22,.1);border:3px solid var(--ink)}
+.rows{display:flex;flex-direction:column;gap:20px;width:100%}
+.it{display:flex;align-items:center;gap:24px;padding:26px 30px 30px;font:700 44px/1.35 'Rubik'}
+.it .n{flex:none;width:74px;height:74px;border-radius:50%;background:var(--ink);color:var(--am);display:grid;place-items:center;font:700 40px 'Space Grotesk'}
+.it b{color:var(--am2)}
+.r4{gap:15px}.r4 .it{padding:14px 28px 18px;font-size:38px}.r4 .it .n{width:62px;height:62px;font-size:34px}
+.see{background:#fff;border:3px dashed var(--ink);border-radius:26px;padding:18px 28px 24px;text-align:center;font:700 40px/1.45 'Rubik'}
+.see span{display:inline-block;background:var(--ink);color:var(--am);border-radius:14px;padding:0 18px 6px;margin-left:10px;font-size:32px}
+.see span.en{display:inline;background:none;color:var(--am2);padding:0;margin:0;font-size:inherit}
+/* compare */
+.cmp{flex:1;height:450px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;padding:0 16px}
+.cmp.hi{background:var(--ink);color:#fff;border-color:var(--am)}
+.cmp .st{font:700 34px 'Rubik';padding:2px 22px 8px;border-radius:18px;background:var(--ic);color:var(--ink)}
+.cmp.hi .st{background:var(--am);color:var(--ink)}
+.cmp .ico{font-size:100px;line-height:1}
+.cmp .t{font:800 44px/1.3 'Rubik'}
+.cmp .d{font:600 32px/1.4 'Rubik';color:var(--mu)}
+.cmp.hi .d{color:#CFC5DA}
+.flow{display:flex;gap:12px;width:100%;align-items:stretch}
+.fb{flex:1;height:440px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:0 12px}
+.fb .ico{font-size:100px;line-height:1}
+.fb .t{font:700 38px/1.35 'Rubik'}
+.fb .d{font:600 30px/1.35 'Rubik';color:var(--mu)}
+.arr{align-self:center;font:700 46px 'Space Grotesk';color:var(--am2)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;width:100%}
+.tile{height:215px;display:flex;align-items:center;gap:20px;padding:0 26px;font:700 40px/1.3 'Rubik'}
+.tile .ico{font-size:76px;line-height:1;flex:none}
+.tile small{display:block;font:600 28px 'Rubik';color:var(--mu)}
+/* 1 */
+.s1{background:linear-gradient(180deg,#F1F9F4 0%,#DDF1E5 100%);color:var(--ink)}
+.s1 .tag{background:var(--ink);color:var(--am)}
+.s1 .pg{color:var(--mu)}
+.s1 h1{position:absolute;top:330px;right:80px;left:40px;font:900 116px/1.22 'Rubik',sans-serif}
+.s1 h1 em{font-style:normal;color:var(--rd)}
+.ph{position:absolute;left:50%;margin-left:-190px;top:700px;width:380px;height:610px;border-radius:56px;background:#000;border:12px solid var(--ink);overflow:hidden;box-shadow:0 30px 60px rgba(8,20,14,.35);z-index:3}
+.ph .bg{position:absolute;inset:0;background:url(assets/matrix.jpg) 50% 50%/cover;opacity:.95}
+.ph .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.2),rgba(0,0,0,.65))}
+.ph .ipc{position:absolute;left:0;right:0;top:230px;text-align:center;font:900 150px/1 'Space Grotesk';color:#3DDC84;text-shadow:0 0 30px rgba(61,220,132,.8)}
+.ph .ipl{position:absolute;left:0;right:0;top:400px;text-align:center;font:700 40px 'Rubik';color:#fff}
+.ring{position:absolute;left:50%;top:1005px;border-radius:50%;border:6px solid var(--rd);transform:translate(-50%,-50%);z-index:2}
+.r1{width:520px;height:520px;opacity:.85}.r2{width:700px;height:700px;opacity:.5}.r3{width:830px;height:830px;opacity:.25}
+.s1 .lg{position:absolute;top:760px;left:80px;width:130px;height:130px;border-radius:36px;background:#fff;display:grid;place-items:center;box-shadow:0 14px 30px rgba(8,20,14,.25);z-index:5}
+.s1 .lg img{width:86px;height:86px}
+.s1 .alert{position:absolute;top:1060px;right:70px;z-index:5;background:var(--rd);color:#fff;padding:10px 30px 16px;border-radius:26px;font:800 36px 'Rubik';transform:rotate(-5deg);box-shadow:0 14px 30px rgba(229,56,59,.4)}
+.s1 .chip{position:absolute;top:1340px;left:0;right:0;text-align:center;z-index:4}
+.s1 .chip span{display:inline-block;padding:6px 36px 12px;border-radius:30px;background:var(--ink);color:var(--am);font:700 36px 'Rubik'}
+.s1 .swipe{position:absolute;top:1404px;left:80px;padding:8px 24px 12px;border-radius:30px;background:var(--ink);font:700 30px/1 'Rubik';color:#fff}
+.s1 .hbar{position:absolute;top:1404px;right:80px;display:flex;gap:26px;align-items:center;padding:12px 28px;border-radius:14px;background:var(--ink);color:#fff;font:600 28px 'Rubik'}
+.bub{max-width:100%;padding:18px 24px 22px;border-radius:26px;font:700 38px/1.4 'Rubik';text-align:center}
+.bub.in{background:#fff;border:3px solid var(--ink)}
+.bub.ad{background:var(--ic);border:3px dashed var(--rd);font-size:34px;color:var(--ink)}
+/* mini thumbs on content slides */
+.mt{width:100%;height:100%;border-radius:20px;display:grid;place-items:center;position:relative;overflow:hidden}
+.mt .em{font-size:120px;line-height:1}
+.mt .tx{font:900 70px/1 'Rubik';color:#16131D}
+.who{flex:1;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+.who .av{font-size:70px;line-height:1}
+.who .lb{font:800 34px 'Rubik'}
+.who .box{width:100%;height:210px;padding:10px}
+.sees{font:700 30px 'Rubik';color:var(--mu)}
+.two{display:flex;gap:22px;width:100%;height:100%}
+.col{flex:1;display:flex;flex-direction:column;gap:20px;padding:34px 18px;justify-content:flex-start}
+.col h3{font:900 56px/1.2 'Rubik';text-align:center;padding-bottom:10px}
+.col .li{font:800 40px/1.3 'Rubik';text-align:center;background:var(--ic);border-radius:18px;padding:16px 8px 20px}
+.col.ok h3{color:var(--ok)} .col.no h3{color:var(--mu)}
+.col.ok{border-color:var(--ok)}
+/* 6 */
+.s6 .list{position:absolute;top:620px;left:80px;right:80px;display:flex;flex-direction:column;gap:20px}
+.s6 .ck{display:flex;align-items:center;gap:24px;padding:20px 28px 24px;font:700 40px/1.35 'Rubik'}
+.s6 .ck i{flex:none;width:70px;height:70px;border-radius:50%;background:var(--ink);display:grid;place-items:center;font:700 40px 'Space Grotesk';color:var(--am);font-style:normal}
+.s6 .ck.m i{background:var(--am);color:var(--ink)}
+.s6 .save{position:absolute;top:1336px;left:80px;right:80px;text-align:center;font:700 36px 'Rubik';color:var(--am2)}
+/* 7 */
+.s7{background:linear-gradient(180deg,#08140E 0%,#12261B 100%);color:#fff}
+.s7 .tag{background:var(--am);color:var(--ink)}
+.s7 .pg{color:#A89FB3}
+.s7 h2{text-align:center;color:#fff}
+.s7 h2 em{color:var(--am)}
+.s7 .rg{position:absolute;top:640px;left:50%;width:400px;height:400px;margin-left:-200px;border-radius:50%;background:var(--am);box-shadow:0 0 0 14px rgba(61,220,132,.28),0 0 80px rgba(61,220,132,.35)}
+.s7 .face{position:absolute;top:14px;left:14px;width:372px;height:372px;border-radius:50%;overflow:hidden;background:var(--ink)}
+.s7 .face img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.s7 .nm{position:absolute;top:1068px;left:0;right:0;text-align:center;font:900 92px/1.25 'Rubik',sans-serif}
+.s7 .ds{position:absolute;top:1205px;left:0;right:0;text-align:center;font:600 34px 'Rubik';color:#CFC5DA}
+.s7 .ask{position:absolute;top:1268px;left:60px;right:60px;text-align:center;font:700 42px/1.45 'Rubik';color:var(--am)}
+.s7 .soc{position:absolute;top:1345px;left:0;right:0;display:flex;justify-content:center}
+.s7 .soc>div{display:flex;gap:26px;align-items:center;padding:12px 30px;border-radius:14px;background:#fff;color:var(--ink);font:600 30px 'Rubik'}
+
+.s6 .ck.m i{background:var(--rd);color:#fff}
+.col.bad{border-color:var(--rd)} .col.bad h3{color:var(--rd)}
+.s7 .ds{color:#B9CFC2}.s7 .pg{color:#8FB09E}
+.stk{display:flex;flex-direction:column;gap:16px;width:100%;align-items:stretch}
+.dn{text-align:center;font:700 34px 'Rubik';color:var(--rd)}
+</style></head><body><section class="slide s1"><div class="tag">تقنية · ثغرة <span class="en">WhatsApp</span></div>
+<h1>ثغرة في واتساب<br><em>تكشف IP جوالك!</em></h1>
+<div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div>
+<div class="ph"><div class="bg"></div><div class="shade"></div><div class="ipc">IP</div><div class="ipl">ينكشف عنوانك</div></div>
+<div class="lg"><img src="assets/whatsapp-color.svg" alt=""></div>
+<div class="alert">مستغلة فعلياً!</div>
+<div class="chip"><span>أندرويد فقط · حدّث اليوم</span></div>
+<div class="swipe">اسحب ←</div><div class="hbar">{{HANDLES}}</div></section><section class="slide s2"><div class="tag">تقنية · ثغرة <span class="en">WhatsApp</span></div><div class="pg">2/7</div>
+<h2>وش<br><em>اللي صار؟</em></h2>
+<div class="vis"><div class="flow">
+<div class="card fb"><div class="ico">✉️</div><div class="t">رسالة مصمّمة</div><div class="d">تشبه رد إعلان</div></div>
+<div class="arr">←</div>
+<div class="card fb"><div class="ico">📥</div><div class="t">جوالك يجلب ملف</div><div class="d">من سيرفر غريب</div></div>
+<div class="arr">←</div>
+<div class="card fb"><div class="ico">👁️</div><div class="t">السيرفر يشوف</div><div class="d">IP جوالك</div></div></div></div>
+<div class="txt">
+ <div class="big">استغلوها مع رسائل <b>سبام</b> حسب واتساب</div>
+ <div class="sm">أضافتها <span class="en">CISA</span> لقائمة الثغرات المستغلة 9 ديسمبر</div>
+</div></section><section class="slide s3"><div class="tag">تقنية · ثغرة <span class="en">WhatsApp</span></div><div class="pg">3/7</div>
+<h2>وش الخطر<br><em>الحقيقي؟</em></h2>
+<div class="vis"><div class="two">
+<div class="card col bad"><h3>ينكشف</h3><div class="li">عنوان <span class="en">IP</span></div><div class="li">مزوّد الإنترنت</div></div>
+<div class="card col ok"><h3>ما ينكشف</h3><div class="li">محادثاتك</div><div class="li">صورك وملفاتك</div></div></div></div>
+<div class="txt">
+ <div class="big">تقييمها <b>منخفض</b> (3.5 عند ميتا) لكن مستغلة</div>
+ <div class="sm">عنوان <span class="en">IP</span> يدل غالباً على المزوّد والمنطقة · حسب التقارير</div>
+</div></section><section class="slide s4"><div class="tag">تقنية · ثغرة <span class="en">WhatsApp</span></div><div class="pg">4/7</div>
+<h2>مثال:<br><em>رسالة غريبة</em></h2>
+<div class="vis"><div class="stk">
+<div class="bub ad">↩️ رد على إعلان · من رقم غير محفوظ</div>
+<div class="dn">↓</div>
+<div class="bub in">جوالك يفتحها ويجلب ملفاً بصمت</div>
+<div class="dn">↓</div>
+<div class="bub in" style="border-color:#E5383B;color:#E5383B">المهاجم يسجّل عنوان <span class="en">IP</span> جوالك</div></div></div>
+<div class="txt">
+ <div class="big">حتى لو ما ضغطت أو ردّيت</div>
+ <div class="sm">واجهة توضيحية مبسّطة · حسب وصف التقارير</div>
+</div></section><section class="slide s5"><div class="tag">تقنية · ثغرة <span class="en">WhatsApp</span></div><div class="pg">5/7</div>
+<h2>كيف<br><em>أحمي نفسي؟</em></h2>
+<div class="vis"><div class="rows r4">
+<div class="card it"><span class="n">1</span><span>افتح <b class="en">Google Play</b></span></div>
+<div class="card it"><span class="n">2</span><span>ابحث <b class="en">WhatsApp</b> واضغط <b>تحديث</b></span></div>
+<div class="card it"><span class="n">3</span><span>كذلك <b class="en">WhatsApp Business</b></span></div>
+<div class="card it"><span class="n">4</span><span>تأكد: الإصدار <b class="en">2.26.17.4</b> أو أحدث</span></div></div></div>
+<div class="txt">
+ <div class="see"><span>أين الإصدار؟</span>واتساب ← الإعدادات ← مساعدة ← معلومات التطبيق</div>
+ <div class="sm">الثغرة مذكورة على أندرويد فقط · الأسماء حسب الواجهة</div>
+</div></section><section class="slide s6"><div class="tag">تقنية · ثغرة <span class="en">WhatsApp</span></div><div class="pg">6/7</div>
+<h2>احفظها<br><em>وحدّث الآن</em></h2>
+<div class="list">
+ <div class="card ck"><i>✓</i>حدّث واتساب من <span class="en">Play</span></div>
+ <div class="card ck"><i>✓</i>حدّث <span class="en">WhatsApp Business</span> كذلك</div>
+ <div class="card ck"><i>✓</i>الإصدار <span class="en">2.26.17.4</span> أو أحدث</div>
+ <div class="card ck m"><i>!</i>لا تتفاعل مع رسائل أرقام غريبة</div>
+</div>
+<div class="save">اضغط حفظ 🔖 وأرسلها لأهلك على أندرويد</div></section><section class="slide s7" data-handles="off"><div class="tag">تقنية · ثغرة <span class="en">WhatsApp</span></div><div class="pg">7/7</div>
+<h2>حدّثت<br><em>واتساب؟</em></h2>
+<div class="rg"><div class="face"><img src="{{AVATAR}}" alt=""></div></div>
+<div class="nm">علي التميمي</div><div class="ds">كل يوم جديد التقنية يوصلك</div>
+<div class="ask">وش رقم الإصدار عندك؟ اكتبه 👇</div>
+<div class="soc"><div>{{HANDLES}}</div></div></section></body></html>

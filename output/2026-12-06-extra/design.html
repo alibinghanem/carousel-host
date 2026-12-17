@@ -1,0 +1,126 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>:root{--ink:#2B3A33;--sg:#6F8F7A;--sg2:#4F6F5B;--sand:#F4EFE6;--tc:#B9764A;--mu:#6A7770;--line:#E3DCCD}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;font-family:'IBM Plex Sans Arabic',sans-serif}
+.slide{width:1080px;height:1920px;position:relative;overflow:hidden;direction:rtl;color:var(--ink);background:linear-gradient(180deg,#FBF8F2 0%,var(--sand) 100%)}
+.en{font-family:'Space Grotesk';direction:ltr;unicode-bidi:isolate;font-weight:700}
+.tag{position:absolute;top:252px;right:80px;padding:8px 28px 12px;border-radius:40px;background:#fff;border:3px solid var(--sg);color:var(--sg2);font:700 30px 'IBM Plex Sans Arabic';z-index:3}
+.pg{position:absolute;top:262px;left:80px;font:600 30px 'Space Grotesk';color:var(--mu);direction:ltr;z-index:3}
+h2{position:absolute;top:330px;right:80px;left:80px;font:700 112px/1.3 'Noto Naskh Arabic',serif;z-index:2}
+h2 em{font-style:normal;color:var(--tc)}
+.vis{position:absolute;top:610px;left:80px;right:80px;height:470px;display:flex;align-items:center;justify-content:center;gap:24px}
+.txt{position:absolute;top:1105px;left:80px;right:80px;height:290px;display:flex;flex-direction:column;justify-content:center;gap:14px}
+.big{font:700 46px/1.5 'IBM Plex Sans Arabic';text-align:center}
+.big b{color:var(--tc)}
+.sm{font:500 30px/1.5 'IBM Plex Sans Arabic';text-align:center;color:var(--mu)}
+.card{background:#fff;border-radius:34px;box-shadow:0 14px 40px rgba(43,58,51,.1);border:2px solid var(--line)}
+/* 2 */
+.num{display:flex;align-items:center;gap:36px;width:100%;padding:36px 44px}
+.num .c{flex:none;width:260px;height:260px;border-radius:50%;background:var(--sg);color:#fff;display:grid;place-items:center;text-align:center;font:700 130px/1 'Space Grotesk'}
+.num .c small{display:block;font:600 40px 'IBM Plex Sans Arabic';margin-top:-6px}
+.num .l{flex:1;display:flex;flex-direction:column;gap:20px;font:600 38px/1.4 'IBM Plex Sans Arabic'}
+.num .l div::before{content:"✓";color:var(--sg2);font-weight:800;margin-left:14px}
+/* 3 */
+.lst{width:100%;display:flex;flex-direction:column;gap:20px}
+.it{display:flex;align-items:center;gap:26px;padding:22px 34px 26px;font:600 40px/1.35 'IBM Plex Sans Arabic'}
+.it .i{flex:none;width:92px;height:92px;border-radius:26px;background:#EAF0EC;display:grid;place-items:center;font-size:54px}
+/* 4 */
+.tl{width:100%;padding:44px 40px 46px}
+.tl .bar{display:flex;height:70px;border-radius:35px;overflow:hidden;direction:rtl}
+.tl .a{flex:3;background:var(--sg);color:#fff;display:grid;place-items:center;font:700 32px 'IBM Plex Sans Arabic'}
+.tl .b{flex:1.5;background:var(--tc);color:#fff;display:grid;place-items:center;font:800 32px 'IBM Plex Sans Arabic'}
+.tl .ar{display:flex;justify-content:space-between;margin-top:20px;font:600 28px 'IBM Plex Sans Arabic';color:var(--mu)}
+.tl .q{margin-top:30px;text-align:center;font:700 42px/1.45 'IBM Plex Sans Arabic'}
+.tl .q b{color:var(--tc)}
+/* 5 */
+.pc{width:100%;background:var(--sg2);color:#fff;border-radius:34px;padding:38px 40px 42px;box-shadow:0 18px 40px rgba(43,58,51,.22)}
+.pc .lab{display:inline-block;background:#fff;color:var(--sg2);padding:4px 28px 10px;border-radius:24px;font:800 36px 'IBM Plex Sans Arabic';margin-bottom:26px}
+.pc .stp{display:flex;flex-direction:column;gap:24px}
+.pc .stp div{font:600 42px/1.4 'IBM Plex Sans Arabic';display:flex;gap:20px;align-items:flex-start}
+.pc .stp b{flex:none;width:62px;height:62px;border-radius:50%;background:#fff;color:var(--sg2);display:grid;place-items:center;font:800 34px 'Space Grotesk'}
+.pc .stp div:nth-child(2){font-weight:800;color:#FFE9C7}
+/* 1 */
+.s1 h1{position:absolute;top:330px;right:80px;left:60px;font:700 108px/1.28 'Noto Naskh Arabic',serif}
+.s1 h1 em{font-style:normal;color:var(--tc)}
+.s1 .ph{position:absolute;top:800px;left:80px;right:80px;height:470px;border-radius:44px;overflow:hidden;box-shadow:0 24px 56px rgba(43,58,51,.25)}
+.s1 .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 62%}
+.s1 .chip{position:absolute;top:1308px;left:0;right:0;text-align:center}
+.s1 .chip span{display:inline-block;padding:8px 38px 14px;border-radius:34px;background:var(--sg2);color:#fff;font:700 38px 'IBM Plex Sans Arabic'}
+.s1 .swipe{position:absolute;top:1404px;left:80px;padding:8px 26px 12px;border-radius:30px;background:#fff;border:3px solid var(--sg);font:700 32px/1 'IBM Plex Sans Arabic';color:var(--sg2)}
+.s1 .hbar{position:absolute;top:1404px;right:80px;display:flex;gap:26px;align-items:center;padding:12px 28px;border-radius:14px;background:var(--ink);color:#fff;font:600 28px 'IBM Plex Sans Arabic'}
+/* 6 */
+.s6 .list{position:absolute;top:620px;left:80px;right:80px;display:flex;flex-direction:column;gap:22px}
+.s6 .ck{display:flex;align-items:center;gap:26px;padding:24px 32px 28px;font:600 40px/1.35 'IBM Plex Sans Arabic'}
+.s6 .ck i{flex:none;width:72px;height:72px;border-radius:50%;background:var(--sg);display:grid;place-items:center;font:700 40px 'Space Grotesk';color:#fff;font-style:normal}
+.s6 .ck.m i{background:var(--tc)}
+.s6 .save{position:absolute;top:1310px;left:80px;right:80px;text-align:center;font:700 36px 'IBM Plex Sans Arabic';color:var(--tc)}
+/* 7 */
+.s7{background:linear-gradient(180deg,#F4EFE6 0%,#DDE7DF 100%)}
+.s7 h2{text-align:center}
+.s7 .ring{position:absolute;top:640px;left:50%;width:400px;height:400px;margin-left:-200px;border-radius:50%;background:var(--sg);box-shadow:0 0 0 14px rgba(111,143,122,.25)}
+.s7 .face{position:absolute;top:14px;left:14px;width:372px;height:372px;border-radius:50%;overflow:hidden;background:var(--ink)}
+.s7 .face img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.s7 .nm{position:absolute;top:1075px;left:0;right:0;text-align:center;font:700 92px/1.3 'Noto Naskh Arabic',serif}
+.s7 .ds{position:absolute;top:1205px;left:0;right:0;text-align:center;font:600 34px 'IBM Plex Sans Arabic';color:var(--mu)}
+.s7 .ask{position:absolute;top:1268px;left:60px;right:60px;text-align:center;font:700 40px/1.45 'IBM Plex Sans Arabic';color:var(--tc)}
+.s7 .soc{position:absolute;top:1345px;left:0;right:0;display:flex;justify-content:center}
+.s7 .soc>div{display:flex;gap:26px;align-items:center;padding:12px 30px;border-radius:14px;background:var(--ink);color:#fff;font:600 30px 'IBM Plex Sans Arabic'}
+.s1 .ph{top:740px;height:540px}
+.it{padding:14px 30px 18px;font-size:38px}
+.it .i{width:80px;height:80px;font-size:46px}
+.lst{gap:18px}
+.tl{padding:56px 44px 58px}
+.tl .bar{height:96px;border-radius:48px}
+.tl .a,.tl .b{font-size:38px}
+.tl .ar{font-size:30px;margin-top:24px}
+.tl .q{font-size:50px;margin-top:40px}
+.num .l{font-size:40px}
+.s1 .chip{top:1325px}
+</style></head><body><section class="slide s1"><div class="tag">خدمات · أبشر</div>
+<h1>سيارتك الخليجية<br>تحتاج <em>مهلة أطول؟</em></h1>
+<div class="ph"><img src="assets/road.jpg" alt=""></div>
+<div class="chip"><span>جديد في أبشر · أُعلن 2 ديسمبر</span></div>
+<div class="swipe">اسحب ←</div><div class="hbar">{{HANDLES}}</div></section><section class="slide s2"><div class="tag">خدمات · أبشر</div><div class="pg">2/7</div>
+<h2>وش الجديد<br><em>في أبشر؟</em></h2>
+<div class="vis"><div class="card num"><div class="c"><span>30<small>يوماً</small></span></div>
+<div class="l"><div>تمديد بقاء المركبة الخليجية</div><div>إلكترونياً عبر أبشر</div><div>بدون مراجعة جهة حكومية</div></div></div></div>
+<div class="txt">
+ <div class="big">تمديد يصل إلى <b>30 يوماً</b></div>
+ <div class="sm">بالتعاون مع هيئة الزكاة والضريبة والجمارك</div>
+</div></section><section class="slide s3"><div class="tag">خدمات · أبشر</div><div class="pg">3/7</div>
+<h2>من<br><em>يستفيد؟</em></h2>
+<div class="vis"><div class="lst">
+<div class="card it"><div class="i">🚗</div><span>مركبة مسجلة في إحدى دول الخليج</span></div>
+<div class="card it"><div class="i">👤</div><span>مالكها (مواطن أو مقيم) أو المفوَّض بقيادتها</span></div>
+<div class="card it"><div class="i">📅</div><span>دخلت المملكة منذ 26 أغسطس 2026</span></div></div></div>
+<div class="txt">
+ <div class="big">وفق <b>الضوابط والاشتراطات</b> المحددة</div>
+ <div class="sm">حسب إعلان وزارة الداخلية</div>
+</div></section><section class="slide s4"><div class="tag">خدمات · أبشر</div><div class="pg">4/7</div>
+<h2>متى<br><em>أقدّم؟</em></h2>
+<div class="vis"><div class="card tl"><div class="bar"><div class="a">المدة النظامية</div><div class="b">آخر 10 أيام</div></div>
+<div class="ar"><span>دخول المركبة</span><span>نهاية المدة</span></div>
+<div class="q">قدّم <b>في آخر 10 أيام</b> فقط</div></div></div>
+<div class="txt">
+ <div class="big">خلال <b>الأيام العشرة الأخيرة</b> من المدة النظامية</div>
+ <div class="sm">رسم توضيحي للفكرة</div>
+</div></section><section class="slide s5"><div class="tag">خدمات · أبشر</div><div class="pg">5/7</div>
+<h2>وين<br><em>ألقاها؟</em></h2>
+<div class="vis"><div class="pc"><span class="lab">قلها كذا</span>
+<div class="stp"><div><b>1</b>سجّل دخولك في «أبشر»</div><div><b>2</b>«طلب تمديد مهلة بقاء المركبات الخليجية»</div><div><b>3</b>استكمل الإجراءات المطلوبة</div></div></div></div>
+<div class="txt">
+ <div class="big">كله <b>إلكترونياً</b> من جوالك</div>
+ <div class="sm">اسم الخدمة كما ورد في إعلان الداخلية</div>
+</div></section><section class="slide s6"><div class="tag">خدمات · أبشر</div><div class="pg">6/7</div>
+<h2>احفظ<br><em>قبل رحلتك</em></h2>
+<div class="list">
+ <div class="card ck"><i>✓</i>تأكد من تاريخ دخول مركبتك</div>
+ <div class="card ck"><i>✓</i>قدّم في آخر 10 أيام</div>
+ <div class="card ck"><i>✓</i>جهّز بياناتك قبل الدخول</div>
+ <div class="card ck m"><i>!</i>ينطبق على مركبات دخلت من 26 أغسطس 2026</div>
+</div>
+<div class="save">اضغط حفظ 🔖 وأرسلها لمن يسافر بسيارته</div></section><section class="slide s7" data-handles="off"><div class="tag">خدمات · أبشر</div><div class="pg">7/7</div>
+<h2>سفرك أسهل<br><em>من جوالك</em></h2>
+<div class="ring"><div class="face"><img src="{{AVATAR}}" alt=""></div></div>
+<div class="nm">علي التميمي</div><div class="ds">كل يوم جديد التقنية يوصلك</div>
+<div class="ask">مين تعرفه يسافر بسيارة خليجية؟ 👇</div>
+<div class="soc"><div>{{HANDLES}}</div></div></section></body></html>
