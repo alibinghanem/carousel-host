@@ -1763,5 +1763,23 @@
     "format": "carousel",
     "bank": "news",
     "motion": "static"
+  },
+  {
+    "date": "2026-12-18",
+    "topic": "جوجل تحذّر من 5 احتيالات جديدة (تقرير 10 ديسمبر 2026): QR في رسائل شركات، مكالمة فيديو بوجه مزيف، أرقام دعم مزيفة، الدفع اللاتلامسي، متاجر الأعياد",
+    "metaphor": "شريط تحذير برتقالي/أسود فوق صورة دفع بالجوال + رقم 5 ضخم",
+    "cover_bg": "#FFF8EF كريمي دافئ",
+    "display_font": "Lalezar 400",
+    "cover_layout": "عنوان علوي + شريط تحذير + صورة كاشير + رقم 5 + شعار جوجل",
+    "photos": [
+      "unsplash 1556742049-0cfed4f6a45d (payment phone)"
+    ],
+    "real_assets": [
+      "google-color.svg",
+      "avatar.png"
+    ],
+    "format": "carousel",
+    "bank": "news",
+    "motion": "static"
   }
 ]
