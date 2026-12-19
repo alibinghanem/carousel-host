@@ -1781,5 +1781,22 @@
     "format": "carousel",
     "bank": "news",
     "motion": "static"
+  },
+  {
+    "date": "2026-12-19",
+    "topic": "ميتا Muse: موصل Interests يشارك ملخصات محادثاتك مع فيسبوك وإنستقرام لتخصيص الإعلانات (أعلنته ميتا ~17-18 ديسمبر 2026، الإعلانات لا تبدأ قبل 31 مارس)",
+    "metaphor": "فقاعة محادثة تنزل بسهم إلى بطاقة إعلان",
+    "cover_bg": "#F5F3FF لافندر فاتح",
+    "display_font": "Cairo 900",
+    "cover_layout": "عنوان علوي + إطار صورة يد وجوال مموّهة + فقاعتا شات/إعلان + سهم",
+    "photos": [
+      "unsplash 1563986768609-322da13575f3 (phone laptop hands, blurred)"
+    ],
+    "real_assets": [
+      "avatar.png"
+    ],
+    "format": "carousel",
+    "bank": "news",
+    "motion": "static"
   }
 ]
