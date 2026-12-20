@@ -1798,5 +1798,23 @@
     "format": "carousel",
     "bank": "news",
     "motion": "static"
+  },
+  {
+    "date": "2026-12-20",
+    "topic": "ChatGPT: الفيديو المباشر ومشاركة الشاشة في وضع الصوت مع GPT-Live-1.2 (نزل 18 ديسمبر 2026، للمشتركين على أيفون وأندرويد)",
+    "metaphor": "إطار تصويب كاميرا + LIVE وروبوت ينظر إليك",
+    "cover_bg": "#06222C تيل داكن",
+    "display_font": "IBM Plex Sans Arabic 700",
+    "cover_layout": "عنوان علوي + إطار تصويب بصورة روبوت + شارة LIVE + شعار OpenAI",
+    "photos": [
+      "unsplash 1485827404703-89b55fcc595e (robot)"
+    ],
+    "real_assets": [
+      "openai.svg",
+      "avatar.png"
+    ],
+    "format": "carousel",
+    "bank": "news",
+    "motion": "static"
   }
 ]
