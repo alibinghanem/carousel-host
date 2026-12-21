@@ -1816,5 +1816,22 @@
     "format": "carousel",
     "bank": "news",
     "motion": "static"
+  },
+  {
+    "date": "2026-12-21",
+    "topic": "توكلنا: خدمة حملات استدعاء المركبات والمنتجات المعيبة من وزارة التجارة (أُعلنت 17 ديسمبر 2026)",
+    "metaphor": "شريط تحذير أصفر/أسود + مثلث تنبيه على مقود سيارة",
+    "cover_bg": "#F6F7F9 رمادي فاتح بارد",
+    "display_font": "Marhey 700",
+    "cover_layout": "عنوان علوي + شريط تحذير + صورة سائق + مثلث تحذير",
+    "photos": [
+      "unsplash 1449965408869-eaa3f722e40d (driver dusk)"
+    ],
+    "real_assets": [
+      "avatar.png"
+    ],
+    "format": "carousel",
+    "bank": "news",
+    "motion": "static"
   }
 ]
