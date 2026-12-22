@@ -1833,5 +1833,22 @@
     "format": "carousel",
     "bank": "news",
     "motion": "static"
+  },
+  {
+    "date": "2026-12-22",
+    "topic": "تيك توك: 4 ميزات أعياد (أُعلنت 17 ديسمبر 2026): ملخص 2026 من 22 ديسمبر، ستوري الأصدقاء المقرّبين، AutoCut، خلفية البروفايل",
+    "metaphor": "الحلقة البنفسجية لستوري الأصدقاء المقرّبين حول صورة احتفال",
+    "cover_bg": "#1B0A33 بنفسجي داكن بتدرج",
+    "display_font": "Kufam 700",
+    "cover_layout": "عنوان علوي + حلقة متدرجة كبيرة بصورة هاي فايف + شرارات",
+    "photos": [
+      "unsplash 1600880292203-757bb62b4baf (high five)"
+    ],
+    "real_assets": [
+      "avatar.png"
+    ],
+    "format": "carousel",
+    "bank": "news",
+    "motion": "static"
   }
 ]

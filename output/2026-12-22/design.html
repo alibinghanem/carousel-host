@@ -1,0 +1,130 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>:root{--ink:#1B0A33;--am:#FFC857;--am2:#7A2BD6;--ic:#F1E8FF;--bg:#FAF6FF;--mu:#675A80;--line:#E3D6F7;--ok:#0E8F5B;--rd:#FF3D81;--pk:#FF3D81}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;font-family:'IBM Plex Sans Arabic',sans-serif}
+.slide{width:1080px;height:1920px;position:relative;overflow:hidden;direction:rtl;color:var(--ink);background:linear-gradient(180deg,#FFFFFF 0%,var(--bg) 100%)}
+.en{font-family:'Space Grotesk';direction:ltr;unicode-bidi:isolate;font-weight:700}
+.tag{position:absolute;top:252px;right:80px;padding:8px 28px 12px;border-radius:40px;background:var(--ink);color:var(--am);font:700 30px 'IBM Plex Sans Arabic';z-index:3}
+.pg{position:absolute;top:262px;left:80px;font:600 30px 'Space Grotesk';color:var(--mu);direction:ltr;z-index:3}
+h2{position:absolute;top:330px;right:80px;left:80px;font:700 108px/1.3 'Kufam',sans-serif;z-index:2}
+h2 em{font-style:normal;color:var(--am2)}
+.vis{position:absolute;top:620px;left:80px;right:80px;height:460px;display:flex;align-items:center;justify-content:center;gap:22px}
+.txt{position:absolute;top:1105px;left:80px;right:80px;height:290px;display:flex;flex-direction:column;justify-content:center;gap:16px}
+.big{font:700 46px/1.45 'IBM Plex Sans Arabic';text-align:center}
+.big b{color:var(--am2)}
+.sm{font:500 30px/1.5 'IBM Plex Sans Arabic';text-align:center;color:var(--mu)}
+.card{background:#fff;border-radius:30px;box-shadow:0 14px 34px rgba(27,10,51,.12);border:3px solid var(--ink)}
+.rows{display:flex;flex-direction:column;gap:20px;width:100%}
+.it{display:flex;align-items:center;gap:24px;padding:26px 30px 30px;font:700 44px/1.35 'IBM Plex Sans Arabic'}
+.it .n{flex:none;width:74px;height:74px;border-radius:50%;background:var(--ink);color:var(--am);display:grid;place-items:center;font:700 40px 'Space Grotesk'}
+.it b{color:var(--am2)}
+.r4{gap:15px}.r4 .it{padding:14px 28px 18px;font-size:38px}.r4 .it .n{width:62px;height:62px;font-size:34px}
+.see{background:#fff;border:3px dashed var(--ink);border-radius:26px;padding:18px 28px 24px;text-align:center;font:700 40px/1.5 'IBM Plex Sans Arabic'}
+.see span{display:inline-block;background:var(--ink);color:var(--am);border-radius:14px;padding:0 18px 6px;margin-left:10px;font-size:32px}
+.flow{display:flex;gap:12px;width:100%;align-items:stretch}
+.fb{flex:1;height:440px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:0 12px}
+.fb .ico{font-size:100px;line-height:1}
+.fb .t{font:700 38px/1.35 'IBM Plex Sans Arabic'}
+.fb .d{font:600 30px/1.35 'IBM Plex Sans Arabic';color:var(--mu)}
+.arr{align-self:center;font:700 46px 'Space Grotesk';color:var(--am2)}
+.two{display:flex;gap:22px;width:100%;height:100%}
+.col{flex:1;display:flex;flex-direction:column;gap:20px;padding:34px 18px;justify-content:flex-start}
+.col h3{font:700 54px/1.2 'Kufam',sans-serif;text-align:center;padding-bottom:10px}
+.col .li{font:800 40px/1.3 'IBM Plex Sans Arabic';text-align:center;background:var(--ic);border-radius:18px;padding:16px 8px 20px}
+.col.ok h3{color:var(--ok)}.col.ok{border-color:var(--ok)}
+.col.bad h3{color:var(--rd)}.col.bad{border-color:var(--rd)}
+.stk{display:flex;flex-direction:column;gap:16px;width:100%;align-items:stretch}
+.bub{max-width:100%;padding:18px 24px 22px;border-radius:26px;font:800 38px/1.4 'IBM Plex Sans Arabic';text-align:center}
+.bub.in{background:#fff;border:3px solid var(--ink)}
+.bub.ad{background:var(--ic);border:3px dashed var(--am2);font-size:34px}
+.dn{text-align:center;font:700 34px 'IBM Plex Sans Arabic';color:var(--rd)}
+/* cover */
+.s1{background:linear-gradient(180deg,#1B0A33 0%,#33106B 100%);color:#fff}
+.s1 .tag{background:var(--am);color:var(--ink)}
+.s1 .pg{color:#B7A5D6}
+.s1 h1{position:absolute;top:320px;right:80px;left:40px;font:700 112px/1.3 'Kufam',sans-serif}
+.s1 h1 em{font-style:normal;color:var(--am)}
+.ring{position:absolute;left:50%;top:700px;width:600px;height:600px;margin-left:-300px;border-radius:50%;padding:20px;background:conic-gradient(#A855F7,#FF3D81,#FFC857,#A855F7);box-shadow:0 0 90px rgba(168,85,247,.6)}
+.ring .in{width:100%;height:100%;border-radius:50%;background:url(assets/cheer.jpg) 42% 30%/230% auto;border:12px solid #1B0A33}
+.sp{position:absolute;z-index:4;font-size:80px}
+.s1 .chip{position:absolute;top:1330px;left:0;right:0;text-align:center;z-index:4}
+.s1 .chip span{display:inline-block;padding:6px 36px 12px;border-radius:30px;background:var(--am);color:var(--ink);font:700 36px 'IBM Plex Sans Arabic'}
+.s1 .swipe{position:absolute;top:1404px;left:80px;padding:8px 24px 12px;border-radius:30px;background:#fff;font:700 30px/1 'IBM Plex Sans Arabic';color:var(--ink)}
+.s1 .hbar{position:absolute;top:1404px;right:80px;display:flex;gap:26px;align-items:center;padding:12px 28px;border-radius:14px;background:#fff;color:var(--ink);font:600 28px 'IBM Plex Sans Arabic'}
+/* 6 */
+.s6 .list{position:absolute;top:620px;left:80px;right:80px;display:flex;flex-direction:column;gap:20px}
+.s6 .ck{display:flex;align-items:center;gap:24px;padding:20px 28px 24px;font:700 40px/1.35 'IBM Plex Sans Arabic'}
+.s6 .ck i{flex:none;width:70px;height:70px;border-radius:50%;background:var(--ink);display:grid;place-items:center;font:700 40px 'Space Grotesk';color:var(--am);font-style:normal}
+.s6 .ck.m i{background:var(--rd);color:#fff}
+.s6 .save{position:absolute;top:1336px;left:80px;right:80px;text-align:center;font:700 36px 'IBM Plex Sans Arabic';color:var(--am2)}
+/* 7 */
+.s7{background:linear-gradient(180deg,#1B0A33 0%,#33106B 100%);color:#fff}
+.s7 .tag{background:var(--am);color:var(--ink)}
+.s7 .pg{color:#B7A5D6}
+.s7 h2{text-align:center;color:#fff}
+.s7 h2 em{color:var(--am)}
+.s7 .rg{position:absolute;top:640px;left:50%;width:400px;height:400px;margin-left:-200px;border-radius:50%;background:conic-gradient(#A855F7,#FF3D81,#FFC857,#A855F7);box-shadow:0 0 80px rgba(168,85,247,.55)}
+.s7 .face{position:absolute;top:16px;left:16px;width:368px;height:368px;border-radius:50%;overflow:hidden;background:var(--ink)}
+.s7 .face img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.s7 .nm{position:absolute;top:1068px;left:0;right:0;text-align:center;font:700 92px/1.3 'IBM Plex Sans Arabic',sans-serif}
+.s7 .ds{position:absolute;top:1205px;left:0;right:0;text-align:center;font:600 34px 'IBM Plex Sans Arabic';color:#D9CCF0}
+.s7 .ask{position:absolute;top:1268px;left:60px;right:60px;text-align:center;font:800 42px/1.45 'IBM Plex Sans Arabic';color:var(--am)}
+.s7 .soc{position:absolute;top:1345px;left:0;right:0;display:flex;justify-content:center}
+.s7 .soc>div{display:flex;gap:26px;align-items:center;padding:12px 30px;border-radius:14px;background:#fff;color:var(--ink);font:600 30px 'IBM Plex Sans Arabic'}
+</style></head><body><section class="slide s1"><div class="tag"><span class="en">TikTok</span> · ميزات الأعياد</div>
+<h1><span class="en">TikTok</span> عندك<br><em>4 ميزات جديدة!</em></h1>
+<div class="ring"><div class="in"></div></div>
+<div class="sp" style="top:690px;right:90px">✨</div><div class="sp" style="top:1180px;left:90px">🎉</div><div class="sp" style="top:760px;left:110px;font-size:60px">⭐</div>
+<div class="chip"><span>ملخص 2026 يبدأ اليوم</span></div>
+<div class="swipe">اسحب ←</div><div class="hbar">{{HANDLES}}</div></section><section class="slide s2"><div class="tag"><span class="en">TikTok</span> · ميزات الأعياد</div><div class="pg">2/7</div>
+<h2>ملخص<br><em>سنتك 2026</em></h2>
+<div class="vis"><div class="flow">
+<div class="card fb"><div class="ico">🔘</div><div class="t">زر الملخص</div><div class="d">في الكاميرا أو البحث</div></div>
+<div class="arr">←</div>
+<div class="card fb"><div class="ico">🎞️</div><div class="t">فيديو لأبرز</div><div class="d">منشوراتك العامة</div></div>
+<div class="arr">←</div>
+<div class="card fb"><div class="ico">📤</div><div class="t">شاركه</div><div class="d">قبل 6 يناير</div></div></div></div>
+<div class="txt">
+ <div class="big">من <b>22 ديسمبر</b> إلى 6 يناير، عالمياً</div>
+ <div class="sm">الزر اسمه «Recap Your 2026» · انتبه لصلاحية الألبوم</div>
+</div></section><section class="slide s3"><div class="tag"><span class="en">TikTok</span> · ميزات الأعياد</div><div class="pg">3/7</div>
+<h2>الأصدقاء<br><em>المقرّبون</em></h2>
+<div class="vis"><div class="two">
+<div class="card col ok"><h3>حلقة بنفسجية</h3><div class="li">ستوري لقائمتك فقط</div></div>
+<div class="card col bad"><h3>بقية الناس</h3><div class="li">ما يشوفونه</div></div></div></div>
+<div class="txt">
+ <div class="big">اختر من يشوف ستوريك <b>بالاسم</b></div>
+ <div class="sm">مثال: ستوري عائلي لأهلك فقط · الطرح خلال أسبوع تقريباً</div>
+</div></section><section class="slide s4"><div class="tag"><span class="en">TikTok</span> · ميزات الأعياد</div><div class="pg">4/7</div>
+<h2>مونتاج<br><em>بضغطة وحدة</em></h2>
+<div class="vis"><div class="flow">
+<div class="card fb"><div class="ico">🖼️</div><div class="t">لقطاتك</div><div class="d">من ألبوم جوالك</div></div>
+<div class="arr">←</div>
+<div class="card fb"><div class="ico">🪄</div><div class="t">AutoCut</div><div class="d">يقترح عدة مونتاجات</div></div>
+<div class="arr">←</div>
+<div class="card fb"><div class="ico">✅</div><div class="t">تختار وتعدّل</div><div class="d">وتنشر</div></div></div></div>
+<div class="txt">
+ <div class="big">بدون خبرة في <b>المونتاج</b></div>
+ <div class="sm">لو ما لقيته في «إنشاء» جرّب من الألبوم مباشرة</div>
+</div></section><section class="slide s5"><div class="tag"><span class="en">TikTok</span> · ميزات الأعياد</div><div class="pg">5/7</div>
+<h2>خلفية<br><em>لبروفايلك</em></h2>
+<div class="vis"><div class="rows r4" style="gap:18px">
+<div class="card it"><span class="n">1</span><span>افتح <b>بروفايلك</b></span></div>
+<div class="card it"><span class="n">2</span><span>اضغط <b>تعديل الملف</b></span></div>
+<div class="card it"><span class="n">3</span><span>ارفع صورة أو <b>لقطة من فيديو</b></span></div></div></div>
+<div class="txt">
+ <div class="see"><span>الفائدة</span>بروفايل بشخصية أوضح</div>
+ <div class="sm">الأسماء حسب التغطية · لم أفتح التطبيق نفسه</div>
+</div></section><section class="slide s6"><div class="tag"><span class="en">TikTok</span> · ميزات الأعياد</div><div class="pg">6/7</div>
+<h2>احفظها<br><em>قبل رأس السنة</em></h2>
+<div class="list">
+ <div class="card ck"><i>✓</i>جرّب ملخص 2026 قبل 6 يناير</div>
+ <div class="card ck"><i>✓</i>رتّب قائمة الأصدقاء المقرّبين</div>
+ <div class="card ck"><i>✓</i>جرّب AutoCut على ذكريات السنة</div>
+ <div class="card ck m"><i>!</i>راجع صلاحية الوصول للألبوم قبل الموافقة</div>
+</div>
+<div class="save">اضغط حفظ 🔖 وأرسلها لصاحبك صانع المحتوى</div></section><section class="slide s7" data-handles="off"><div class="tag"><span class="en">TikTok</span> · ميزات الأعياد</div><div class="pg">7/7</div>
+<h2>وش بتجرّب<br><em>أول؟</em></h2>
+<div class="rg"><div class="face"><img src="{{AVATAR}}" alt=""></div></div>
+<div class="nm">علي التميمي</div><div class="ds">كل يوم جديد التقنية يوصلك</div>
+<div class="ask">اكتب رقمها من 1 إلى 4 👇</div>
+<div class="soc"><div>{{HANDLES}}</div></div></section></body></html>
