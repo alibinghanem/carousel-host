@@ -1867,5 +1867,24 @@
     "format": "carousel",
     "bank": "news",
     "motion": "static"
+  },
+  {
+    "date": "2026-12-23",
+    "topic": "Gemini Live صار وكيلاً يكمّل المهام بعد إنهاء المحادثة (مجاني، ديسمبر 2026)",
+    "metaphor": "موجة صوت متصلة عبر الشرائح + سماعات نيون + أيقونات 3D",
+    "cover_bg": "#07071A داكن بأورورا",
+    "display_font": "Alexandria 900",
+    "cover_layout": "عنوان علوي + صورة نيون بأيقونات 3D عائمة",
+    "photos": [
+      "unsplash 1606220588913-b3aacb4d2f46 (neon earbuds)"
+    ],
+    "real_assets": [
+      "gemini-color.svg",
+      "avatar.png",
+      "fluent-emoji-3d"
+    ],
+    "format": "carousel",
+    "bank": "news",
+    "motion": "static"
   }
 ]
