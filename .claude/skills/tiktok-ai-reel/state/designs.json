@@ -1850,5 +1850,22 @@
     "format": "carousel",
     "bank": "news",
     "motion": "static"
+  },
+  {
+    "date": "2026-12-23",
+    "topic": "بنوك سعودية (البلاد، العربي الوطني، السعودي للاستثمار، STC Bank): تطبيقاتها من الخارج بشريحة سعودية + تجوال دولي (من 16 ديسمبر 2026) وعروض تصفح مجاني من STC/موبايلي/زين",
+    "metaphor": "بطاقة صعود طائرة مع ختم Wi-Fi ✕ فوق صورة مسافر",
+    "cover_bg": "#DDEEFF أزرق سماوي فاتح",
+    "display_font": "Amiri 700",
+    "cover_layout": "عنوان علوي + بطاقة صعود بصورة مسافر وختم أحمر",
+    "photos": [
+      "unsplash 1530521954074-e64f6810b32d (airport traveler)"
+    ],
+    "real_assets": [
+      "avatar.png"
+    ],
+    "format": "carousel",
+    "bank": "news",
+    "motion": "static"
   }
 ]
