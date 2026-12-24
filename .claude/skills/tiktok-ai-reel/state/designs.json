@@ -1886,5 +1886,24 @@
     "format": "carousel",
     "bank": "news",
     "motion": "static"
+  },
+  {
+    "date": "2026-12-24",
+    "topic": "أبشر: 8 خدمات إلكترونية جديدة للأمن العام (21 ديسمبر 2026): فقدان الرخص، طلب اللوحة، موجز، وخدمات الأعمال",
+    "metaphor": "طريق متقطع متصل عبر الشرائح + بطاقة رخصة 3D",
+    "cover_bg": "#04231C زمردي داكن",
+    "display_font": "Readex Pro 700",
+    "cover_layout": "عنوان علوي + صورة سيارة + رخصة 3D + شارة 8",
+    "photos": [
+      "unsplash 1552519507-da3b142c6e3d",
+      "unsplash 1625047509168-a7026f36de04"
+    ],
+    "real_assets": [
+      "avatar.png",
+      "fluent-emoji-3d"
+    ],
+    "format": "carousel",
+    "bank": "news",
+    "motion": "static"
   }
 ]
