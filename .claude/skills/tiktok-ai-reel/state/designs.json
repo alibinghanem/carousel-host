@@ -1905,5 +1905,24 @@
     "format": "carousel",
     "bank": "news",
     "motion": "static"
+  },
+  {
+    "date": "2026-12-25",
+    "topic": "واتساب: تشفير هجين يقاوم الحواسيب الكمّية للمحادثات الفردية (ميتا 21 ديسمبر 2026) + تشفير النسخة الاحتياطية",
+    "metaphor": "قفل ومفتاح 3D فوق دائرة إلكترونية + سيل رموز مشفّرة متصل",
+    "cover_bg": "#1C0710 نبيذي داكن",
+    "display_font": "Noto Kufi Arabic 800",
+    "cover_layout": "عنوان علوي + صورة دائرة + قفل 3D مركزي",
+    "photos": [
+      "unsplash 1518770660439-4636190af475"
+    ],
+    "real_assets": [
+      "whatsapp-color.svg",
+      "avatar.png",
+      "fluent-emoji-3d"
+    ],
+    "format": "carousel",
+    "bank": "news",
+    "motion": "static"
   }
 ]
