@@ -1,0 +1,131 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>:root{--ink:#0F1B3D;--bl:#2563EB;--bl2:#1746B8;--lm:#C6F432;--bg:#F3F7FF;--mu:#5A6785;--line:#D7E1F7}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;font-family:'IBM Plex Sans Arabic',sans-serif}
+.slide{width:1080px;height:1920px;position:relative;overflow:hidden;direction:rtl;color:var(--ink);background:linear-gradient(180deg,#FFFFFF 0%,var(--bg) 100%)}
+.en{font-family:'Space Grotesk';direction:ltr;unicode-bidi:isolate;font-weight:700}
+.tag{position:absolute;top:252px;right:80px;padding:8px 28px 12px;border-radius:40px;background:var(--ink);color:#fff;font:700 30px 'IBM Plex Sans Arabic';z-index:3}
+.pg{position:absolute;top:262px;left:80px;font:600 30px 'Space Grotesk';color:var(--mu);direction:ltr;z-index:3}
+h2{position:absolute;top:330px;right:80px;left:80px;font:900 112px/1.22 'Tajawal',sans-serif;z-index:2}
+h2 em{font-style:normal;color:var(--bl)}
+.vis{position:absolute;top:620px;left:80px;right:80px;height:460px;display:flex;align-items:center;justify-content:center;gap:22px}
+.txt{position:absolute;top:1105px;left:80px;right:80px;height:290px;display:flex;flex-direction:column;justify-content:center;gap:16px}
+.big{font:700 46px/1.45 'IBM Plex Sans Arabic';text-align:center}
+.big b{color:var(--bl2)}
+.sm{font:500 30px/1.5 'IBM Plex Sans Arabic';text-align:center;color:var(--mu)}
+.card{background:#fff;border-radius:30px;box-shadow:0 14px 34px rgba(15,27,61,.1);border:3px solid var(--ink)}
+.rows{display:flex;flex-direction:column;gap:20px;width:100%}
+.it{display:flex;align-items:center;gap:24px;padding:24px 30px 28px;font:700 44px/1.35 'IBM Plex Sans Arabic'}
+.it .n{flex:none;width:74px;height:74px;border-radius:50%;background:var(--bl);color:#fff;display:grid;place-items:center;font:700 40px 'Space Grotesk'}
+.it .e{flex:none;font-size:58px;line-height:1}
+.it b{color:var(--bl2)}
+.r4 .it{padding:16px 28px 20px;font-size:40px}.r4{gap:16px}
+.r4 .it .n{width:64px;height:64px;font-size:36px}
+/* flow */
+.flow{display:flex;align-items:stretch;gap:14px;width:100%}
+.fb{flex:1;height:430px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:0 14px}
+.fb .ico{font-size:96px;line-height:1}
+.fb .t{font:700 34px/1.35 'IBM Plex Sans Arabic'}
+.fb .q{font:700 30px/1.3 'Space Grotesk';direction:ltr;color:var(--bl2);background:var(--bg);border-radius:14px;padding:6px 14px}
+.fb .q.ar{font-family:'IBM Plex Sans Arabic';direction:rtl}
+.ar2{align-self:center;font:700 54px 'Space Grotesk';color:var(--bl)}
+/* modes */
+.md{flex:1;height:440px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:0 20px}
+.md .ico{font-size:92px;line-height:1}
+.md .nm{font:700 38px 'Space Grotesk';direction:ltr;color:var(--bl2)}
+.md .t{font:700 38px/1.35 'IBM Plex Sans Arabic'}
+.md .d{font:600 30px/1.4 'IBM Plex Sans Arabic';color:var(--mu)}
+.see{background:#fff;border:3px dashed var(--ink);border-radius:26px;padding:18px 28px 24px;text-align:center;font:700 40px/1.45 'IBM Plex Sans Arabic'}
+.see span{display:inline-block;background:var(--bl);color:#fff;border-radius:14px;padding:0 18px 6px;margin-left:10px;font-size:32px}
+/* 1 */
+.s1{background:radial-gradient(100% 60% at 50% 55%,#3B7BFF 0%,var(--bl) 55%,#1238A0 100%);color:#fff}
+.s1 .tag{background:var(--lm);color:var(--ink)}
+.s1 .pg{color:#C9D8FF}
+.s1 h1{position:absolute;top:330px;right:80px;left:40px;font:900 124px/1.18 'Tajawal',sans-serif}
+.s1 h1 em{font-style:normal;color:var(--lm)}
+.s1 .ph{position:absolute;top:780px;left:130px;right:130px;height:500px;border-radius:50px;overflow:hidden;box-shadow:0 30px 60px rgba(5,15,60,.5);transform:rotate(-3deg);border:8px solid #fff}
+.s1 .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.s1 .lg{position:absolute;top:730px;left:80px;width:150px;height:150px;border-radius:40px;background:#fff;display:grid;place-items:center;box-shadow:0 16px 36px rgba(5,15,60,.45);z-index:3;transform:rotate(6deg)}
+.s1 .lg svg{width:96px;height:96px}
+.s1 .b1,.s1 .b2{position:absolute;z-index:3;border-radius:28px;padding:8px 30px 14px;box-shadow:0 12px 28px rgba(5,15,60,.4)}
+.s1 .b1{top:1010px;right:70px;background:#fff;color:var(--ink);font:700 40px 'Space Grotesk';direction:ltr;transform:rotate(4deg)}
+.s1 .b2{top:1130px;right:150px;background:var(--lm);color:var(--ink);font:800 44px 'IBM Plex Sans Arabic';transform:rotate(-3deg)}
+.s1 .chip{position:absolute;top:1322px;left:0;right:0;text-align:center;z-index:4}
+.s1 .chip span{display:inline-block;padding:6px 36px 12px;border-radius:30px;background:var(--ink);color:#fff;font:700 36px 'IBM Plex Sans Arabic'}
+.s1 .swipe{position:absolute;top:1404px;left:80px;padding:8px 24px 12px;border-radius:30px;background:var(--lm);font:700 32px/1 'IBM Plex Sans Arabic';color:var(--ink)}
+.s1 .hbar{position:absolute;top:1404px;right:80px;display:flex;gap:26px;align-items:center;padding:12px 28px;border-radius:14px;background:#fff;color:var(--ink);font:600 28px 'IBM Plex Sans Arabic'}
+/* 7 */
+.s7{background:radial-gradient(100% 60% at 50% 45%,#3B7BFF 0%,var(--bl) 55%,#0F2E8A 100%);color:#fff}
+.s7 .tag{background:var(--lm);color:var(--ink)}
+.s7 .pg{color:#C9D8FF}
+.s7 h2{text-align:center;color:#fff}
+.s7 h2 em{color:var(--lm)}
+.s7 .ring{position:absolute;top:640px;left:50%;width:400px;height:400px;margin-left:-200px;border-radius:50%;background:var(--lm);box-shadow:0 0 0 16px rgba(198,244,50,.25)}
+.s7 .face{position:absolute;top:14px;left:14px;width:372px;height:372px;border-radius:50%;overflow:hidden;background:var(--ink)}
+.s7 .face img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.s7 .nm{position:absolute;top:1075px;left:0;right:0;text-align:center;font:900 96px/1.25 'Tajawal',sans-serif}
+.s7 .ds{position:absolute;top:1205px;left:0;right:0;text-align:center;font:600 34px 'IBM Plex Sans Arabic';color:#DCE6FF}
+.s7 .ask{position:absolute;top:1268px;left:60px;right:60px;text-align:center;font:700 42px/1.45 'IBM Plex Sans Arabic';color:var(--lm)}
+.s7 .soc{position:absolute;top:1345px;left:0;right:0;display:flex;justify-content:center}
+.s7 .soc>div{display:flex;gap:26px;align-items:center;padding:12px 30px;border-radius:14px;background:#fff;color:var(--ink);font:600 30px 'IBM Plex Sans Arabic'}
+.fb .ico{font-size:110px}
+.fb .t{font-size:42px}
+.fb .q{font-size:36px;padding:8px 18px 10px}
+.md .t{font-size:44px}.md .d{font-size:34px}.md .nm{font-size:40px}
+.s3 .it{padding:30px 32px 34px;font-size:46px}
+</style></head><body><section class="slide s1"><div class="tag"><span class="en">Google Translate</span> · ترجمة فورية</div>
+<h1>سماعتك صارت<br><em>مترجم فوري!</em></h1>
+<div class="lg"><svg fill="#4285F4" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.401 4.818h-9.927L10.927 0H1.599C.72 0 .002.719.002 1.599v16.275c0 .878.72 1.597 1.597 1.597h10L13.072 24H22.4c.878 0 1.597-.707 1.597-1.572V6.39c0-.865-.72-1.572-1.597-1.572zm-15.66 8.68c-2.07 0-3.75-1.68-3.75-3.75 0-2.07 1.68-3.75 3.75-3.75 1.012 0 1.86.375 2.512.976l-.99.952a2.194 2.194 0 0 0-1.522-.584c-1.305 0-2.363 1.08-2.363 2.409S5.436 12.16 6.74 12.16c1.507 0 2.13-1.08 2.19-1.808l-2.188-.002V9.066h3.51c.05.23.09.457.09.764 0 2.147-1.434 3.669-3.602 3.669zm16.757 8.93c0 .59-.492 1.072-1.097 1.072h-8.875l3.649-4.03h.005l-.74-2.302.006-.005s.568-.488 1.277-1.24c.712.771 1.63 1.699 2.818 2.805l.771-.772c-1.272-1.154-2.204-2.07-2.89-2.805.919-1.087 1.852-2.455 2.049-3.707h2.034v.002h.002v-.94h-4.532v-1.52h-1.471v1.52H14.3l-1.672-5.21.006.022h9.767c.605 0 1.097.48 1.097 1.072v16.038zm-6.484-7.311c-.536.548-.943.873-.943.873l-.008.004-1.46-4.548h4.764c-.307 1.084-.988 2.108-1.651 2.904-1.176-1.392-1.18-1.844-1.18-1.844h-1.222s.05.678 1.7 2.61z"/></svg></div>
+<div class="ph"><img src="assets/buds.jpg" alt=""></div>
+<div class="b1">Hello!</div><div class="b2">مرحباً!</div>
+<div class="chip"><span>مجاناً · وتشتغل مع أي سماعة</span></div>
+<div class="swipe">اسحب ←</div><div class="hbar">{{HANDLES}}</div></section><section class="slide s2"><div class="tag"><span class="en">Google Translate</span> · ترجمة فورية</div><div class="pg">2/7</div>
+<h2>وش يعني<br><em>مترجم فوري؟</em></h2>
+<div class="vis"><div class="flow">
+<div class="card fb"><div class="ico">🗣️</div><div class="t">شخص يتكلم إنجليزي</div><div class="q">Where is the gate?</div></div>
+<div class="ar2">←</div>
+<div class="card fb"><div class="ico">🎧</div><div class="t">تسمعها بالعربي في سماعتك</div><div class="q ar">وين البوابة؟</div></div></div></div>
+<div class="txt">
+ <div class="big">جوالك يسمع ويترجم لك <b>وهو يتكلم</b></div>
+ <div class="sm">مثال توضيحي · الترجمة تبدأ خلال أقل من ثانيتين حسب جوجل</div>
+</div></section><section class="slide s3"><div class="tag"><span class="en">Google Translate</span> · ترجمة فورية</div><div class="pg">3/7</div>
+<h2>وش<br><em>تحتاج؟</em></h2>
+<div class="vis"><div class="rows">
+<div class="card it"><span class="e">📱</span><span>تطبيق <b class="en">Google Translate</b> (مجاني)</span></div>
+<div class="card it"><span class="e">🎧</span><span><b>أي سماعة</b>، مو لازم نوع معيّن</span></div>
+<div class="card it"><span class="e">🌐</span><span>اتصال <b>إنترنت</b></span></div></div></div>
+<div class="txt">
+ <div class="big">يشتغل على <b>أندرويد وآيفون</b></div>
+ <div class="sm">يدعم أكثر من 70 لغة حسب جوجل</div>
+</div></section><section class="slide s4"><div class="tag"><span class="en">Google Translate</span> · ترجمة فورية</div><div class="pg">4/7</div>
+<h2>كيف<br><em>أشغّلها؟</em></h2>
+<div class="vis"><div class="rows r4">
+<div class="card it"><span class="n">1</span><span>وصّل <b>سماعتك</b> بالجوال</span></div>
+<div class="card it"><span class="n">2</span><span>افتح <b class="en">Google Translate</b></span></div>
+<div class="card it"><span class="n">3</span><span>اضغط <b class="en">Live translate</b> تحت</span></div>
+<div class="card it"><span class="n">4</span><span>اختر <b>اللغتين</b> وابدأ</span></div></div></div>
+<div class="txt">
+ <div class="see"><span>النتيجة</span>تسمع الترجمة في سماعتك مباشرة</div>
+ <div class="sm">الخطوات حسب صفحة مساعدة جوجل</div>
+</div></section><section class="slide s5"><div class="tag"><span class="en">Google Translate</span> · ترجمة فورية</div><div class="pg">5/7</div>
+<h2>وضعين<br><em>تختار بينهم</em></h2>
+<div class="vis"><div class="card md"><div class="ico">👂</div><div class="nm">Listening</div><div class="t">تسمع فقط</div><div class="d">مثال: مرشد سياحي<br>أو محاضرة</div></div>
+<div class="card md"><div class="ico">💬</div><div class="nm">Conversation</div><div class="t">حوار بالدور</div><div class="d">مثال: مطعم<br>أو سائق تاكسي</div></div></div>
+<div class="txt">
+ <div class="big">وضع الاستماع يحتاج <b>سماعة</b></div>
+ <div class="sm">وضع الحوار يشتغل بالسماعة أو بمكبّر الجوال</div>
+</div></section><section class="slide s6"><div class="tag"><span class="en">Google Translate</span> · ترجمة فورية</div><div class="pg">6/7</div>
+<h2>احفظها<br><em>قبل سفرتك</em></h2>
+<div class="vis"><div class="rows r4">
+<div class="card it"><span class="n">✓</span><span>حدّث تطبيق <b class="en">Google Translate</b></span></div>
+<div class="card it"><span class="n">✓</span><span>جرّبها في البيت أول</span></div>
+<div class="card it"><span class="n">✓</span><span>تأكد عندك إنترنت بالسفر</span></div>
+<div class="card it"><span class="n">!</span><span>ما ظهر الزر؟ ممكن ما وصلت بلدك</span></div></div></div>
+<div class="txt">
+ <div class="big">الترجمة مساعدة، <b>مو بديل للمترجم</b> بالأمور المهمة</div>
+ <div class="sm">اضغط حفظ 🔖 وأرسلها لمن يسافر</div>
+</div></section><section class="slide s7" data-handles="off"><div class="tag"><span class="en">Google Translate</span> · ترجمة فورية</div><div class="pg">7/7</div>
+<h2>سافر<br><em>وافهم الكل</em></h2>
+<div class="ring"><div class="face"><img src="{{AVATAR}}" alt=""></div></div>
+<div class="nm">علي التميمي</div><div class="ds">كل يوم جديد التقنية يوصلك</div>
+<div class="ask">أي لغة ودك تفهمها؟ 👇</div>
+<div class="soc"><div>{{HANDLES}}</div></div></section></body></html>

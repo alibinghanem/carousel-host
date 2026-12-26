@@ -1,0 +1,176 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>:root{--ink:#06222C;--am:#22D3EE;--am2:#0A7C94;--ic:#E1F5F9;--bg:#F1FAFC;--mu:#4C6B75;--line:#CBE6EC;--ok:#0E8F5B;--rd:#FF3B30;--yl:#FFC933}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;font-family:'IBM Plex Sans Arabic',sans-serif}
+.slide{width:1080px;height:1920px;position:relative;overflow:hidden;direction:rtl;color:var(--ink);background:linear-gradient(180deg,#FFFFFF 0%,var(--bg) 100%)}
+.en{font-family:'Space Grotesk';direction:ltr;unicode-bidi:isolate;font-weight:700}
+.tag{position:absolute;top:252px;right:80px;padding:8px 28px 12px;border-radius:40px;background:var(--ink);color:var(--am);font:700 30px 'IBM Plex Sans Arabic';z-index:3}
+.pg{position:absolute;top:262px;left:80px;font:600 30px 'Space Grotesk';color:var(--mu);direction:ltr;z-index:3}
+h2{position:absolute;top:330px;right:80px;left:80px;font:700 104px/1.28 'IBM Plex Sans Arabic',sans-serif;z-index:2}
+h2 em{font-style:normal;color:var(--am2)}
+.vis{position:absolute;top:620px;left:80px;right:80px;height:460px;display:flex;align-items:center;justify-content:center;gap:22px}
+.txt{position:absolute;top:1105px;left:80px;right:80px;height:290px;display:flex;flex-direction:column;justify-content:center;gap:16px}
+.big{font:700 46px/1.45 'IBM Plex Sans Arabic';text-align:center}
+.big b{color:var(--am2)}
+.sm{font:500 30px/1.5 'IBM Plex Sans Arabic';text-align:center;color:var(--mu)}
+.card{background:#fff;border-radius:30px;box-shadow:0 14px 34px rgba(14,17,22,.1);border:3px solid var(--ink)}
+.rows{display:flex;flex-direction:column;gap:20px;width:100%}
+.it{display:flex;align-items:center;gap:24px;padding:26px 30px 30px;font:700 44px/1.35 'IBM Plex Sans Arabic'}
+.it .n{flex:none;width:74px;height:74px;border-radius:50%;background:var(--ink);color:var(--am);display:grid;place-items:center;font:700 40px 'Space Grotesk'}
+.it b{color:var(--am2)}
+.r4{gap:15px}.r4 .it{padding:14px 28px 18px;font-size:38px}.r4 .it .n{width:62px;height:62px;font-size:34px}
+.see{background:#fff;border:3px dashed var(--ink);border-radius:26px;padding:18px 28px 24px;text-align:center;font:700 40px/1.45 'IBM Plex Sans Arabic'}
+.see span{display:inline-block;background:var(--ink);color:var(--am);border-radius:14px;padding:0 18px 6px;margin-left:10px;font-size:32px}
+.see span.en{display:inline;background:none;color:var(--am2);padding:0;margin:0;font-size:inherit}
+/* compare */
+.cmp{flex:1;height:450px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;padding:0 16px}
+.cmp.hi{background:var(--ink);color:#fff;border-color:var(--am)}
+.cmp .st{font:700 34px 'IBM Plex Sans Arabic';padding:2px 22px 8px;border-radius:18px;background:var(--ic);color:var(--ink)}
+.cmp.hi .st{background:var(--am);color:var(--ink)}
+.cmp .ico{font-size:100px;line-height:1}
+.cmp .t{font:800 44px/1.3 'IBM Plex Sans Arabic'}
+.cmp .d{font:600 32px/1.4 'IBM Plex Sans Arabic';color:var(--mu)}
+.cmp.hi .d{color:#CFC5DA}
+.flow{display:flex;gap:12px;width:100%;align-items:stretch}
+.fb{flex:1;height:440px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:0 12px}
+.fb .ico{font-size:100px;line-height:1}
+.fb .t{font:700 38px/1.35 'IBM Plex Sans Arabic'}
+.fb .d{font:600 30px/1.35 'IBM Plex Sans Arabic';color:var(--mu)}
+.arr{align-self:center;font:700 46px 'Space Grotesk';color:var(--am2)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;width:100%}
+.tile{height:215px;display:flex;align-items:center;gap:20px;padding:0 26px;font:700 40px/1.3 'IBM Plex Sans Arabic'}
+.tile .ico{font-size:76px;line-height:1;flex:none}
+.tile small{display:block;font:600 28px 'IBM Plex Sans Arabic';color:var(--mu)}
+/* 1 */
+.s1{background:linear-gradient(180deg,#06222C 0%,#0B3A49 100%);color:#fff}
+.s1 .tag{background:var(--am);color:var(--ink)}
+.s1 .pg{color:#8FB8C4}
+.s1 h1{position:absolute;top:320px;right:80px;left:40px;font:700 120px/1.28 'IBM Plex Sans Arabic',sans-serif}
+.s1 h1 em{font-style:normal;color:var(--am)}
+.vf{position:absolute;left:100px;right:100px;top:760px;height:520px;background:url(assets/robot.jpg) 52% 26%/cover;border-radius:18px;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.vf i{position:absolute;width:70px;height:70px;border:8px solid var(--am);z-index:3}
+.vf i.a{top:-26px;right:-26px;border-left:0;border-bottom:0;border-radius:0 18px 0 0}
+.vf i.b{top:-26px;left:-26px;border-right:0;border-bottom:0;border-radius:18px 0 0 0}
+.vf i.c{bottom:-26px;right:-26px;border-left:0;border-top:0;border-radius:0 0 18px 0}
+.vf i.d{bottom:-26px;left:-26px;border-right:0;border-top:0;border-radius:0 0 0 18px}
+.rec{position:absolute;top:790px;left:130px;z-index:5;display:flex;align-items:center;gap:14px;background:rgba(6,34,44,.85);padding:8px 26px 12px;border-radius:30px;font:700 34px 'Space Grotesk';color:#fff}
+.rec b{display:inline-block;width:26px;height:26px;border-radius:50%;background:var(--rd);box-shadow:0 0 18px var(--rd)}
+.s1 .lg{position:absolute;top:1170px;right:130px;width:120px;height:120px;border-radius:34px;background:#fff;display:grid;place-items:center;box-shadow:0 14px 30px rgba(0,0,0,.5);z-index:5}
+.s1 .lg img{width:74px;height:74px}
+.s1 .chip{position:absolute;top:1326px;left:0;right:0;text-align:center;z-index:4}
+.s1 .chip span{display:inline-block;padding:6px 36px 12px;border-radius:30px;background:var(--am);color:var(--ink);font:700 36px 'IBM Plex Sans Arabic'}
+.s1 .swipe{position:absolute;top:1404px;left:80px;padding:8px 24px 12px;border-radius:30px;background:#fff;font:700 30px/1 'IBM Plex Sans Arabic';color:var(--ink)}
+.s1 .hbar{position:absolute;top:1404px;right:80px;display:flex;gap:26px;align-items:center;padding:12px 28px;border-radius:14px;background:#fff;color:var(--ink);font:600 28px 'IBM Plex Sans Arabic'}
+.bub{max-width:100%;padding:18px 24px 22px;border-radius:26px;font:800 38px/1.4 'IBM Plex Sans Arabic';text-align:center}
+.bub.in{background:#fff;border:3px solid var(--ink)}
+.bub.ad{background:var(--ic);border:3px dashed var(--rd);font-size:34px;color:var(--ink)}
+.r5{gap:11px}.r5 .it{padding:9px 24px 13px;font-size:35px}.r5 .it .n{width:54px;height:54px;font-size:30px}
+.qr{width:300px;height:300px;border:6px solid var(--ink);border-radius:16px;background:#fff;padding:12px;display:grid;grid-template-columns:repeat(9,1fr);gap:3px;flex:none}
+.qr i{background:var(--ink);border-radius:2px}.qr i.o{background:transparent}
+.ex{display:flex;gap:22px;align-items:center;width:100%}
+.ex .msg{flex:1;display:flex;flex-direction:column;gap:14px;text-align:center}.ex .bub{font-size:36px;padding:14px 16px 18px}
+/* mini thumbs on content slides */
+.mt{width:100%;height:100%;border-radius:20px;display:grid;place-items:center;position:relative;overflow:hidden}
+.mt .em{font-size:120px;line-height:1}
+.mt .tx{font:900 70px/1 'IBM Plex Sans Arabic';color:#16131D}
+.who{flex:1;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+.who .av{font-size:70px;line-height:1}
+.who .lb{font:800 34px 'IBM Plex Sans Arabic'}
+.who .box{width:100%;height:210px;padding:10px}
+.sees{font:700 30px 'IBM Plex Sans Arabic';color:var(--mu)}
+.two{display:flex;gap:22px;width:100%;height:100%}
+.col{flex:1;display:flex;flex-direction:column;gap:20px;padding:34px 18px;justify-content:flex-start}
+.col h3{font:900 56px/1.2 'IBM Plex Sans Arabic';text-align:center;padding-bottom:10px}
+.col .li{font:800 40px/1.3 'IBM Plex Sans Arabic';text-align:center;background:var(--ic);border-radius:18px;padding:16px 8px 20px}
+.col.ok h3{color:var(--ok)} .col.no h3{color:var(--mu)}
+.col.ok{border-color:var(--ok)}
+/* 6 */
+.s6 .list{position:absolute;top:620px;left:80px;right:80px;display:flex;flex-direction:column;gap:20px}
+.s6 .ck{display:flex;align-items:center;gap:24px;padding:20px 28px 24px;font:700 40px/1.35 'IBM Plex Sans Arabic'}
+.s6 .ck i{flex:none;width:70px;height:70px;border-radius:50%;background:var(--ink);display:grid;place-items:center;font:700 40px 'Space Grotesk';color:var(--am);font-style:normal}
+.s6 .ck.m i{background:var(--am);color:var(--ink)}
+.s6 .save{position:absolute;top:1336px;left:80px;right:80px;text-align:center;font:700 36px 'IBM Plex Sans Arabic';color:var(--am2)}
+/* 7 */
+.s7{background:linear-gradient(180deg,#06222C 0%,#0B3A49 100%);color:#fff}
+.s7 .tag{background:var(--am);color:var(--ink)}
+.s7 .pg{color:#A89FB3}
+.s7 h2{text-align:center;color:#fff}
+.s7 h2 em{color:var(--am)}
+.s7 .rg{position:absolute;top:640px;left:50%;width:400px;height:400px;margin-left:-200px;border-radius:50%;background:var(--am);box-shadow:0 0 0 14px rgba(34,211,238,.3),0 0 80px rgba(34,211,238,.4)}
+.s7 .face{position:absolute;top:14px;left:14px;width:372px;height:372px;border-radius:50%;overflow:hidden;background:var(--ink)}
+.s7 .face img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.s7 .nm{position:absolute;top:1068px;left:0;right:0;text-align:center;font:700 94px/1.3 'IBM Plex Sans Arabic',sans-serif}
+.s7 .ds{position:absolute;top:1205px;left:0;right:0;text-align:center;font:600 34px 'IBM Plex Sans Arabic';color:#CFC5DA}
+.s7 .ask{position:absolute;top:1268px;left:60px;right:60px;text-align:center;font:800 42px/1.45 'IBM Plex Sans Arabic';color:var(--am)}
+.s7 .soc{position:absolute;top:1345px;left:0;right:0;display:flex;justify-content:center}
+.s7 .soc>div{display:flex;gap:26px;align-items:center;padding:12px 30px;border-radius:14px;background:#fff;color:var(--ink);font:600 30px 'IBM Plex Sans Arabic'}
+
+.s6 .ck.m i{background:var(--rd);color:#fff}
+.col.bad{border-color:var(--rd)} .col.bad h3{color:var(--rd)}
+.s7 .ds{color:#BFE3EC}.s7 .pg{color:#8FB8C4}
+.stk{display:flex;flex-direction:column;gap:16px;width:100%;align-items:stretch}
+.dn{text-align:center;font:700 34px 'IBM Plex Sans Arabic';color:var(--rd)}
+
+.s6 .ck.m i{background:var(--rd);color:#fff}
+.ex3{display:flex;flex-direction:column;gap:16px;width:100%}
+.ex3 .it{font-size:38px}
+.ex3 .ic{flex:none;font-size:64px;line-height:1}
+</style></head><body><section class="slide s1"><div class="tag"><span class="en">ChatGPT</span> · الفيديو المباشر</div>
+<h1><span class="en">ChatGPT</span> صار<br><em>يشوفك مباشرة!</em></h1>
+<div class="vf"><i class="a"></i><i class="b"></i><i class="c"></i><i class="d"></i></div>
+<div class="rec"><b></b>LIVE</div>
+<div class="lg"><img src="assets/openai.svg" alt=""></div>
+<div class="chip"><span>جديد · نزل 18 ديسمبر</span></div>
+<div class="swipe">اسحب ←</div><div class="hbar">{{HANDLES}}</div></section><section class="slide s2"><div class="tag"><span class="en">ChatGPT</span> · الفيديو المباشر</div><div class="pg">2/7</div>
+<h2>وش<br><em>الجديد؟</em></h2>
+<div class="vis"><div class="flow">
+<div class="card fb"><div class="ico">🎙️</div><div class="t">تبدأ محادثة صوتية</div><div class="d">مع ChatGPT</div></div>
+<div class="arr">←</div>
+<div class="card fb"><div class="ico">📹</div><div class="t">تفتح الكاميرا</div><div class="d">أو تشارك شاشتك</div></div>
+<div class="arr">←</div>
+<div class="card fb"><div class="ico">💬</div><div class="t">يرد عليك</div><div class="d">على اللي يشوفه</div></div></div></div>
+<div class="txt">
+ <div class="big">مع نموذج الصوت الجديد <b class="en">GPT-Live-1.2</b></div>
+ <div class="sm">على أيفون وأندرويد فقط · حسب تقارير 18 ديسمبر</div>
+</div></section><section class="slide s3"><div class="tag"><span class="en">ChatGPT</span> · الفيديو المباشر</div><div class="pg">3/7</div>
+<h2>مثال:<br><em>وش أستخدمه فيه؟</em></h2>
+<div class="vis"><div class="ex3 rows">
+<div class="card it"><span class="ic">🔧</span><span>جهاز معطّل: <b>وش أسوي؟</b></span></div>
+<div class="card it"><span class="ic">🖥️</span><span>شاشتك: <b>يشرح لك الخطوات</b></span></div>
+<div class="card it"><span class="ic">🌍</span><span>ورقة بلغة ثانية: <b>يقرأها لك</b></span></div></div></div>
+<div class="txt">
+ <div class="big">وجّه الكاميرا و<b>اسأله بصوتك</b></div>
+ <div class="sm">أمثلة توضيحية للاستخدام</div>
+</div></section><section class="slide s4"><div class="tag"><span class="en">ChatGPT</span> · الفيديو المباشر</div><div class="pg">4/7</div>
+<h2>لمن<br><em>متاح؟</em></h2>
+<div class="vis"><div class="grid">
+<div class="card tile"><div class="ico">✅</div><div><span class="en">Plus</span><small>فيديو وشاشة</small></div></div>
+<div class="card tile"><div class="ico">✅</div><div><span class="en">Pro</span><small>فيديو وشاشة</small></div></div>
+<div class="card tile"><div class="ico">⚙️</div><div><span class="en">Business</span><small>حسب الصلاحيات</small></div></div>
+<div class="card tile"><div class="ico">❌</div><div><span class="en">Free · Go</span><small>صوت فقط</small></div></div></div></div>
+<div class="txt">
+ <div class="big">الفيديو <b>للمشتركين</b>، والمجاني صوت فقط</div>
+ <div class="sm">الطرح تدريجي · قد يتأخر ظهور الزر عندك</div>
+</div></section><section class="slide s5"><div class="tag"><span class="en">ChatGPT</span> · الفيديو المباشر</div><div class="pg">5/7</div>
+<h2>كيف<br><em>أشغّله؟</em></h2>
+<div class="vis"><div class="rows r4">
+<div class="card it"><span class="n">1</span><span>حدّث تطبيق <b class="en">ChatGPT</b></span></div>
+<div class="card it"><span class="n">2</span><span>ابدأ محادثة <b>صوتية</b></span></div>
+<div class="card it"><span class="n">3</span><span>اضغط أيقونة <b>الفيديو</b> 📹</span></div>
+<div class="card it"><span class="n">4</span><span>للشاشة: <b class="en">+</b> ← <b class="en">Share screen</b></span></div></div></div>
+<div class="txt">
+ <div class="see"><span>انتبه</span>الكاميرا تشتغل فقط وقت تفعيلها</div>
+ <div class="sm">الأسماء حسب تقارير · لم أفتح مركز مساعدة OpenAI</div>
+</div></section><section class="slide s6"><div class="tag"><span class="en">ChatGPT</span> · الفيديو المباشر</div><div class="pg">6/7</div>
+<h2>احفظها<br><em>قبل ما تفتحها</em></h2>
+<div class="list">
+ <div class="card ck"><i>✓</i>غطِّ الأوراق والشاشات الحساسة</div>
+ <div class="card ck"><i>✓</i>انتبه من يظهر خلفك</div>
+ <div class="card ck"><i>✓</i>أطفئ الفيديو لما تخلّص</div>
+ <div class="card ck m"><i>!</i>لا توجّهها على بطاقات أو أوراق رسمية</div>
+</div>
+<div class="save">اضغط حفظ 🔖 وأرسلها لصاحبك المشترك</div></section><section class="slide s7" data-handles="off"><div class="tag"><span class="en">ChatGPT</span> · الفيديو المباشر</div><div class="pg">7/7</div>
+<h2>وش أول شي<br><em>توجّه عليه؟</em></h2>
+<div class="rg"><div class="face"><img src="{{AVATAR}}" alt=""></div></div>
+<div class="nm">علي التميمي</div><div class="ds">كل يوم جديد التقنية يوصلك</div>
+<div class="ask">اكتب لي في التعليقات 👇</div>
+<div class="soc"><div>{{HANDLES}}</div></div></section></body></html>
