@@ -1924,5 +1924,24 @@
     "format": "carousel",
     "bank": "news",
     "motion": "static"
+  },
+  {
+    "date": "2026-12-26",
+    "topic": "آيفون: تحديث iOS 27.3.1 يصلح ثغرة MobileBackup ربما استُغلت (CVE-2026-145459، 21 ديسمبر 2026) — 27.3 لا يكفي",
+    "metaphor": "رقم إصدار عملاق + شريط تقدم التحديث عبر الشرائح",
+    "cover_bg": "#FF5A1F برتقالي ناري",
+    "display_font": "Tajawal 900",
+    "cover_layout": "عنوان علوي + صورة آيفون داكنة برقم ضخم",
+    "photos": [
+      "unsplash 1592750475338-74b7b21085ab"
+    ],
+    "real_assets": [
+      "apple.svg",
+      "avatar.png",
+      "fluent-emoji-3d"
+    ],
+    "format": "carousel",
+    "bank": "news",
+    "motion": "static"
   }
 ]
