@@ -1943,5 +1943,23 @@
     "format": "carousel",
     "bank": "news",
     "motion": "static"
+  },
+  {
+    "date": "2026-12-26",
+    "topic": "رمز الشريحة SIM PIN: حماية رموز التحقق لو انسرق الجوال (موضوع ثابت، ليس خبراً)",
+    "metaphor": "شريحة SIM مفتوحة القفل + بطاقات بركن مقصوص",
+    "cover_bg": "#FFD21F أصفر",
+    "display_font": "Almarai 800",
+    "cover_layout": "عنوان علوي + صورة جوال مقفل + شريحة كبيرة",
+    "photos": [
+      "unsplash 1580910051074-3eb694886505"
+    ],
+    "real_assets": [
+      "avatar.png",
+      "fluent-emoji-3d"
+    ],
+    "format": "carousel",
+    "bank": "privacy",
+    "motion": "static"
   }
 ]
