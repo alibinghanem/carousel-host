@@ -1961,5 +1961,24 @@
     "format": "carousel",
     "bank": "privacy",
     "motion": "static"
+  },
+  {
+    "date": "2026-12-27",
+    "topic": "السعودية: تعرفة الكهرباء السكنية الجديدة من 1 يناير 2027 (21/33 هللة + رسم ثابت 70-100) وكيف تحسب فاتورتك",
+    "metaphor": "ورقة فاتورة بحافة مقصوصة",
+    "cover_bg": "#1536D6 أزرق ملكي",
+    "display_font": "Changa 800",
+    "cover_layout": "عنوان علوي + صورة أبراج بتاريخ كبير",
+    "photos": [
+      "unsplash 1473341304170-971dccb5ac1e",
+      "unsplash 1544724569-5f546fd6f2b5"
+    ],
+    "real_assets": [
+      "avatar.png",
+      "fluent-emoji-3d"
+    ],
+    "format": "carousel",
+    "bank": "news",
+    "motion": "static"
   }
 ]
