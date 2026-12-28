@@ -1980,5 +1980,24 @@
     "format": "carousel",
     "bank": "news",
     "motion": "static"
+  },
+  {
+    "date": "2026-12-28",
+    "topic": "السعودية: حج الداخل 1448 — حجز الباقات عبر نسك يفتح الأربعاء 30 ديسمبر + الشروط واللقاح",
+    "metaphor": "ورقة تقويم 30 ديسمبر ومرحلتان",
+    "cover_bg": "صورة ليلية كاملة للحرم مع أسود وذهبي",
+    "display_font": "El Messiri 700",
+    "cover_layout": "صورة كاملة + عنوان علوي + لوحة تاريخ سفلية",
+    "photos": [
+      "unsplash 1513072064285-240f87fa81e8",
+      "unsplash 1564769625905-50e93615e769"
+    ],
+    "real_assets": [
+      "avatar.png",
+      "fluent-emoji-3d"
+    ],
+    "format": "carousel",
+    "bank": "news",
+    "motion": "static"
   }
 ]
