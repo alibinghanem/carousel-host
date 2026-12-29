@@ -1999,5 +1999,24 @@
     "format": "carousel",
     "bank": "news",
     "motion": "static"
+  },
+  {
+    "date": "2026-12-29",
+    "topic": "السعودية: بدل 500 ريال الشهري — المستحقون ومواعيد الإيداع (المتقاعدون 31 ديسمبر) وتعميم ساما",
+    "metaphor": "رقم 500 عملاق وثلاث بطاقات مواعيد",
+    "cover_bg": "#0E9F5B أخضر زاهٍ",
+    "display_font": "Baloo Bhaijaan 2 800",
+    "cover_layout": "رقم عملاق وسط الشريحة",
+    "photos": [
+      "unsplash 1586724237569-f3d0c1dee8c6",
+      "unsplash 1563013544-824ae1b704d3"
+    ],
+    "real_assets": [
+      "avatar.png",
+      "fluent-emoji-3d"
+    ],
+    "format": "carousel",
+    "bank": "news",
+    "motion": "static"
   }
 ]
