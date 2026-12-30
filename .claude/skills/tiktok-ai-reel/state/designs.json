@@ -2018,5 +2018,25 @@
     "format": "carousel",
     "bank": "news",
     "motion": "static"
+  },
+  {
+    "date": "2026-12-30",
+    "topic": "واتساب: جدولة الرسائل (10 دقائق إلى 14 يوم) — أُعلنت 25 نوفمبر 2026",
+    "metaphor": "فقاعة رسالة تنتظر الفجر + منبّه",
+    "cover_bg": "#FF5C6C مرجاني",
+    "display_font": "Rubik 800",
+    "cover_layout": "عنوان علوي وفقاعة محادثة وسط",
+    "photos": [
+      "unsplash 1531353826977-0941b4779a1c",
+      "unsplash 1541480601022-2308c0f02487"
+    ],
+    "real_assets": [
+      "whatsapp logo (simple-icons)",
+      "avatar.png",
+      "fluent-emoji-3d"
+    ],
+    "format": "carousel",
+    "bank": "news",
+    "motion": "static"
   }
 ]
