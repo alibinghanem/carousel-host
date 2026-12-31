@@ -2038,5 +2038,24 @@
     "format": "carousel",
     "bank": "news",
     "motion": "static"
+  },
+  {
+    "date": "2026-12-31",
+    "topic": "واتساب: اشتراط تحديث iOS على الآيفون المعرّض للثغرات من يناير 2027 (Coruna وDarkSword)",
+    "metaphor": "جوال متوقف على شاشة حدّث عشان تكمّل + قفل",
+    "cover_bg": "#C8F53C ليموني",
+    "display_font": "Zain 900",
+    "cover_layout": "عنوان ضخم أعلى وجوال مرسوم وسط",
+    "photos": [
+      "unsplash 1556656793-08538906a9f8"
+    ],
+    "real_assets": [
+      "whatsapp logo (simple-icons)",
+      "avatar.png",
+      "fluent-emoji-3d"
+    ],
+    "format": "carousel",
+    "bank": "news",
+    "motion": "static"
   }
 ]
