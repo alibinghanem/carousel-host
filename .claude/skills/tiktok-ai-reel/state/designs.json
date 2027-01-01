@@ -2057,5 +2057,24 @@
     "format": "carousel",
     "bank": "news",
     "motion": "static"
+  },
+  {
+    "date": "2027-01-01",
+    "topic": "السعودية: تعرفة المياه والصرف السكنية الجديدة من 1 يناير 2027 (1/2/4/6 ريال + رسم ثابت حسب قطر العداد) وفحص التسريب",
+    "metaphor": "قطرة ماء تحتضن صورة حنفية",
+    "cover_bg": "#17C6D3 فيروزي",
+    "display_font": "Noto Sans Arabic 900",
+    "cover_layout": "عنوان علوي وقطرة مصوّرة كبيرة وسط",
+    "photos": [
+      "unsplash 1542013936693-884638332954",
+      "unsplash 1521207418485-99c705420785"
+    ],
+    "real_assets": [
+      "avatar.png",
+      "fluent-emoji-3d"
+    ],
+    "format": "carousel",
+    "bank": "news",
+    "motion": "static"
   }
 ]
