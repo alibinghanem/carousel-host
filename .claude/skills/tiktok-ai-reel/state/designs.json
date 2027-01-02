@@ -2076,5 +2076,24 @@
     "format": "carousel",
     "bank": "news",
     "motion": "static"
+  },
+  {
+    "date": "2027-01-02",
+    "topic": "آيفون iOS 27: اكتشاف مخاطر انتحال الشخصية (Impersonation Risk Detection) — مقفّل افتراضياً",
+    "metaphor": "مفتاح تشغيل ضخم مقفّل وإصبع",
+    "cover_bg": "#5B2BE0 بنفسجي",
+    "display_font": "Cairo 900",
+    "cover_layout": "عنوان علوي وبطاقة مفتاح تشغيل وسط",
+    "photos": [
+      "unsplash 1512428559087-560fa5ceab42"
+    ],
+    "real_assets": [
+      "apple logo (simple-icons)",
+      "avatar.png",
+      "fluent-emoji-3d"
+    ],
+    "format": "carousel",
+    "bank": "news",
+    "motion": "static"
   }
 ]
