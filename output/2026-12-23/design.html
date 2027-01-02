@@ -1,0 +1,138 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>:root{--ink:#0A2540;--am:#FFB347;--am2:#C2410C;--ic:#E6F1FF;--bg:#F3F8FF;--mu:#4D6785;--line:#D5E3F5;--ok:#0E8F5B;--rd:#E5312B}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;font-family:'IBM Plex Sans Arabic',sans-serif}
+.slide{width:1080px;height:1920px;position:relative;overflow:hidden;direction:rtl;color:var(--ink);background:linear-gradient(180deg,#FFFFFF 0%,var(--bg) 100%)}
+.en{font-family:'Space Grotesk';direction:ltr;unicode-bidi:isolate;font-weight:700}
+.tag{position:absolute;top:252px;right:80px;padding:8px 28px 12px;border-radius:40px;background:var(--ink);color:var(--am);font:700 30px 'IBM Plex Sans Arabic';z-index:3}
+.pg{position:absolute;top:262px;left:80px;font:600 30px 'Space Grotesk';color:var(--mu);direction:ltr;z-index:3}
+h2{position:absolute;top:330px;right:80px;left:80px;font:700 102px/1.32 'Amiri',serif;z-index:2}
+h2 em{font-style:normal;color:var(--am2)}
+.vis{position:absolute;top:620px;left:80px;right:80px;height:460px;display:flex;align-items:center;justify-content:center;gap:22px}
+.txt{position:absolute;top:1105px;left:80px;right:80px;height:290px;display:flex;flex-direction:column;justify-content:center;gap:16px}
+.big{font:700 46px/1.45 'IBM Plex Sans Arabic';text-align:center}
+.big b{color:var(--am2)}
+.sm{font:500 30px/1.5 'IBM Plex Sans Arabic';text-align:center;color:var(--mu)}
+.card{background:#fff;border-radius:30px;box-shadow:0 14px 34px rgba(10,37,64,.12);border:3px solid var(--ink)}
+.rows{display:flex;flex-direction:column;gap:20px;width:100%}
+.it{display:flex;align-items:center;gap:24px;padding:26px 30px 30px;font:700 44px/1.35 'IBM Plex Sans Arabic'}
+.it .n{flex:none;width:74px;height:74px;border-radius:50%;background:var(--ink);color:var(--am);display:grid;place-items:center;font:700 40px 'Space Grotesk'}
+.it b{color:var(--am2)}
+.r4{gap:15px}.r4 .it{padding:14px 28px 18px;font-size:38px}.r4 .it .n{width:62px;height:62px;font-size:34px}
+.see{background:#fff;border:3px dashed var(--ink);border-radius:26px;padding:18px 28px 24px;text-align:center;font:700 40px/1.5 'IBM Plex Sans Arabic'}
+.see span{display:inline-block;background:var(--ink);color:var(--am);border-radius:14px;padding:0 18px 6px;margin-left:10px;font-size:32px}
+.flow{display:flex;gap:12px;width:100%;align-items:stretch}
+.fb{flex:1;height:440px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:0 12px}
+.fb .ico{font-size:100px;line-height:1}
+.fb .t{font:700 38px/1.35 'IBM Plex Sans Arabic'}
+.fb .d{font:600 30px/1.35 'IBM Plex Sans Arabic';color:var(--mu)}
+.arr{align-self:center;font:700 46px 'Space Grotesk';color:var(--am2)}
+.two{display:flex;gap:22px;width:100%;height:100%}
+.col{flex:1;display:flex;flex-direction:column;gap:20px;padding:34px 18px;justify-content:flex-start}
+.col h3{font:700 54px/1.2 'Amiri',serif;text-align:center;padding-bottom:10px}
+.col .li{font:800 40px/1.3 'IBM Plex Sans Arabic';text-align:center;background:var(--ic);border-radius:18px;padding:16px 8px 20px}
+.col.ok h3{color:var(--ok)}.col.ok{border-color:var(--ok)}
+.col.bad h3{color:var(--rd)}.col.bad{border-color:var(--rd)}
+.stk{display:flex;flex-direction:column;gap:16px;width:100%;align-items:stretch}
+.bub{max-width:100%;padding:18px 24px 22px;border-radius:26px;font:800 38px/1.4 'IBM Plex Sans Arabic';text-align:center}
+.bub.in{background:#fff;border:3px solid var(--ink)}
+.bub.ad{background:var(--ic);border:3px dashed var(--am2);font-size:34px}
+.dn{text-align:center;font:700 34px 'IBM Plex Sans Arabic';color:var(--rd)}
+/* cover */
+.s1{background:linear-gradient(180deg,#DDEEFF 0%,#BBD9FA 100%);color:var(--ink)}
+.s1 .tag{background:var(--ink);color:var(--am)}
+.s1 .pg{color:var(--mu)}
+.s1 h1{position:absolute;top:320px;right:80px;left:40px;font:700 118px/1.28 'Amiri',serif}
+.s1 h1 em{font-style:normal;color:var(--rd)}
+.bp{position:absolute;left:80px;right:80px;top:740px;height:540px;border-radius:34px;background:#fff;box-shadow:0 24px 50px rgba(10,37,64,.28);overflow:hidden;border:6px solid var(--ink)}
+.bp .ph{position:absolute;inset:0 0 120px 0;background:url(assets/airport.jpg) 55% 40%/cover}
+.bp .st{position:absolute;left:0;right:0;bottom:0;height:120px;border-top:4px dashed var(--ink);display:flex;align-items:center;justify-content:space-between;padding:0 36px;font:700 40px 'IBM Plex Sans Arabic';background:#fff}
+.bp .st b{color:var(--rd)}
+.stamp{position:absolute;z-index:5;top:760px;left:110px;border:8px solid var(--rd);color:var(--rd);border-radius:20px;padding:6px 26px 12px;font:700 62px/1.1 'Space Grotesk';transform:rotate(-8deg);background:rgba(255,255,255,.9)}
+.s1 .chip{position:absolute;top:1330px;left:0;right:0;text-align:center;z-index:4}
+.s1 .chip span{display:inline-block;padding:6px 36px 12px;border-radius:30px;background:var(--ink);color:var(--am);font:700 36px 'IBM Plex Sans Arabic'}
+.s1 .swipe{position:absolute;top:1404px;left:80px;padding:8px 24px 12px;border-radius:30px;background:var(--ink);font:700 30px/1 'IBM Plex Sans Arabic';color:#fff}
+.s1 .hbar{position:absolute;top:1404px;right:80px;display:flex;gap:26px;align-items:center;padding:12px 28px;border-radius:14px;background:var(--ink);color:#fff;font:600 28px 'IBM Plex Sans Arabic'}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;width:100%}
+.tile{height:200px;display:flex;align-items:center;gap:20px;padding:0 26px;font:700 40px/1.3 'IBM Plex Sans Arabic'}
+.tile .ico{font-size:72px;line-height:1;flex:none}
+.tile small{display:block;font:600 28px 'IBM Plex Sans Arabic';color:var(--mu)}
+.tel{flex:1;height:440px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center}
+.tel .n{font:800 150px/1 'Space Grotesk';color:var(--am2)}
+.tel .u{font:700 38px 'IBM Plex Sans Arabic'}
+.tel .t{font:800 44px 'IBM Plex Sans Arabic'}
+/* 6 */
+.s6 .list{position:absolute;top:620px;left:80px;right:80px;display:flex;flex-direction:column;gap:20px}
+.s6 .ck{display:flex;align-items:center;gap:24px;padding:20px 28px 24px;font:700 40px/1.35 'IBM Plex Sans Arabic'}
+.s6 .ck i{flex:none;width:70px;height:70px;border-radius:50%;background:var(--ink);display:grid;place-items:center;font:700 40px 'Space Grotesk';color:var(--am);font-style:normal}
+.s6 .ck.m i{background:var(--rd);color:#fff}
+.s6 .save{position:absolute;top:1336px;left:80px;right:80px;text-align:center;font:700 36px 'IBM Plex Sans Arabic';color:var(--am2)}
+/* 7 */
+.s7{background:linear-gradient(180deg,#0A2540 0%,#12437A 100%);color:#fff}
+.s7 .tag{background:var(--am);color:var(--ink)}
+.s7 .pg{color:#9DB7D6}
+.s7 h2{text-align:center;color:#fff}
+.s7 h2 em{color:var(--am)}
+.s7 .rg{position:absolute;top:640px;left:50%;width:400px;height:400px;margin-left:-200px;border-radius:50%;background:conic-gradient(#FFB347,#FF7A59,#38BDF8,#FFB347);box-shadow:0 0 80px rgba(255,179,71,.5)}
+.s7 .face{position:absolute;top:16px;left:16px;width:368px;height:368px;border-radius:50%;overflow:hidden;background:var(--ink)}
+.s7 .face img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.s7 .nm{position:absolute;top:1068px;left:0;right:0;text-align:center;font:700 92px/1.3 'IBM Plex Sans Arabic',sans-serif}
+.s7 .ds{position:absolute;top:1205px;left:0;right:0;text-align:center;font:600 34px 'IBM Plex Sans Arabic';color:#CFE0F5}
+.s7 .ask{position:absolute;top:1268px;left:60px;right:60px;text-align:center;font:800 42px/1.45 'IBM Plex Sans Arabic';color:var(--am)}
+.s7 .soc{position:absolute;top:1345px;left:0;right:0;display:flex;justify-content:center}
+.s7 .soc>div{display:flex;gap:26px;align-items:center;padding:12px 30px;border-radius:14px;background:#fff;color:var(--ink);font:600 30px 'IBM Plex Sans Arabic'}
+</style></head><body><section class="slide s1"><div class="tag">خدمات · بنوك السفر</div>
+<h1>بنكك ما يفتح<br><em>وأنت مسافر؟</em></h1>
+<div class="bp"><div class="ph"></div><div class="st"><span>شريحة سعودية <b>+</b> تجوال</span><span>✈️</span></div></div>
+<div class="stamp">Wi-Fi ✕</div>
+<div class="chip"><span>بنوك سعودية · من 16 ديسمبر</span></div>
+<div class="swipe">اسحب ←</div><div class="hbar">{{HANDLES}}</div></section><section class="slide s2"><div class="tag">خدمات · بنوك السفر</div><div class="pg">2/7</div>
+<h2>وش<br><em>اللي صار؟</em></h2>
+<div class="vis"><div class="grid">
+<div class="card tile"><div class="ico">🏦</div><div>البلاد<small>أكّد الإجراء</small></div></div>
+<div class="card tile"><div class="ico">🏦</div><div>العربي الوطني<small>أكّد الإجراء</small></div></div>
+<div class="card tile"><div class="ico">🏦</div><div>السعودي للاستثمار<small>أكّد الإجراء</small></div></div>
+<div class="card tile"><div class="ico">🏦</div><div><span class="en">STC Bank</span><small>أكّد الإجراء</small></div></div></div></div>
+<div class="txt">
+ <div class="big">تطبيقها من <b>خارج المملكة</b> يحتاج شريحة سعودية</div>
+ <div class="sm">حسب تغطية صحف ومنصات · لم يُعمَّم رسمياً على كل البنوك</div>
+</div></section><section class="slide s3"><div class="tag">خدمات · بنوك السفر</div><div class="pg">3/7</div>
+<h2>وش اللي<br><em>ما يشتغل؟</em></h2>
+<div class="vis"><div class="two">
+<div class="card col ok"><h3>يدخل</h3><div class="li">شريحة سعودية</div><div class="li">مع تجوال دولي</div></div>
+<div class="card col bad"><h3>ما يدخل</h3><div class="li">واي فاي</div><div class="li">شريحة أجنبية أو eSIM</div></div></div></div>
+<div class="txt">
+ <div class="big">الشرط يخص الدخول <b>من الخارج فقط</b></div>
+ <div class="sm">وتسميه لجنة التوعية المصرفية إجراءً احترازياً لحماية حسابك</div>
+</div></section><section class="slide s4"><div class="tag">خدمات · بنوك السفر</div><div class="pg">4/7</div>
+<h2>عروض<br><em>التصفح المجاني</em></h2>
+<div class="vis"><div class="flow" style="gap:16px">
+<div class="card tel"><div class="n">1</div><div class="u">شهر</div><div class="t en">STC</div></div>
+<div class="card tel"><div class="n">2</div><div class="u">شهرين</div><div class="t en">Zain</div></div>
+<div class="card tel"><div class="n">3</div><div class="u">أشهر</div><div class="t en">Mobily</div></div></div></div>
+<div class="txt">
+ <div class="big">للدخول لتطبيقات البنوك <b>مجاناً</b> أثناء السفر</div>
+ <div class="sm">STC من 20 ديسمبر · الباقي حسب تقارير، وراجع شروط شركتك</div>
+</div></section><section class="slide s5"><div class="tag">خدمات · بنوك السفر</div><div class="pg">5/7</div>
+<h2>قبل ما<br><em>تسافر</em></h2>
+<div class="vis"><div class="rows r4">
+<div class="card it"><span class="n">1</span><span>فعّل <b>التجوال الدولي</b> على شريحتك</span></div>
+<div class="card it"><span class="n">2</span><span>جرّب فتح بنكك بـ<b>بيانات الشريحة</b></span></div>
+<div class="card it"><span class="n">3</span><span>اسأل بنكك عن <b>الشروط</b></span></div>
+<div class="card it"><span class="n">4</span><span>فعّل <b>عرض شركتك</b> المجاني</span></div></div></div>
+<div class="txt">
+ <div class="see"><span>مثال</span>في الفندق: افصل الواي فاي ثم افتح التطبيق</div>
+ <div class="sm">مثال توضيحي · الخطوات من التغطية والنصيحة العامة</div>
+</div></section><section class="slide s6"><div class="tag">خدمات · بنوك السفر</div><div class="pg">6/7</div>
+<h2>احفظها<br><em>قبل الإجازة</em></h2>
+<div class="list">
+ <div class="card ck"><i>✓</i>التجوال الدولي شغّال قبل السفر</div>
+ <div class="card ck"><i>✓</i>جرّب التطبيق بالبيانات لا بالواي فاي</div>
+ <div class="card ck"><i>✓</i>خلّ رقمك السعودي معك</div>
+ <div class="card ck m"><i>!</i>أنجز تحويلاتك المهمة قبل المغادرة</div>
+</div>
+<div class="save">اضغط حفظ 🔖 وأرسلها لكل مسافر</div></section><section class="slide s7" data-handles="off"><div class="tag">خدمات · بنوك السفر</div><div class="pg">7/7</div>
+<h2>وش بنكك<br><em>وأنت مسافر؟</em></h2>
+<div class="rg"><div class="face"><img src="{{AVATAR}}" alt=""></div></div>
+<div class="nm">علي التميمي</div><div class="ds">كل يوم جديد التقنية يوصلك</div>
+<div class="ask">اكتب لي هل جرّبته من الخارج 👇</div>
+<div class="soc"><div>{{HANDLES}}</div></div></section></body></html>

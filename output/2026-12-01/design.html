@@ -1,0 +1,151 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>:root{--ink:#0B1B33;--blue:#0A84FF;--blued:#0A5BC4;--bg:#EEF4FF;--mu:#56668A;--gr:#30B864;--red:#FF453A;--yel:#FFD60A}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;font-family:'IBM Plex Sans Arabic',sans-serif;-webkit-font-smoothing:antialiased}
+.slide{width:1080px;height:1920px;position:relative;overflow:hidden;direction:rtl;color:var(--ink);background:radial-gradient(90% 50% at 50% 40%,#FFFFFF 0%,var(--bg) 62%,#D3E2FF 100%)}
+.en{font-family:'Space Grotesk';direction:ltr;unicode-bidi:isolate;font-weight:700}
+.tag{position:absolute;top:252px;right:80px;padding:8px 28px 12px;border-radius:40px;background:var(--ink);color:#fff;font:700 30px 'IBM Plex Sans Arabic';z-index:3}
+.pg{position:absolute;top:262px;left:80px;font:700 30px 'Space Grotesk';color:var(--mu);direction:ltr;z-index:3}
+h2{position:absolute;top:330px;right:80px;left:80px;font:900 112px/1.18 'Tajawal',sans-serif;z-index:2}
+h2 em{font-style:normal;color:var(--blue)}
+.vis{position:absolute;top:600px;left:80px;right:80px;height:480px;display:flex;align-items:center;justify-content:center}
+.txt{position:absolute;top:1105px;left:80px;right:80px;height:290px;display:flex;flex-direction:column;justify-content:center;gap:14px}
+.big{font:800 44px/1.4 'IBM Plex Sans Arabic';text-align:center}
+.big b{color:var(--blued)}
+.sm{font:600 30px/1.45 'IBM Plex Sans Arabic';text-align:center;color:var(--mu)}
+.row{display:flex;align-items:center;gap:20px;background:#fff;border-radius:24px;padding:12px 24px 16px;box-shadow:0 10px 24px rgba(11,27,51,.1);font:700 34px/1.35 'IBM Plex Sans Arabic'}
+.row .n{flex:none;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;background:var(--blue);color:#fff;font:800 32px 'Space Grotesk'}
+.row b{color:var(--blued)}
+.lbl{font:600 26px 'IBM Plex Sans Arabic';color:var(--mu);text-align:center;margin-top:8px}
+/* ios setting row */
+.ios{background:#fff;border-radius:34px;box-shadow:0 24px 46px rgba(11,27,51,.25);overflow:hidden;direction:ltr;width:100%}
+.ios .it{display:flex;align-items:center;gap:20px;padding:22px 28px;font:600 38px 'Space Grotesk';border-bottom:2px solid #E6EAF5}
+.ios .it:last-child{border:none}
+.ios .ic{flex:none;width:64px;height:64px;border-radius:16px;background:var(--blue);display:grid;place-items:center}
+.ios .ic svg{width:40px}
+.ios .tg{margin-left:auto;width:104px;height:62px;border-radius:32px;background:var(--gr);position:relative;flex:none}
+.ios .tg::after{content:"";position:absolute;top:5px;right:5px;width:52px;height:52px;border-radius:50%;background:#fff}
+.ios .tg.off{background:#CBD2E3}
+.ios .tg.off::after{right:auto;left:5px}
+.ios .hl{background:#E8F1FF}
+/* 1 */
+.s1{background:radial-gradient(90% 55% at 50% 42%,#FFFFFF 0%,#E4EEFF 55%,#B7D1FF 100%)}
+.s1 h1{position:absolute;top:330px;right:80px;left:40px;font:900 112px/1.15 'Tajawal',sans-serif}
+.s1 h1 em{font-style:normal;color:var(--blue)}
+.s1 .stage{position:absolute;top:760px;left:80px;right:80px}
+.s1 .photo{position:absolute;right:0;top:60px;width:430px;height:330px;border-radius:30px;overflow:hidden;box-shadow:0 24px 44px rgba(11,27,51,.35);transform:rotate(3deg)}
+.s1 .photo img{width:100%;height:100%;object-fit:cover}
+.s1 .ios{position:absolute;left:0;top:200px;width:600px;transform:rotate(-2deg)}
+.s1 .ios .it{font-size:30px;padding:18px 22px}
+.s1 .ios .tg{width:84px;height:50px}.s1 .ios .tg::after{width:40px;height:40px}
+.s1 .chip{position:absolute;top:1318px;left:0;right:0;text-align:center}
+.s1 .chip span{display:inline-block;padding:6px 36px 14px;border-radius:30px;background:var(--ink);color:#fff;font:800 40px 'IBM Plex Sans Arabic'}
+.s1 .swipe{position:absolute;top:1404px;left:80px;padding:8px 24px 12px;border-radius:30px;background:var(--blue);font:800 34px/1 'IBM Plex Sans Arabic';color:#fff}
+.s1 .hbar{position:absolute;top:1404px;right:80px;display:flex;gap:26px;align-items:center;padding:12px 28px;border-radius:14px;background:#fff;color:var(--ink);font:700 28px 'IBM Plex Sans Arabic'}
+/* 2 */
+.s2 .vis{gap:30px;justify-content:space-between}
+.s2 .ph{width:520px;height:430px;border-radius:32px;overflow:hidden;box-shadow:0 20px 40px rgba(11,27,51,.3)}
+.s2 .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.s2 .ques{flex:1;text-align:center;display:flex;flex-direction:column;gap:12px;align-items:center}
+.s2 .ques .x{font:900 140px/1 'Tajawal';color:var(--blue)}
+.s2 .ques .w{font:800 40px/1.35 'IBM Plex Sans Arabic'}
+/* 3 compare */
+.s3 .vis{gap:24px;align-items:stretch;padding:8px 0}
+.cmp{flex:1;border-radius:28px;padding:20px 22px 24px;display:flex;flex-direction:column;gap:14px;box-shadow:0 16px 30px rgba(11,27,51,.16);background:#fff}
+.cmp.no{border:6px solid var(--red)}.cmp.ok{border:6px solid var(--gr)}
+.cmp .st{align-self:flex-start;color:#fff;font:800 32px 'IBM Plex Sans Arabic';padding:2px 22px 8px;border-radius:20px}
+.cmp.no .st{background:var(--red)}.cmp.ok .st{background:var(--gr)}
+.cmp .d{font:700 34px/1.4 'IBM Plex Sans Arabic'}
+.cmp .d small{display:block;font:600 28px 'IBM Plex Sans Arabic';color:var(--mu)}
+/* 4 */
+.pc{width:100%;background:var(--ink);color:#fff;border-radius:34px;padding:30px 36px 36px;box-shadow:0 22px 40px rgba(11,27,51,.3)}
+.pc .lab{display:inline-block;background:var(--yel);color:var(--ink);padding:4px 26px 10px;border-radius:24px;font:800 34px 'IBM Plex Sans Arabic';margin-bottom:18px}
+.pc .stp{display:flex;flex-direction:column;gap:10px;direction:ltr}
+.pc .stp div{font:700 38px/1.35 'Space Grotesk';display:flex;gap:16px;align-items:center}
+.pc .stp b{flex:none;width:50px;height:50px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font:800 28px 'Space Grotesk'}
+.pc .stp div:last-child{color:var(--yel)}
+/* 5 */
+.s5 .vis{flex-direction:column;gap:16px;align-items:stretch;padding:0}
+.plan{display:flex;align-items:center;gap:22px;background:#fff;border-radius:26px;padding:16px 26px 20px;box-shadow:0 12px 26px rgba(11,27,51,.12);font:800 38px/1.3 'IBM Plex Sans Arabic'}
+.plan i{flex:none;width:68px;height:68px;border-radius:20px;display:grid;place-items:center;font:900 44px 'Space Grotesk';color:#fff;font-style:normal;background:var(--gr)}
+.plan.x i{background:var(--red)}.plan.m i{background:var(--blue)}
+.plan small{display:block;font:600 28px 'IBM Plex Sans Arabic';color:var(--mu)}
+/* 6 */
+.s6 .list{position:absolute;top:610px;left:80px;right:80px;display:flex;flex-direction:column;gap:22px}
+.s6 .ck{display:flex;align-items:center;gap:26px;background:#fff;border-radius:28px;padding:24px 30px 28px;box-shadow:0 12px 26px rgba(11,27,51,.1);font:800 40px/1.3 'IBM Plex Sans Arabic'}
+.s6 .ck i{flex:none;width:76px;height:76px;border-radius:20px;background:var(--blue);display:grid;place-items:center;font:900 48px 'Space Grotesk';color:#fff;font-style:normal}
+.s6 .save{position:absolute;top:1300px;left:80px;right:80px;text-align:center;font:800 36px 'IBM Plex Sans Arabic';color:var(--blued)}
+/* 7 */
+.s7{background:linear-gradient(180deg,#0B1B33 0%,#0A3C8A 62%,#0A84FF 100%);color:#fff}
+.s7 .tag{background:#fff;color:var(--ink)}
+.s7 .pg{color:#BCD2F5}
+.s7 h2{text-align:center;color:#fff}
+.s7 h2 em{color:var(--yel)}
+.s7 .ring{position:absolute;top:640px;left:50%;width:400px;height:400px;margin-left:-200px;border-radius:50%;background:var(--yel);box-shadow:0 0 0 16px rgba(255,214,10,.25),0 0 80px rgba(255,214,10,.3)}
+.s7 .face{position:absolute;top:14px;left:14px;width:372px;height:372px;border-radius:50%;overflow:hidden;background:var(--ink)}
+.s7 .face img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.s7 .nm{position:absolute;top:1070px;left:0;right:0;text-align:center;font:900 96px/1.15 'Tajawal',sans-serif}
+.s7 .ds{position:absolute;top:1200px;left:0;right:0;text-align:center;font:700 34px 'IBM Plex Sans Arabic';color:#D6E4FA}
+.s7 .ask{position:absolute;top:1262px;left:60px;right:60px;text-align:center;font:800 40px/1.4 'IBM Plex Sans Arabic';color:var(--yel)}
+.s7 .soc{position:absolute;top:1340px;left:0;right:0;display:flex;justify-content:center}
+.s7 .soc>div{display:flex;gap:26px;align-items:center;padding:12px 30px;border-radius:14px;background:#fff;color:var(--ink);font:700 30px 'IBM Plex Sans Arabic'}
+
+.s3 .cmp{justify-content:center;align-items:center;text-align:center}
+.s3 .cmp .st{align-self:flex-start}
+.s3 .cmp .ico{font-size:90px;line-height:1}
+.s3 .cmp .d{font-size:40px}
+.s3 .cmp .d small{font-size:30px}
+.s1 h1{font-size:106px}
+.s1 .stage{top:690px}
+.s1 .photo{width:500px;height:390px}
+.s1 .ios{top:250px;width:640px}
+.s1 .ios .it{font-size:34px;padding:22px 24px}
+.s1 .ios .ic{width:60px;height:60px}
+</style></head><body><section class="slide s1"><div class="tag">آيفون · الأمان</div>
+<h1>آيفونك محدّث؟<br><em>افحص هذا المفتاح</em></h1>
+<div class="stage"><div class="photo"><img src="assets/lock_crop.jpg" alt=""></div>
+<div class="ios" style="direction:ltr"><div class="it hl"><div class="ic"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5z"/></svg></div><span>Background Security Improvements</span><div class="tg"></div></div><div class="it"><div class="ic"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5z"/></svg></div><span>Automatically Install</span><div class="tg"></div></div></div></div>
+<div class="chip"><span>من إعدادات آبل الرسمية</span></div>
+<div class="swipe">اسحب ←</div><div class="hbar">{{HANDLES}}</div></section><section class="slide s2"><div class="tag">آيفون · الأمان</div><div class="pg">2/7</div>
+<h2>وش هي<br><em>هذي الميزة؟</em></h2>
+<div class="vis"><div class="ph"><img src="assets/lock_crop.jpg" alt=""></div>
+ <div class="ques"><div class="x">؟</div><div class="w">إصلاحات أمنية<br>بدون تحديث كامل</div></div></div>
+<div class="txt">
+ <div class="row"><span class="n">1</span><span>إصدارات أمنية <b>خفيفة</b></span></div>
+ <div class="row"><span class="n">2</span><span>تشمل <b>سفاري وWebKit</b> ومكتبات النظام</span></div>
+ <div class="row"><span class="n">3</span><span><b>منفصلة</b> عن التحديثات التلقائية العادية</span></div>
+</div></section><section class="slide s3"><div class="tag">آيفون · الأمان</div><div class="pg">3/7</div>
+<h2>مثال: ثغرة<br><em>في سفاري</em></h2>
+<div class="vis"><div class="cmp no"><span class="st">بدونها</span><div class="ico">⏳</div><div class="d">تنتظر تحديث<br>iOS الكامل<small>والثغرة تبقى مفتوحة</small></div></div>
+<div class="cmp ok"><span class="st">معها</span><div class="ico">⚡</div><div class="d">الإصلاح الخفيف<br>يوصل قبل ما<small>تنزل النسخة الكاملة</small></div></div></div>
+<div class="txt">
+ <div class="big">الفرق: <b>وقت الانتظار</b></div>
+ <div class="sm">مثال توضيحي لفكرة الميزة، لا حادثة حقيقية</div>
+</div></section><section class="slide s4"><div class="tag">آيفون · الأمان</div><div class="pg">4/7</div>
+<h2>فعّلها<br><em>في 4 نقرات</em></h2>
+<div class="vis"><div class="pc"><span class="lab">قلها كذا</span>
+<div class="stp"><div><b>1</b>Settings</div><div><b>2</b>Privacy &amp; Security</div><div><b>3</b>Background Security Improvements</div><div><b>4</b>Automatically Install ✓</div></div></div></div>
+<div class="txt">
+ <div class="big">تأكد إن المفتاح <b>أخضر</b></div>
+ <div class="sm">المسار من صفحة دعم آبل الرسمية</div>
+</div></section><section class="slide s5"><div class="tag">آيفون · الأمان</div><div class="pg">5/7</div>
+<h2>لو طفيتها<br><em>وش يصير؟</em></h2>
+<div class="vis"><div class="plan x"><i>✗</i><div>ما تستلم الإصلاحات<small>إلى أن تدخل في تحديث كامل</small></div></div>
+<div class="plan m"><i>⌘</i><div>ماك فيه نفس الخيار<small>System Settings ← Privacy &amp; Security</small></div></div>
+<div class="plan"><i>✓</i><div>لا تتأثر بالتحديث التلقائي<small>خيار مستقل عن Software Update</small></div></div></div>
+<div class="txt">
+ <div class="big">راجعها <b>الحين</b> لا بعدين</div>
+ <div class="sm">والأسماء إنجليزية كما تظهر في الجهاز</div>
+</div></section><section class="slide s6"><div class="tag">آيفون · الأمان</div><div class="pg">6/7</div>
+<h2>احفظ<br><em>قبل ما تنسى</em></h2>
+<div class="list">
+ <div class="ck"><i>✓</i>افتح الإعدادات الآن</div>
+ <div class="ck"><i>✓</i>Automatically Install شغّال</div>
+ <div class="ck"><i>✓</i>افعلها في الماك كذلك</div>
+ <div class="ck"><i>✓</i>أرسلها لأهلك</div>
+</div>
+<div class="save">اضغط حفظ 🔖 قبل ما تنسى</div></section><section class="slide s7" data-handles="off"><div class="tag">آيفون · الأمان</div><div class="pg">7/7</div>
+<h2>أمانك<br><em>بمفتاح وحد</em></h2>
+<div class="ring"><div class="face"><img src="{{AVATAR}}" alt=""></div></div>
+<div class="nm">علي التميمي</div><div class="ds">كل يوم جديد التقنية يوصلك</div>
+<div class="ask">كان مفتاحك شغّال؟ 👇</div>
+<div class="soc"><div>{{HANDLES}}</div></div></section></body></html>

@@ -1,0 +1,139 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>:root{--ink:#1B2A4A;--rd:#C8372D;--bl:#2B5FAF;--pp:#F4EAD3;--pp2:#EBDDBE;--mu:#6B6250;--ok:#1E9E6A;--gd:#C99A2E}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;font-family:'IBM Plex Sans Arabic',sans-serif}
+.slide{width:1080px;height:1920px;position:relative;overflow:hidden;direction:rtl;color:var(--ink);background:radial-gradient(90% 55% at 50% 40%,#FBF5E6 0%,var(--pp) 60%,var(--pp2) 100%)}
+.slide::before,.slide::after{content:"";position:absolute;left:0;right:0;height:34px;background:repeating-linear-gradient(-45deg,var(--rd) 0 26px,#FBF5E6 26px 46px,var(--bl) 46px 72px,#FBF5E6 72px 92px);z-index:5}
+.slide::before{top:0}.slide::after{bottom:0}
+.en{font-family:'Space Grotesk';direction:ltr;unicode-bidi:isolate;font-weight:700}
+.tag{position:absolute;top:252px;right:80px;padding:8px 28px 12px;border-radius:12px;background:var(--ink);color:#FBF5E6;font:700 30px 'IBM Plex Sans Arabic';z-index:3}
+.pg{position:absolute;top:262px;left:80px;font:600 30px 'Space Grotesk';color:var(--mu);direction:ltr;z-index:3}
+h2{position:absolute;top:320px;right:80px;left:80px;font:700 124px/1.25 'Amiri',serif;z-index:2}
+h2 em{font-style:normal;color:var(--rd)}
+.vis{position:absolute;top:620px;left:80px;right:80px;height:460px;display:flex;align-items:center;justify-content:center;gap:22px}
+.txt{position:absolute;top:1105px;left:80px;right:80px;height:290px;display:flex;flex-direction:column;justify-content:center;gap:14px}
+.big{font:700 46px/1.45 'IBM Plex Sans Arabic';text-align:center}
+.big b{color:var(--rd)}
+.sm{font:500 30px/1.5 'IBM Plex Sans Arabic';text-align:center;color:var(--mu)}
+.paper{background:#FFFDF6;border-radius:12px;box-shadow:0 10px 26px rgba(27,42,74,.16);border:2px solid #D9C9A3;position:relative}
+.rows{display:flex;flex-direction:column;gap:20px;width:100%}
+.it{display:flex;align-items:center;gap:24px;padding:26px 30px 30px;font:600 42px/1.35 'IBM Plex Sans Arabic'}
+.it .n{flex:none;width:68px;height:68px;border-radius:50%;background:var(--rd);color:#fff;display:grid;place-items:center;font:700 38px 'Space Grotesk';box-shadow:0 0 0 6px #FBE0DC}
+.it b{color:var(--rd)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;width:100%}
+.tile{height:215px;display:flex;align-items:center;gap:20px;padding:0 24px;font:700 38px/1.3 'IBM Plex Sans Arabic'}
+.tile .ico{font-size:76px;line-height:1;flex:none}
+.tile small{display:block;font:500 27px 'IBM Plex Sans Arabic';color:var(--mu)}
+/* mail example */
+.mail{width:100%;padding:30px 34px 34px}
+.mail .hd{display:flex;gap:16px;align-items:center;font:600 28px 'IBM Plex Sans Arabic';color:var(--mu);border-bottom:2px dashed #D9C9A3;padding-bottom:12px;margin-bottom:16px}
+.mail .hd span.en{color:var(--bl);font-size:28px}
+.mail .tx{font:700 42px/1.5 'IBM Plex Sans Arabic'}
+.mail .tx b{color:var(--rd)}
+.mail .st{position:absolute;left:24px;top:-26px;background:var(--rd);color:#FBF5E6;border-radius:8px;padding:2px 22px 8px;font:700 30px 'IBM Plex Sans Arabic';transform:rotate(-4deg)}
+/* warn */
+.warn{width:100%;border:6px solid var(--rd);padding:40px 38px;text-align:center;background:#FFF4F1}
+.warn .t{font:700 50px/1.5 'IBM Plex Sans Arabic'}
+.warn .t b{color:var(--rd)}
+/* prompt */
+.pc{width:100%;background:var(--ink);color:#FBF5E6;border-radius:16px;padding:40px 44px 44px;box-shadow:0 18px 40px rgba(27,42,74,.35)}
+.pc .lab{display:inline-block;background:var(--gd);color:var(--ink);padding:4px 26px 10px;border-radius:8px;font:700 36px 'IBM Plex Sans Arabic';margin-bottom:24px}
+.pc .q{font:700 58px/1.5 'IBM Plex Sans Arabic'}
+.pc .q span{color:#FFD27A}
+/* 1 */
+.s1 .bgp{position:absolute;inset:0;background:url(assets/env.jpg) 50% 50%/cover;opacity:.22}
+.s1 h1{position:absolute;top:320px;right:80px;left:40px;font:700 118px/1.3 'Amiri',serif}
+.s1 h1 em{font-style:normal;color:var(--rd)}
+.s1 .envl{position:absolute;top:790px;left:110px;right:110px;height:470px;background:#FFFDF6;border:6px solid var(--ink);border-radius:14px;box-shadow:0 26px 54px rgba(27,42,74,.35);transform:rotate(-2deg)}
+.s1 .envl::before{content:"";position:absolute;left:-6px;right:-6px;top:-6px;height:110px;background:repeating-linear-gradient(-45deg,var(--rd) 0 24px,#FBF5E6 24px 42px,var(--bl) 42px 66px,#FBF5E6 66px 84px);border-radius:12px 12px 0 0;border-bottom:6px solid var(--ink)}
+.s1 .envl .to{position:absolute;right:50px;top:170px;font:700 36px 'IBM Plex Sans Arabic';color:var(--mu)}
+.s1 .envl .ad{position:absolute;right:50px;top:230px;font:700 54px 'Space Grotesk';direction:ltr;color:var(--ink)}
+.s1 .envl .ln{position:absolute;right:50px;top:330px;width:560px;height:14px;background:#E4D9BC;border-radius:7px}
+.s1 .envl .ln2{top:380px;width:380px}
+.s1 .stamp{position:absolute;left:36px;top:150px;width:150px;height:170px;background:#fff;border:4px dashed var(--bl);padding:12px;display:grid;place-items:center}
+.s1 .stamp img{width:96px;height:96px}
+.s1 .pm{position:absolute;left:150px;top:300px;width:150px;height:150px;border:5px solid rgba(200,55,45,.7);border-radius:50%;display:grid;place-items:center;color:rgba(200,55,45,.8);font:700 30px 'Space Grotesk';text-align:center;line-height:1.2;transform:rotate(-12deg)}
+.s1 .chip{position:absolute;top:1330px;left:0;right:0;text-align:center}
+.s1 .chip span{display:inline-block;padding:6px 36px 12px;border-radius:10px;background:var(--rd);color:#FBF5E6;font:700 36px 'IBM Plex Sans Arabic'}
+.s1 .swipe{position:absolute;top:1404px;left:80px;padding:8px 24px 12px;border-radius:10px;background:var(--ink);font:700 32px/1 'IBM Plex Sans Arabic';color:#FBF5E6}
+.s1 .hbar{position:absolute;top:1404px;right:80px;display:flex;gap:26px;align-items:center;padding:12px 28px;border-radius:10px;background:var(--ink);color:#FBF5E6;font:600 28px 'IBM Plex Sans Arabic'}
+/* 6 */
+.s6 .list{position:absolute;top:620px;left:80px;right:80px;display:flex;flex-direction:column;gap:22px}
+.s6 .ck{display:flex;align-items:center;gap:26px;padding:22px 30px 26px;font:700 38px/1.35 'IBM Plex Sans Arabic'}
+.s6 .ck i{flex:none;width:72px;height:72px;border-radius:50%;background:var(--ok);display:grid;place-items:center;font:700 44px 'Space Grotesk';color:#fff;font-style:normal}
+.s6 .ck.m i{background:var(--rd)}
+.s6 .save{position:absolute;top:1330px;left:80px;right:80px;text-align:center;font:700 36px 'IBM Plex Sans Arabic';color:var(--rd)}
+/* 7 */
+.s7{background:linear-gradient(180deg,#1B2A4A 0%,#26407A 100%);color:#FBF5E6}
+.s7 .tag{background:var(--rd);color:#FBF5E6}
+.s7 .pg{color:#B6C2DC}
+.s7 h2{text-align:center;color:#FBF5E6}
+.s7 h2 em{color:#FFD27A}
+.s7 .ring{position:absolute;top:640px;left:50%;width:400px;height:400px;margin-left:-200px;border-radius:50%;background:#FBF5E6;box-shadow:0 0 0 14px rgba(200,55,45,.7)}
+.s7 .face{position:absolute;top:14px;left:14px;width:372px;height:372px;border-radius:50%;overflow:hidden;background:var(--ink)}
+.s7 .face img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.s7 .nm{position:absolute;top:1060px;left:0;right:0;text-align:center;font:700 108px/1.3 'Amiri',serif}
+.s7 .ds{position:absolute;top:1205px;left:0;right:0;text-align:center;font:600 34px 'IBM Plex Sans Arabic';color:#C9D3E8}
+.s7 .ask{position:absolute;top:1268px;left:60px;right:60px;text-align:center;font:700 40px/1.45 'IBM Plex Sans Arabic';color:#FFD27A}
+.s7 .soc{position:absolute;top:1345px;left:0;right:0;display:flex;justify-content:center}
+.s7 .soc>div{display:flex;gap:26px;align-items:center;padding:12px 30px;border-radius:10px;background:#FBF5E6;color:var(--ink);font:600 30px 'IBM Plex Sans Arabic'}
+h2{font-size:118px;line-height:1.3}
+.s1 h1{font-size:112px;line-height:1.35}
+.s7 .nm{top:1072px;font-size:100px}
+.mail{padding:44px 40px 48px}
+.mail .hd{font-size:32px}
+.mail .hd span.en{font-size:34px}
+.mail .tx{font-size:54px}
+.warn{padding:56px 44px}
+.warn .t{font-size:58px}
+</style></head><body><section class="slide s1"><div class="tag"><span class="en">ChatGPT</span> · إيميل الـ Dots</div>
+<div class="bgp"></div>
+<h1>مساعدك الذكي<br>صار له <em>إيميل!</em></h1>
+<div class="envl"><div class="stamp"><img src="assets/openai.svg" alt=""></div><div class="pm">8<br>DEC</div>
+<div class="to">إلى:</div><div class="ad">…@dotmail.com</div><div class="ln"></div><div class="ln ln2"></div></div>
+<div class="chip"><span>جديد · أُعلن في 8 ديسمبر</span></div>
+<div class="swipe">اسحب ←</div><div class="hbar">{{HANDLES}}</div></section><section class="slide s2"><div class="tag"><span class="en">ChatGPT</span> · إيميل الـ Dots</div><div class="pg">2/7</div>
+<h2>وش<br><em>الجديد؟</em></h2>
+<div class="vis"><div class="rows">
+<div class="paper it"><span class="n">1</span><span>كل <b class="en">Dot</b> له عنوان <b>إيميل</b> خاص</span></div>
+<div class="paper it"><span class="n">2</span><span>راسله أو <b>حوّل</b> له أو ضعه <b class="en">CC</b></span></div>
+<div class="paper it"><span class="n">3</span><span>ما يفتح <b>باقي صندوقك</b></span></div></div></div>
+<div class="txt">
+ <div class="big">كلّف مساعدك بالإيميل مباشرة</div>
+ <div class="sm">العنوان بصيغة <span class="en">@dotmail.com</span></div>
+</div></section><section class="slide s3"><div class="tag"><span class="en">ChatGPT</span> · إيميل الـ Dots</div><div class="pg">3/7</div>
+<h2>مين<br><em>يأمره؟</em></h2>
+<div class="vis"><div class="grid">
+<div class="paper tile"><div class="ico">👤</div><div>إيميلك المسجّل<small>في حساب <span class="en">ChatGPT</span></small></div></div>
+<div class="paper tile"><div class="ico">🔗</div><div>بدون ربط<small><span class="en">Gmail</span> أو <span class="en">Outlook</span></small></div></div>
+<div class="paper tile"><div class="ico">⭐</div><div>متاح الآن<small><span class="en">Pro</span> و<span class="en">Business</span></small></div></div>
+<div class="paper tile"><div class="ico">⏳</div><div>قادم<small><span class="en">Plus</span> لاحقاً</small></div></div></div></div>
+<div class="txt">
+ <div class="big">الأوامر تُقبل من <b>إيميلك أنت</b> فقط</div>
+ <div class="sm">حسب تغطيات إخبارية لإعلان <span class="en">OpenAI</span></div>
+</div></section><section class="slide s4"><div class="tag"><span class="en">ChatGPT</span> · إيميل الـ Dots</div><div class="pg">4/7</div>
+<h2>مثال:<br><em>حوّل له رسالة</em></h2>
+<div class="vis"><div class="paper mail"><div class="st">مثال توضيحي</div>
+<div class="hd"><span>إلى:</span><span class="en">your-dot@dotmail.com</span></div>
+<div class="tx">لخّص هذه السلسلة <b>وجهّز رداً</b> على العميل</div></div></div>
+<div class="txt">
+ <div class="big">تحوّل أو تضيفه <b class="en">CC</b> وهو يشتغل</div>
+ <div class="sm">العنوان في الرسم توضيحي وليس حقيقياً</div>
+</div></section><section class="slide s5"><div class="tag"><span class="en">ChatGPT</span> · إيميل الـ Dots</div><div class="pg">5/7</div>
+<h2>انتبه:<br><em>بدون موافقتك</em></h2>
+<div class="vis"><div class="paper warn"><div class="t">قد يرسل <b>الردود</b> بدون موافقة مسبقة إذا اجتازت <b>فحوصه الآلية</b></div></div></div>
+<div class="txt">
+ <div class="big">تحذير من <span class="en">OpenAI</span> نفسها</div>
+ <div class="sm">حسب تغطيات الإعلان</div>
+</div></section><section class="slide s6"><div class="tag"><span class="en">ChatGPT</span> · إيميل الـ Dots</div><div class="pg">6/7</div>
+<h2>قلها<br><em>كذا</em></h2>
+<div class="vis"><div class="pc"><span class="lab">لو تبي تراجع أول</span>
+<div class="q"><span>«لا ترسل،</span> جهّز لي <span>مسودة فقط»</span></div></div></div>
+<div class="txt">
+ <div class="big">اكتبها في <b>أول الرسالة</b></div>
+ <div class="sm">طريقة مذكورة في التغطيات، ولم أجد زراً رسمياً</div>
+</div></section><section class="slide s7" data-handles="off"><div class="tag"><span class="en">ChatGPT</span> · إيميل الـ Dots</div><div class="pg">7/7</div>
+<h2>مساعدك<br><em>له عنوان</em></h2>
+<div class="ring"><div class="face"><img src="{{AVATAR}}" alt=""></div></div>
+<div class="nm">علي التميمي</div><div class="ds">كل يوم جديد التقنية يوصلك</div>
+<div class="ask">تسمح له يرد عنك؟ 👇</div>
+<div class="soc"><div>{{HANDLES}}</div></div></section></body></html>

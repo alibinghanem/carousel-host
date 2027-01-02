@@ -1,0 +1,140 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>:root{--ink:#16263F;--nv:#1F3A5F;--mt:#2FB67C;--mt2:#168A58;--bg:#F2F6FA;--mu:#5A6A80;--am:#F5A524;--red:#E0474C;--line:#DCE5EF}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;font-family:'IBM Plex Sans Arabic',sans-serif}
+.slide{width:1080px;height:1920px;position:relative;overflow:hidden;direction:rtl;color:var(--ink);background:linear-gradient(180deg,#FFFFFF 0%,var(--bg) 100%)}
+.en{font-family:'Space Grotesk';direction:ltr;unicode-bidi:isolate;font-weight:700}
+.tag{position:absolute;top:252px;right:80px;padding:8px 28px 12px;border-radius:40px;background:var(--nv);color:#fff;font:700 30px 'IBM Plex Sans Arabic';z-index:3}
+.pg{position:absolute;top:262px;left:80px;font:600 30px 'Space Grotesk';color:var(--mu);direction:ltr;z-index:3}
+h2{position:absolute;top:330px;right:80px;left:80px;font:800 108px/1.22 'Rubik',sans-serif;z-index:2}
+h2 em{font-style:normal;color:var(--mt2)}
+.vis{position:absolute;top:610px;left:80px;right:80px;height:470px;display:flex;align-items:center;justify-content:center;gap:22px}
+.txt{position:absolute;top:1105px;left:80px;right:80px;height:290px;display:flex;flex-direction:column;justify-content:center;gap:14px}
+.big{font:700 46px/1.45 'IBM Plex Sans Arabic';text-align:center}
+.big b{color:var(--mt2)}
+.sm{font:500 30px/1.5 'IBM Plex Sans Arabic';text-align:center;color:var(--mu)}
+.card{background:#fff;border-radius:32px;box-shadow:0 14px 36px rgba(22,38,63,.1);border:2px solid var(--line)}
+/* key boxes */
+.kb{display:flex;gap:12px;direction:ltr;justify-content:center}
+.kb i{display:grid;place-items:center;width:78px;height:98px;border-radius:20px;background:#fff;border:4px solid var(--nv);font:800 54px 'Space Grotesk';color:var(--nv);font-style:normal}
+.cmpv{display:flex;flex-direction:column;gap:22px;width:100%}
+.cr{display:flex;align-items:center;gap:20px;padding:22px 26px 26px;justify-content:space-between}
+.cr .lb{flex:none;min-width:200px;font:700 34px/1.3 'IBM Plex Sans Arabic'}
+.cr .lb small{display:block;font:500 26px 'IBM Plex Sans Arabic';color:var(--mu)}
+.cr.old{border:4px solid var(--red)}
+.cr.new{border:4px solid var(--mt)}
+.cr.old .kb i{border-color:var(--red);color:var(--red);width:72px}
+.cr.new .kb i{border-color:var(--mt2);color:var(--mt2);width:58px;font-size:44px}
+/* rows */
+.rows{display:flex;flex-direction:column;gap:20px;width:100%}
+.it{display:flex;align-items:center;gap:24px;padding:18px 30px 22px;font:700 38px/1.35 'IBM Plex Sans Arabic'}
+.it .i{flex:none;width:84px;height:84px;border-radius:24px;background:#E7F5EE;display:grid;place-items:center;font-size:48px}
+.it b{color:var(--mt2)}
+/* chat */
+.chat{width:100%;display:flex;flex-direction:column;gap:20px}
+.bub{max-width:94%;padding:20px 32px 26px;border-radius:30px;font:700 40px/1.4 'IBM Plex Sans Arabic'}
+.bub.me{background:var(--nv);color:#fff;align-self:flex-start;border-bottom-right-radius:8px}
+.bub.ai{background:#fff;border:4px solid var(--mt);align-self:flex-end;border-bottom-left-radius:8px;box-shadow:0 12px 26px rgba(22,38,63,.12)}
+.bub small{display:block;font:500 26px 'IBM Plex Sans Arabic';opacity:.7;margin-top:6px}
+.stop{align-self:center;background:var(--red);color:#fff;padding:10px 40px 16px;border-radius:30px;font:800 40px 'IBM Plex Sans Arabic'}
+/* path */
+.pc{width:100%;background:var(--nv);color:#fff;border-radius:34px;padding:36px 40px 40px;box-shadow:0 18px 40px rgba(22,38,63,.25)}
+.pc .lab{display:inline-block;background:var(--am);color:var(--ink);padding:4px 28px 10px;border-radius:24px;font:800 36px 'IBM Plex Sans Arabic';margin-bottom:22px}
+.pc .stp{display:flex;flex-direction:column;gap:20px}
+.pc .stp div{font:600 44px/1.3 'IBM Plex Sans Arabic';display:flex;gap:20px;align-items:center}
+.pc .stp b{flex:none;width:62px;height:62px;border-radius:50%;background:var(--mt);color:#fff;display:grid;place-items:center;font:800 34px 'Space Grotesk'}
+.pc .stp div:last-child{color:#FFE2A8;font-weight:800}
+/* 1 */
+.s1 h1{position:absolute;top:330px;right:80px;left:50px;font:800 112px/1.2 'Rubik',sans-serif}
+.s1 h1 em{font-style:normal;color:var(--mt2)}
+.s1 .ph{position:absolute;top:790px;left:80px;right:80px;height:480px;border-radius:44px;overflow:hidden;box-shadow:0 24px 56px rgba(22,38,63,.28)}
+.s1 .ph img{width:100%;height:100%;object-fit:cover}
+.s1 .lg{position:absolute;top:740px;left:50px;width:140px;height:140px;border-radius:40px;background:#fff;display:grid;place-items:center;box-shadow:0 16px 36px rgba(22,38,63,.3);z-index:2}
+.s1 .lg img{width:92px;height:92px}
+.s1 .chip{position:absolute;top:1318px;left:0;right:0;text-align:center}
+.s1 .chip span{display:inline-block;padding:8px 38px 14px;border-radius:34px;background:var(--nv);color:#fff;font:700 38px 'IBM Plex Sans Arabic'}
+.s1 .swipe{position:absolute;top:1404px;left:80px;padding:8px 26px 12px;border-radius:30px;background:var(--mt);font:800 32px/1 'IBM Plex Sans Arabic';color:#fff}
+.s1 .hbar{position:absolute;top:1404px;right:80px;display:flex;gap:26px;align-items:center;padding:12px 28px;border-radius:14px;background:var(--nv);color:#fff;font:600 28px 'IBM Plex Sans Arabic'}
+/* 6 */
+.s6 .list{position:absolute;top:620px;left:80px;right:80px;display:flex;flex-direction:column;gap:22px}
+.s6 .ck{display:flex;align-items:center;gap:26px;padding:22px 30px 26px;font:700 38px/1.35 'IBM Plex Sans Arabic'}
+.s6 .ck i{flex:none;width:72px;height:72px;border-radius:50%;background:var(--mt);display:grid;place-items:center;font:800 40px 'Space Grotesk';color:#fff;font-style:normal}
+.s6 .ck.m i{background:var(--am);color:var(--ink)}
+.s6 .save{position:absolute;top:1330px;left:80px;right:80px;text-align:center;font:800 36px 'IBM Plex Sans Arabic';color:var(--mt2)}
+/* 7 */
+.s7{background:linear-gradient(180deg,#16263F 0%,#1F3A5F 70%,#2A5A7A 100%);color:#fff}
+.s7 .tag{background:var(--mt);color:#fff}
+.s7 .pg{color:#B7C6DA}
+.s7 h2{text-align:center;color:#fff}
+.s7 h2 em{color:#7CE3B4}
+.s7 .ring{position:absolute;top:640px;left:50%;width:400px;height:400px;margin-left:-200px;border-radius:50%;background:var(--mt);box-shadow:0 0 0 14px rgba(47,182,124,.28)}
+.s7 .face{position:absolute;top:14px;left:14px;width:372px;height:372px;border-radius:50%;overflow:hidden;background:var(--ink)}
+.s7 .face img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.s7 .nm{position:absolute;top:1075px;left:0;right:0;text-align:center;font:800 88px/1.25 'Rubik',sans-serif}
+.s7 .ds{position:absolute;top:1205px;left:0;right:0;text-align:center;font:600 34px 'IBM Plex Sans Arabic';color:#C9D6E6}
+.s7 .ask{position:absolute;top:1268px;left:60px;right:60px;text-align:center;font:700 40px/1.45 'IBM Plex Sans Arabic';color:#7CE3B4}
+.s7 .soc{position:absolute;top:1345px;left:0;right:0;display:flex;justify-content:center}
+.s7 .soc>div{display:flex;gap:26px;align-items:center;padding:12px 30px;border-radius:14px;background:#fff;color:var(--ink);font:600 30px 'IBM Plex Sans Arabic'}
+.cr{padding:34px 30px 38px;gap:16px}
+.cr .lb{font-size:40px;min-width:210px}
+.cr .lb small{font-size:28px}
+.cr.old .kb i{width:92px;height:118px;font-size:64px}
+.cr.new .kb i{width:68px;height:104px;font-size:52px}
+.cmpv{gap:26px}
+.it{padding:26px 32px 30px;font-size:42px}
+.it .i{width:96px;height:96px;font-size:56px}
+.rows{gap:22px}
+.bub{font-size:44px}
+.stop{font-size:42px}
+.s3 .vis{top:680px;height:420px}.s4 .vis{top:650px}
+</style></head><body><section class="slide s1"><div class="tag">واتساب · مفتاح اليوزر</div>
+<h1>مفتاح واتساب<br><em>سهل التخمين؟</em></h1>
+<div class="lg"><img src="assets/whatsapp-color.svg" alt=""></div>
+<div class="ph"><img src="assets/lock_c.jpg" alt=""></div>
+<div class="chip"><span>واتساب يختبر مفتاحاً أقوى</span></div>
+<div class="swipe">اسحب ←</div><div class="hbar">{{HANDLES}}</div></section><section class="slide s2"><div class="tag">واتساب · مفتاح اليوزر</div><div class="pg">2/7</div>
+<h2>وش اللي<br><em>يتغيّر؟</em></h2>
+<div class="vis"><div class="cmpv">
+<div class="card cr old"><div class="lb">قبل<small>4 أرقام فقط</small></div><div class="kb"><i>•</i><i>•</i><i>•</i><i>•</i></div></div>
+<div class="card cr new"><div class="lb">تجريبي<small>حروف وأرقام</small></div><div class="kb"><i>•</i><i>•</i><i>•</i><i>•</i><i>•</i><i>•</i></div></div></div></div>
+<div class="txt">
+ <div class="big">مفتاح اليوزر من <b>4 أرقام</b> إلى <b>6 خانات</b></div>
+ <div class="sm">رسم توضيحي · الجديد لبعض المختبرين فقط</div>
+</div></section><section class="slide s3"><div class="tag">واتساب · مفتاح اليوزر</div><div class="pg">3/7</div>
+<h2>ليش<br><em>يهمك؟</em></h2>
+<div class="vis"><div class="rows">
+<div class="card it"><div class="i">🔢</div><span>القديم: <b>10,000 احتمال</b> فقط</span></div>
+<div class="card it"><div class="i">🕵️</div><span>الغريب يحتاج <b>اليوزر + المفتاح</b></span></div>
+<div class="card it"><div class="i">📵</div><span>يحمي رقمك من <b>أول تواصل</b></span></div></div></div>
+<div class="txt">
+ <div class="big">مفتاح أقوى = <b>رسائل غرباء أقل</b></div>
+ <div class="sm">حسب تغطية <span class="en">9to5Mac</span> و<span class="en">MacRumors</span></div>
+</div></section><section class="slide s4"><div class="tag">واتساب · مفتاح اليوزر</div><div class="pg">4/7</div>
+<h2>مثال:<br><em>غريب يراسلك</em></h2>
+<div class="vis"><div class="chat">
+<div class="bub me">غريب عرف يوزرك ويبي يراسلك</div>
+<div class="bub ai">واتساب يطلب <b class="en">المفتاح</b> أول<small>مثال توضيحي</small></div>
+<div class="stop">بدون المفتاح: ما يوصل</div></div></div>
+<div class="txt">
+ <div class="big">المفتاح <b>قفل أول</b> بينك وبين الغرباء</div>
+ <div class="sm">لذلك لا تخليه سهل مثل 1234</div>
+</div></section><section class="slide s5"><div class="tag">واتساب · مفتاح اليوزر</div><div class="pg">5/7</div>
+<h2>وين<br><em>ألقاه؟</em></h2>
+<div class="vis"><div class="pc"><span class="lab">قلها كذا</span>
+<div class="stp"><div><b>1</b><span class="en">Settings</span></div><div><b>2</b><span class="en">Account</span></div><div><b>3</b><span class="en">Username</span></div><div><b>4</b>فعّل <span class="en">username key</span></div></div></div></div>
+<div class="txt">
+ <div class="big">لو اليوزر متاح عندك في <b>بلدك</b></div>
+ <div class="sm">الإتاحة تدريجية والأسماء قد تختلف</div>
+</div></section><section class="slide s6"><div class="tag">واتساب · مفتاح اليوزر</div><div class="pg">6/7</div>
+<h2>احفظ<br><em>قبل ما تنسى</em></h2>
+<div class="list">
+ <div class="card ck"><i>✓</i>لو عندك يوزر، فعّل المفتاح</div>
+ <div class="card ck"><i>✓</i>لا تستخدم 0000 أو 1234</div>
+ <div class="card ck"><i>✓</i>شاركه فقط مع من تثق فيه</div>
+ <div class="card ck m"><i>!</i>رقمك يبقى ظاهراً لمن عنده رقمك</div>
+</div>
+<div class="save">اضغط حفظ 🔖 وأرسلها لمن يستخدم واتساب</div></section><section class="slide s7" data-handles="off"><div class="tag">واتساب · مفتاح اليوزر</div><div class="pg">7/7</div>
+<h2>خصوصيتك<br><em>بيدك</em></h2>
+<div class="ring"><div class="face"><img src="{{AVATAR}}" alt=""></div></div>
+<div class="nm">علي التميمي</div><div class="ds">كل يوم جديد التقنية يوصلك</div>
+<div class="ask">هل فعّلت يوزر واتساب؟ 👇</div>
+<div class="soc"><div>{{HANDLES}}</div></div></section></body></html>

@@ -1,0 +1,148 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>:root{--ink:#0B2530;--tl:#0E5A6E;--tl2:#073746;--co:#FF6B57;--co2:#D6402C;--sand:#F5EFE6;--mu:#53656D;--ok:#1E9E6A;--red:#D64545;--yel:#FFC933}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;font-family:'IBM Plex Sans Arabic',sans-serif}
+.slide{width:1080px;height:1920px;position:relative;overflow:hidden;direction:rtl;color:var(--ink);background:radial-gradient(90% 50% at 50% 40%,#FFFFFF 0%,var(--sand) 62%,#E6DCCB 100%)}
+.en{font-family:'Space Grotesk';direction:ltr;unicode-bidi:isolate;font-weight:700}
+.tag{position:absolute;top:252px;right:80px;padding:8px 28px 12px;border-radius:40px;background:var(--tl2);color:#fff;font:700 30px 'IBM Plex Sans Arabic';z-index:3}
+.pg{position:absolute;top:262px;left:80px;font:700 30px 'Space Grotesk';color:var(--mu);direction:ltr;z-index:3}
+h2{position:absolute;top:330px;right:80px;left:80px;font:900 108px/1.22 'Vazirmatn',sans-serif;z-index:2}
+h2 em{font-style:normal;color:var(--co2)}
+.vis{position:absolute;top:600px;left:80px;right:80px;height:480px;display:flex;align-items:center;justify-content:center;gap:22px}
+.txt{position:absolute;top:1105px;left:80px;right:80px;height:290px;display:flex;flex-direction:column;justify-content:center;gap:14px}
+.big{font:800 46px/1.4 'IBM Plex Sans Arabic';text-align:center}
+.big b{color:var(--co2)}
+.sm{font:600 30px/1.45 'IBM Plex Sans Arabic';text-align:center;color:var(--mu)}
+.row{display:flex;align-items:center;gap:20px;background:#fff;border-radius:24px;padding:12px 24px 16px;box-shadow:0 10px 24px rgba(11,37,48,.12);font:700 34px/1.35 'IBM Plex Sans Arabic'}
+.row .n{flex:none;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;background:var(--tl);color:#fff;font:800 32px 'Space Grotesk'}
+.row b{color:var(--co2)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;width:100%}
+.tile{border-radius:30px;background:#fff;box-shadow:0 16px 34px rgba(11,37,48,.14);border:5px solid var(--tl);height:215px;display:flex;align-items:center;gap:22px;padding:0 26px}
+.tile .ico{font-size:80px;line-height:1;flex:none}
+.tile .t{font:800 38px/1.3 'IBM Plex Sans Arabic'}
+.tile .t small{display:block;font:600 27px 'IBM Plex Sans Arabic';color:var(--mu)}
+/* chat */
+.chat{width:100%;display:flex;flex-direction:column;gap:20px}
+.bub{max-width:94%;padding:20px 32px 26px;border-radius:30px;font:700 40px/1.4 'IBM Plex Sans Arabic'}
+.bub.me{background:var(--tl2);color:#fff;align-self:flex-start;border-bottom-right-radius:8px}
+.bub.ai{background:#fff;border:5px solid var(--co);align-self:flex-end;border-bottom-left-radius:8px;box-shadow:0 12px 26px rgba(11,37,48,.14)}
+.bub small{display:block;font:600 27px 'IBM Plex Sans Arabic';opacity:.7;margin-top:6px}
+.warn{align-self:center;background:var(--yel);color:var(--ink);padding:10px 36px 16px;border-radius:30px;font:800 38px 'IBM Plex Sans Arabic'}
+/* path */
+.pc{width:100%;background:var(--tl2);color:#fff;border-radius:34px;padding:36px 40px 40px;box-shadow:0 22px 40px rgba(11,37,48,.3)}
+.pc .lab{display:inline-block;background:var(--yel);color:var(--ink);padding:4px 26px 10px;border-radius:24px;font:800 36px 'IBM Plex Sans Arabic';margin-bottom:22px}
+.pc .stp{display:flex;flex-direction:column;gap:18px}
+.pc .stp div{font:700 42px/1.3 'IBM Plex Sans Arabic';display:flex;gap:18px;align-items:center}
+.pc .stp b{flex:none;width:62px;height:62px;border-radius:50%;background:var(--co);color:#fff;display:grid;place-items:center;font:800 34px 'Space Grotesk'}
+.pc .stp div:last-child{color:var(--yel)}
+/* 1 */
+.s1{background:var(--tl2);color:#fff}
+.s1 .bgp{position:absolute;inset:0;background:url(assets/car.jpg) 22% 50%/cover}
+.s1 .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,55,70,.97) 0%,rgba(7,55,70,.72) 45%,rgba(7,40,52,.92) 100%)}
+.s1 .tag{background:var(--co);color:#fff}
+.s1 .pg{color:#BFD8DF}
+.s1 h1{position:absolute;top:330px;right:80px;left:30px;font:900 104px/1.18 'Vazirmatn',sans-serif}
+.s1 h1 em{font-style:normal;color:var(--co)}
+.s1 .card{position:absolute;top:800px;left:80px;right:80px;background:#fff;color:var(--ink);border-radius:36px;padding:26px 30px 30px;box-shadow:0 30px 60px rgba(0,0,0,.5);transform:rotate(-2deg)}
+.s1 .card .hd{display:flex;align-items:center;gap:16px;font:800 34px 'IBM Plex Sans Arabic';margin-bottom:16px}
+.s1 .card .hd img{width:54px;height:54px}
+.s1 .card .li{display:flex;align-items:center;gap:20px;font:800 38px/1.3 'IBM Plex Sans Arabic';padding:12px 0;border-top:3px solid #E7E1D6}
+.s1 .card .li span{font-size:50px}
+.s1 .lb{position:absolute;top:1245px;left:0;right:0;text-align:center;font:600 28px 'IBM Plex Sans Arabic';color:#BFD8DF}
+.s1 .chip{position:absolute;top:1308px;left:0;right:0;text-align:center}
+.s1 .chip span{display:inline-block;padding:6px 36px 14px;border-radius:30px;background:#fff;color:var(--ink);font:800 38px 'IBM Plex Sans Arabic'}
+.s1 .swipe{position:absolute;top:1404px;left:80px;padding:8px 24px 12px;border-radius:30px;background:var(--co);font:800 34px/1 'IBM Plex Sans Arabic';color:#fff}
+.s1 .hbar{position:absolute;top:1404px;right:80px;display:flex;gap:26px;align-items:center;padding:12px 28px;border-radius:14px;background:#fff;color:var(--ink);font:700 28px 'IBM Plex Sans Arabic'}
+/* 6 */
+.s6 .list{position:absolute;top:610px;left:80px;right:80px;display:flex;flex-direction:column;gap:22px}
+.s6 .ck{display:flex;align-items:center;gap:26px;background:#fff;border-radius:28px;padding:24px 30px 28px;box-shadow:0 12px 26px rgba(11,37,48,.1);font:800 40px/1.3 'IBM Plex Sans Arabic'}
+.s6 .ck i{flex:none;width:76px;height:76px;border-radius:20px;background:var(--tl);display:grid;place-items:center;font:900 48px 'Space Grotesk';color:#fff;font-style:normal}
+.s6 .ck.m i{background:var(--yel);color:var(--ink)}
+.s6 .save{position:absolute;top:1300px;left:80px;right:80px;text-align:center;font:800 36px 'IBM Plex Sans Arabic';color:var(--co2)}
+/* 7 */
+.s7{background:linear-gradient(180deg,#073746 0%,#0E5A6E 62%,#FF6B57 100%);color:#fff}
+.s7 .tag{background:var(--co);color:#fff}
+.s7 .pg{color:#BFD8DF}
+.s7 h2{text-align:center;color:#fff}
+.s7 h2 em{color:var(--yel)}
+.s7 .ring{position:absolute;top:640px;left:50%;width:400px;height:400px;margin-left:-200px;border-radius:50%;background:var(--yel);box-shadow:0 0 0 16px rgba(255,201,51,.25),0 0 80px rgba(255,201,51,.3)}
+.s7 .face{position:absolute;top:14px;left:14px;width:372px;height:372px;border-radius:50%;overflow:hidden;background:var(--ink)}
+.s7 .face img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.s7 .nm{position:absolute;top:1075px;left:0;right:0;text-align:center;font:900 90px/1.2 'Vazirmatn',sans-serif}
+.s7 .ds{position:absolute;top:1205px;left:0;right:0;text-align:center;font:700 34px 'IBM Plex Sans Arabic';color:#E3F0F3}
+.s7 .ask{position:absolute;top:1265px;left:60px;right:60px;text-align:center;font:800 40px/1.4 'IBM Plex Sans Arabic';color:var(--yel)}
+.s7 .soc{position:absolute;top:1340px;left:0;right:0;display:flex;justify-content:center}
+.s7 .soc>div{display:flex;gap:26px;align-items:center;padding:12px 30px;border-radius:14px;background:#fff;color:var(--ink);font:700 30px 'IBM Plex Sans Arabic'}
+.s1 .shade{background:linear-gradient(180deg,rgba(7,55,70,.96) 0%,rgba(7,55,70,.5) 40%,rgba(7,40,52,.55) 70%,rgba(7,40,52,.95) 100%)}
+.s2 .row{padding:24px 28px 28px;font-size:42px;gap:24px;border-radius:28px}
+.s2 .row .n{width:72px;height:72px;font-size:38px}
+.pc{padding:44px 40px 48px}
+.pc .stp{gap:26px}
+.pc .stp div{font-size:46px}
+.pc .stp b{width:68px;height:68px;font-size:38px}
+.pc .lab{font-size:38px;margin-bottom:28px}
+.bub{font-size:44px}
+.warn{font-size:42px}
+.s5 .vis{top:650px;height:440px}
+.pc{padding:34px 40px 38px}
+.pc .stp{gap:20px}
+.pc .stp div{font-size:44px}
+.pc .stp b{width:62px;height:62px;font-size:34px}
+.pc .lab{margin-bottom:22px}
+</style></head><body><section class="slide s1"><div class="tag"><span class="en">Gemini</span> · أندرويد أوتو</div>
+<div class="bgp"></div><div class="shade"></div>
+<h1><span class="en">Gemini</span> يقرأ إيميلك<br><em>وأنت تسوق؟</em></h1>
+<div class="card"><div class="hd"><img src="assets/gemini-color.svg" alt=""><span>واجهة توضيحية</span></div>
+<div class="li"><span>✉️</span>يتفقد صندوق <span class="en" style="font-size:38px">Gmail</span></div>
+<div class="li"><span>📝</span>يلخّص الإيميل الطويل</div>
+<div class="li"><span>📅</span>يعدّل موعدك</div></div>
+<div class="lb">واجهة مرسومة وليست لقطة رسمية</div>
+<div class="chip"><span>جديد · أعلنته جوجل 1 ديسمبر</span></div>
+<div class="swipe">اسحب ←</div><div class="hbar">{{HANDLES}}</div></section><section class="slide s2"><div class="tag"><span class="en">Gemini</span> · أندرويد أوتو</div><div class="pg">2/7</div>
+<h2>وش الجديد<br><em>في سيارتك؟</em></h2>
+<div class="vis" style="flex-direction:column;align-items:stretch;gap:20px">
+ <div class="row"><span class="n">1</span><span>يتفقد <b>صندوق Gmail</b> بصوتك</span></div>
+ <div class="row"><span class="n">2</span><span>يلخّص <b>الإيميلات الطويلة</b></span></div>
+ <div class="row"><span class="n">3</span><span>يعلّم المهم ويعدّل <b>موعدك</b></span></div></div>
+<div class="txt">
+ <div class="big">كله بالصوت داخل <span class="en">Android Auto</span></div>
+ <div class="sm">الجديد في تحديث ديسمبر من جوجل</div>
+</div></section><section class="slide s3"><div class="tag"><span class="en">Gemini</span> · أندرويد أوتو</div><div class="pg">3/7</div>
+<h2>وش<br><em>تحتاج؟</em></h2>
+<div class="vis"><div class="grid">
+<div class="tile"><div class="ico">📱</div><div class="t"><span class="en">Android 11</span><small>أو أحدث</small></div></div>
+<div class="tile"><div class="ico">🚗</div><div class="t"><span class="en">Android Auto</span></div></div>
+<div class="tile"><div class="ico">👤</div><div class="t">حساب شخصي<small>عمر 18+</small></div></div>
+<div class="tile"><div class="ico">✅</div><div class="t">تفعيل يدوي<small>مو تلقائي</small></div></div></div></div>
+<div class="txt">
+ <div class="big">الميزة <b>اختيارية</b> وتحتاج موافقتك</div>
+ <div class="sm">تتوفر في الدول المدعومة والإتاحة تدريجية</div>
+</div></section><section class="slide s4"><div class="tag"><span class="en">Gemini</span> · أندرويد أوتو</div><div class="pg">4/7</div>
+<h2>مثال:<br><em>وأنت تسوق</em></h2>
+<div class="vis"><div class="chat">
+<div class="bub me">لخّص لي آخر إيميل من العميل</div>
+<div class="bub ai"><span class="en">Gemini</span> يرد عليك بصوت عالٍ<small>مثال توضيحي</small></div>
+<div class="warn">ومعك ركّاب؟ يسمعون الرد!</div></div></div>
+<div class="txt">
+ <div class="big">الرد <b>يُقرأ بصوت</b> داخل السيارة</div>
+ <div class="sm">لذلك راجع الخصوصية قبل ما تسوق</div>
+</div></section><section class="slide s5"><div class="tag"><span class="en">Gemini</span> · أندرويد أوتو</div><div class="pg">5/7</div>
+<h2>وين<br><em>أتحكم فيها؟</em></h2>
+<div class="vis"><div class="pc"><span class="lab">قلها كذا</span>
+<div class="stp"><div><b>1</b>تطبيق <span class="en">Gemini</span> ← صورة حسابك</div><div><b>2</b><span class="en">Settings</span></div><div><b>3</b><span class="en">Personal Intelligence</span></div><div><b>4</b><span class="en">Connected apps</span></div></div></div></div>
+<div class="txt">
+ <div class="big">اختر التطبيقات أو <b>أطفئ المفتاح</b></div>
+ <div class="sm">المسار حسب تغطيات إعلامية، وقد تختلف الأسماء</div>
+</div></section><section class="slide s6"><div class="tag"><span class="en">Gemini</span> · أندرويد أوتو</div><div class="pg">6/7</div>
+<h2>احفظ<br><em>قبل لا تسوق</em></h2>
+<div class="list">
+ <div class="ck"><i>✓</i>راجع التطبيقات المتصلة</div>
+ <div class="ck"><i>✓</i>ما تبيها؟ أطفئ المفتاح الرئيسي</div>
+ <div class="ck m"><i>✓</i>إعداد جوالك ينتقل للسيارة</div>
+ <div class="ck m"><i>!</i>الرد صوتي، انتبه لمن معك</div>
+</div>
+<div class="save">اضغط حفظ 🔖 وأرسلها لسائق أندرويد</div></section><section class="slide s7" data-handles="off"><div class="tag"><span class="en">Gemini</span> · أندرويد أوتو</div><div class="pg">7/7</div>
+<h2>إيميلك في<br><em>سيارتك؟</em></h2>
+<div class="ring"><div class="face"><img src="{{AVATAR}}" alt=""></div></div>
+<div class="nm">علي التميمي</div><div class="ds">كل يوم جديد التقنية يوصلك</div>
+<div class="ask">تسمح للذكاء الاصطناعي يقرأ إيميلك؟ 👇</div>
+<div class="soc"><div>{{HANDLES}}</div></div></section></body></html>

@@ -1,0 +1,122 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>:root{--ink:#14102B;--vi:#4B2FD0;--vi2:#2A1A7A;--lime:#C6F432;--lime2:#7A9A00;--bg:#F3F1FB;--mu:#5B567A;--red:#E5484D;--ok:#1E9E6A}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;font-family:'IBM Plex Sans Arabic',sans-serif}
+.slide{width:1080px;height:1920px;position:relative;overflow:hidden;direction:rtl;color:var(--ink);background:radial-gradient(90% 50% at 50% 40%,#FFFFFF 0%,var(--bg) 62%,#DEDAF2 100%)}
+.en{font-family:'Space Grotesk';direction:ltr;unicode-bidi:isolate;font-weight:700}
+.tag{position:absolute;top:252px;right:80px;padding:8px 28px 12px;border-radius:40px;background:var(--ink);color:#fff;font:700 30px 'IBM Plex Sans Arabic';z-index:3}
+.pg{position:absolute;top:262px;left:80px;font:700 30px 'Space Grotesk';color:var(--mu);direction:ltr;z-index:3}
+h2{position:absolute;top:330px;right:80px;left:80px;font:900 114px/1.2 'Mada',sans-serif;z-index:2}
+h2 em{font-style:normal;color:var(--vi)}
+.vis{position:absolute;top:600px;left:80px;right:80px;height:480px;display:flex;align-items:center;justify-content:center;gap:22px}
+.txt{position:absolute;top:1105px;left:80px;right:80px;height:290px;display:flex;flex-direction:column;justify-content:center;gap:14px}
+.big{font:800 46px/1.4 'IBM Plex Sans Arabic';text-align:center}
+.big b{color:var(--vi)}
+.sm{font:600 30px/1.45 'IBM Plex Sans Arabic';text-align:center;color:var(--mu)}
+.tile{flex:1;height:420px;border-radius:32px;background:#fff;box-shadow:0 18px 36px rgba(20,16,43,.16);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;border:5px solid var(--vi)}
+.tile .ico{font-size:110px;line-height:1}
+.tile .ico img{width:110px;height:110px}
+.tile .t{font:800 38px/1.3 'IBM Plex Sans Arabic'}
+.tile .t small{display:block;font:600 28px 'IBM Plex Sans Arabic';color:var(--mu)}
+.arr{font:900 56px 'Space Grotesk';color:var(--vi);flex:none}
+/* cmp */
+.cmp{flex:1;border-radius:28px;padding:20px 24px 26px;display:flex;flex-direction:column;gap:16px;align-items:flex-start;justify-content:center;box-shadow:0 16px 30px rgba(20,16,43,.14);background:#fff;height:450px}
+.cmp.no{border:6px solid var(--red)}.cmp.ok{border:6px solid var(--ok)}
+.cmp .st{color:#fff;font:800 34px 'IBM Plex Sans Arabic';padding:2px 24px 8px;border-radius:20px}
+.cmp.no .st{background:var(--red)}.cmp.ok .st{background:var(--ok)}
+.cmp .li{font:800 38px/1.35 'IBM Plex Sans Arabic'}
+.cmp .li span{display:block;font:600 28px 'IBM Plex Sans Arabic';color:var(--mu)}
+/* path */
+.pc{width:100%;background:var(--ink);color:#fff;border-radius:34px;padding:40px 40px 44px;box-shadow:0 22px 40px rgba(20,16,43,.3)}
+.pc .lab{display:inline-block;background:var(--lime);color:var(--ink);padding:4px 26px 10px;border-radius:24px;font:800 38px 'IBM Plex Sans Arabic';margin-bottom:26px}
+.pc .stp{display:flex;flex-direction:column;gap:28px}
+.pc .stp div{font:700 46px/1.3 'IBM Plex Sans Arabic';display:flex;gap:18px;align-items:center}
+.pc .stp b{flex:none;width:70px;height:70px;border-radius:50%;background:var(--vi);color:#fff;display:grid;place-items:center;font:800 38px 'Space Grotesk'}
+.pc .stp div:last-child{color:var(--lime)}
+/* 1 */
+.s1{background:var(--vi2);color:#fff}
+.s1 .bgp{position:absolute;inset:0;background:url(assets/cup.jpg) 30% 70%/cover;opacity:.28}
+.s1 .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(26,16,90,.97) 0%,rgba(42,26,122,.6) 55%,rgba(20,10,60,.96) 100%)}
+.s1 .tag{background:var(--lime);color:var(--ink)}
+.s1 .pg{color:#C9C0F5}
+.s1 h1{position:absolute;top:330px;right:80px;left:30px;font:900 108px/1.15 'Mada',sans-serif}
+.s1 h1 em{font-style:normal;color:var(--lime)}
+.s1 .cal{position:absolute;top:790px;left:50%;width:520px;margin-left:-260px;border-radius:36px;background:#fff;color:var(--ink);box-shadow:0 30px 60px rgba(0,0,0,.5);overflow:hidden;transform:rotate(-3deg);text-align:center}
+.s1 .cal .tp{background:var(--red);color:#fff;font:800 44px 'IBM Plex Sans Arabic';padding:8px 0 14px}
+.s1 .cal .dy{font:800 230px/1.05 'IBM Plex Sans Arabic';padding:10px 0 0}
+.s1 .cal .yr{font:700 40px 'IBM Plex Sans Arabic';color:var(--mu);padding-bottom:22px}
+.s1 .lg{position:absolute;top:740px;left:120px;width:150px;height:150px;border-radius:40px;background:#fff;display:grid;place-items:center;box-shadow:0 16px 36px rgba(0,0,0,.4);z-index:2;transform:rotate(5deg)}
+.s1 .lg img{width:96px;height:96px}
+.s1 .chip{position:absolute;top:1318px;left:0;right:0;text-align:center}
+.s1 .chip span{display:inline-block;padding:6px 36px 14px;border-radius:30px;background:#fff;color:var(--ink);font:800 38px 'IBM Plex Sans Arabic'}
+.s1 .swipe{position:absolute;top:1404px;left:80px;padding:8px 24px 12px;border-radius:30px;background:var(--lime);font:800 34px/1 'IBM Plex Sans Arabic';color:var(--ink)}
+.s1 .hbar{position:absolute;top:1404px;right:80px;display:flex;gap:26px;align-items:center;padding:12px 28px;border-radius:14px;background:#fff;color:var(--ink);font:700 28px 'IBM Plex Sans Arabic'}
+/* 6 */
+.s6 .list{position:absolute;top:610px;left:80px;right:80px;display:flex;flex-direction:column;gap:22px}
+.s6 .ck{display:flex;align-items:center;gap:26px;background:#fff;border-radius:28px;padding:24px 30px 28px;box-shadow:0 12px 26px rgba(20,16,43,.1);font:800 40px/1.3 'IBM Plex Sans Arabic'}
+.s6 .ck i{flex:none;width:76px;height:76px;border-radius:20px;background:var(--vi);display:grid;place-items:center;font:900 48px 'Space Grotesk';color:#fff;font-style:normal}
+.s6 .ck.m i{background:var(--lime);color:var(--ink)}
+.s6 .save{position:absolute;top:1300px;left:80px;right:80px;text-align:center;font:800 36px 'IBM Plex Sans Arabic';color:var(--vi)}
+/* 7 */
+.s7{background:linear-gradient(180deg,#14102B 0%,#2A1A7A 62%,#4B2FD0 100%);color:#fff}
+.s7 .tag{background:var(--lime);color:var(--ink)}
+.s7 .pg{color:#C9C0F5}
+.s7 h2{text-align:center;color:#fff}
+.s7 h2 em{color:var(--lime)}
+.s7 .ring{position:absolute;top:640px;left:50%;width:400px;height:400px;margin-left:-200px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 16px rgba(198,244,50,.25),0 0 80px rgba(198,244,50,.3)}
+.s7 .face{position:absolute;top:14px;left:14px;width:372px;height:372px;border-radius:50%;overflow:hidden;background:var(--ink)}
+.s7 .face img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.s7 .nm{position:absolute;top:1075px;left:0;right:0;text-align:center;font:900 96px/1.15 'Mada',sans-serif}
+.s7 .ds{position:absolute;top:1205px;left:0;right:0;text-align:center;font:700 34px 'IBM Plex Sans Arabic';color:#DAD4F7}
+.s7 .ask{position:absolute;top:1265px;left:60px;right:60px;text-align:center;font:800 40px/1.4 'IBM Plex Sans Arabic';color:var(--lime)}
+.s7 .soc{position:absolute;top:1340px;left:0;right:0;display:flex;justify-content:center}
+.s7 .soc>div{display:flex;gap:26px;align-items:center;padding:12px 30px;border-radius:14px;background:#fff;color:var(--ink);font:700 30px 'IBM Plex Sans Arabic'}
+</style></head><body><section class="slide s1"><div class="tag"><span class="en">ChatGPT</span> · الـ GPTs المخصصة</div>
+<div class="bgp"></div><div class="shade"></div>
+<h1><span class="en" style="font-family:'Space Grotesk'">GPTs</span> تبنيها<br>تتوقف <em>11 ديسمبر</em></h1>
+<div class="lg"><img src="assets/openai.svg" alt=""></div>
+<div class="cal"><div class="tp">ديسمبر</div><div class="dy">11</div><div class="yr">2026</div></div>
+<div class="chip"><span>افحص حسابك قبل الموعد ⏰</span></div>
+<div class="swipe">اسحب ←</div><div class="hbar">{{HANDLES}}</div></section><section class="slide s2"><div class="tag"><span class="en">ChatGPT</span> · الـ GPTs المخصصة</div><div class="pg">2/7</div>
+<h2>وش اللي<br><em>صار؟</em></h2>
+<div class="vis"><div class="tile"><div class="ico">🤖</div><div class="t"><span class="en">GPT</span> مخصص<small>يتوقف 11 ديسمبر</small></div></div><div class="arr">←</div>
+<div class="tile"><div class="ico">🧩</div><div class="t"><span class="en">Plugin</span><small>البديل للمنشئين</small></div></div></div>
+<div class="txt">
+ <div class="big"><span class="en">OpenAI</span> تنهي الـ <span class="en">GPTs</span> وتنقلك لـ<b>الإضافات</b></div>
+ <div class="sm">حسب صفحة OpenAI للأسئلة الشائعة</div>
+</div></section><section class="slide s3"><div class="tag"><span class="en">ChatGPT</span> · الـ GPTs المخصصة</div><div class="pg">3/7</div>
+<h2>وش ينتقل<br><em>وش لا؟</em></h2>
+<div class="vis"><div class="cmp ok"><span class="st">ينتقل</span>
+<div class="li">التعليمات<span>تصير مهارة</span></div><div class="li">ملفات المعرفة<span>تُنسخ كمراجع</span></div></div>
+<div class="cmp no"><span class="st">لا ينتقل</span>
+<div class="li">النموذج<span>تختاره من جديد</span></div><div class="li">الإجراءات والمشاركة<span>حسب تقارير</span></div></div></div>
+<div class="txt">
+ <div class="big">راجع كل شيء <b>بعد النقل</b></div>
+ <div class="sm">الإضافة المنقولة تبدأ خاصة، حسب تقارير</div>
+</div></section><section class="slide s4"><div class="tag"><span class="en">ChatGPT</span> · الـ GPTs المخصصة</div><div class="pg">4/7</div>
+<h2>مثال:<br><em>GPT متجرك</em></h2>
+<div class="vis"><div class="tile"><div class="ico">🛍️</div><div class="t">«مساعد المتجر»<small>تعليمات + ملف أسعار</small></div></div><div class="arr">←</div>
+<div class="tile"><div class="ico">🧩</div><div class="t">إضافة جديدة<small>مهارة + ملف مرجعي</small></div></div></div>
+<div class="txt">
+ <div class="big">نفس الفكرة، <b>بشكل جديد</b></div>
+ <div class="sm">مثال توضيحي</div>
+</div></section><section class="slide s5"><div class="tag"><span class="en">ChatGPT</span> · الـ GPTs المخصصة</div><div class="pg">5/7</div>
+<h2>وين<br><em>أنقلها؟</em></h2>
+<div class="vis"><div class="pc"><span class="lab">قلها كذا</span>
+<div class="stp"><div><b>1</b><span class="en">My GPTs</span></div><div><b>2</b>اختر الـ <span class="en">GPT</span> اللي تبي</div><div><b>3</b><span class="en">Migrate to plugin</span></div></div></div></div>
+<div class="txt">
+ <div class="big">ومن تستخدم <b>GPT غيرك</b>؟</div>
+ <div class="sm">ما تقدر تنقله بنفسك، اطلب البديل من صاحبه</div>
+</div></section><section class="slide s6"><div class="tag"><span class="en">ChatGPT</span> · الـ GPTs المخصصة</div><div class="pg">6/7</div>
+<h2>احفظ<br><em>قبل 11 ديسمبر</em></h2>
+<div class="list">
+ <div class="ck"><i>✓</i>افتح <span class="en">My GPTs</span> وراجع اللي بنيته</div>
+ <div class="ck"><i>✓</i>انسخ التعليمات احتياطاً</div>
+ <div class="ck m"><i>✓</i>اضغط <span class="en">Migrate to plugin</span></div>
+ <div class="ck m"><i>!</i>محادثاتك القديمة تبقى حسب تقارير</div>
+</div>
+<div class="save">اضغط حفظ 🔖 وأرسلها لمن يبني GPTs</div></section><section class="slide s7" data-handles="off"><div class="tag"><span class="en">ChatGPT</span> · الـ GPTs المخصصة</div><div class="pg">7/7</div>
+<h2>أدواتك تتغيّر<br><em>وأنت تسبقها</em></h2>
+<div class="ring"><div class="face"><img src="{{AVATAR}}" alt=""></div></div>
+<div class="nm">علي التميمي</div><div class="ds">كل يوم جديد التقنية يوصلك</div>
+<div class="ask">كم GPT بنيت لحد الحين؟ 👇</div>
+<div class="soc"><div>{{HANDLES}}</div></div></section></body></html>

@@ -1,0 +1,124 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>:root{--ink:#0B2B26;--gr:#12B886;--gr2:#0A8F68;--or:#FF8A3D;--bg:#F1FBF7;--mu:#55706A;--line:#CFE9DF}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;font-family:'IBM Plex Sans Arabic',sans-serif}
+.slide{width:1080px;height:1920px;position:relative;overflow:hidden;direction:rtl;color:var(--ink);background:linear-gradient(180deg,#FFFFFF 0%,var(--bg) 100%)}
+.en{font-family:'Space Grotesk';direction:ltr;unicode-bidi:isolate;font-weight:700}
+.tag{position:absolute;top:252px;right:80px;padding:8px 28px 12px;border-radius:40px;background:var(--ink);color:#fff;font:700 30px 'IBM Plex Sans Arabic';z-index:3}
+.pg{position:absolute;top:262px;left:80px;font:600 30px 'Space Grotesk';color:var(--mu);direction:ltr;z-index:3}
+h2{position:absolute;top:330px;right:80px;left:80px;font:800 110px/1.22 'Changa',sans-serif;z-index:2}
+h2 em{font-style:normal;color:var(--gr2)}
+h2.sh{left:300px}
+.vis{position:absolute;top:620px;left:80px;right:80px;height:460px;display:flex;align-items:center;justify-content:center;gap:22px}
+.txt{position:absolute;top:1105px;left:80px;right:80px;height:290px;display:flex;flex-direction:column;justify-content:center;gap:16px}
+.big{font:700 46px/1.45 'IBM Plex Sans Arabic';text-align:center}
+.big b{color:var(--gr2)}
+.sm{font:500 30px/1.5 'IBM Plex Sans Arabic';text-align:center;color:var(--mu)}
+.card{background:#fff;border-radius:30px;box-shadow:0 14px 34px rgba(11,43,38,.1);border:3px solid var(--ink)}
+.rows{display:flex;flex-direction:column;gap:16px;width:100%}
+.it{display:flex;align-items:center;gap:22px;padding:16px 28px 20px;font:700 40px/1.35 'IBM Plex Sans Arabic'}
+.it .n{flex:none;width:64px;height:64px;border-radius:50%;background:var(--gr);color:#fff;display:grid;place-items:center;font:700 36px 'Space Grotesk'}
+.it b{color:var(--gr2)}
+.r3{gap:22px}.r3 .it{padding:28px 30px 32px;font-size:44px}.r3 .it .n{width:74px;height:74px;font-size:40px}
+.logo{position:absolute;top:352px;left:80px;width:200px;height:200px;border-radius:48px;background:#fff;border:3px solid var(--ink);display:grid;place-items:center;box-shadow:0 14px 30px rgba(11,43,38,.15);z-index:3}
+.logo svg{width:120px;height:120px}
+.see{background:#fff;border:3px dashed var(--ink);border-radius:26px;padding:18px 28px 24px;text-align:center;font:700 40px/1.45 'IBM Plex Sans Arabic'}
+.see span{display:inline-block;background:var(--gr);color:#fff;border-radius:14px;padding:0 18px 6px;margin-left:10px;font-size:32px}
+/* why */
+.why{flex:1;height:430px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;padding:0 18px}
+.why .ico{font-size:110px;line-height:1}
+.why .t{font:700 42px/1.35 'IBM Plex Sans Arabic'}
+.why .d{font:600 32px/1.4 'IBM Plex Sans Arabic';color:var(--mu)}
+.neq{align-self:center;font:700 80px 'Space Grotesk';color:var(--or)}
+/* phone mock */
+.phone{flex:none;width:250px;height:450px;border-radius:44px;background:var(--ink);padding:14px;position:relative;box-shadow:0 20px 40px rgba(11,43,38,.3)}
+.phone .sc{width:100%;height:100%;border-radius:32px;background:#fff;position:relative;overflow:hidden;padding:54px 44px 0}
+.phone .sc i{display:block;height:16px;border-radius:8px;background:#DDEBE6;margin-bottom:18px}
+.phone .sc i:nth-child(3n){width:70%}
+.phone .dot{position:absolute;width:18px;height:18px;border-radius:50%;background:var(--ink)}
+.exp{flex:1;display:flex;flex-direction:column;gap:18px}
+.exp div{background:#fff;border:3px solid var(--ink);border-radius:24px;padding:20px 26px 24px;font:700 38px/1.4 'IBM Plex Sans Arabic'}
+.exp div b{color:var(--gr2)}
+/* 1 */
+.s1{background:radial-gradient(100% 60% at 50% 55%,#2BD4A0 0%,var(--gr) 55%,#087A58 100%);color:#fff}
+.s1 .tag{background:var(--ink);color:#fff}
+.s1 .pg{color:#D5F5EA}
+.s1 h1{position:absolute;top:330px;right:80px;left:40px;font:800 118px/1.2 'Changa',sans-serif}
+.s1 h1 em{font-style:normal;background:var(--ink);color:#fff;padding:0 22px 8px;border-radius:22px;display:inline-block;line-height:1.25}
+.s1 .ph{position:absolute;top:790px;left:100px;right:100px;height:500px;border-radius:50px;overflow:hidden;box-shadow:0 30px 60px rgba(3,50,36,.5);transform:rotate(-3deg);border:8px solid #fff}
+.s1 .ph img{width:100%;height:100%;object-fit:cover;object-position:18% 70%}
+.s1 .em{position:absolute;top:740px;left:70px;z-index:3;font-size:150px;line-height:1;transform:rotate(-12deg);filter:drop-shadow(0 12px 20px rgba(0,0,0,.35))}
+.s1 .chip{position:absolute;top:1324px;left:0;right:0;text-align:center;z-index:4}
+.s1 .chip span{display:inline-block;padding:6px 36px 12px;border-radius:30px;background:#fff;color:var(--ink);font:700 38px 'IBM Plex Sans Arabic'}
+.s1 .swipe{position:absolute;top:1404px;left:80px;padding:8px 24px 12px;border-radius:30px;background:var(--ink);font:700 32px/1 'IBM Plex Sans Arabic';color:#fff}
+.s1 .hbar{position:absolute;top:1404px;right:80px;display:flex;gap:26px;align-items:center;padding:12px 28px;border-radius:14px;background:#fff;color:var(--ink);font:600 28px 'IBM Plex Sans Arabic'}
+/* 7 */
+.s7{background:radial-gradient(100% 60% at 50% 45%,#2BD4A0 0%,var(--gr) 55%,#066A4C 100%);color:#fff}
+.s7 .pg{color:#D5F5EA}
+.s7 h2{text-align:center;color:#fff}
+.s7 h2 em{color:var(--ink)}
+.s7 .ring{position:absolute;top:640px;left:50%;width:400px;height:400px;margin-left:-200px;border-radius:50%;background:#fff;box-shadow:0 0 0 14px var(--ink)}
+.s7 .face{position:absolute;top:14px;left:14px;width:372px;height:372px;border-radius:50%;overflow:hidden;background:var(--ink)}
+.s7 .face img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.s7 .nm{position:absolute;top:1068px;left:0;right:0;text-align:center;font:800 96px/1.25 'Changa',sans-serif}
+.s7 .ds{position:absolute;top:1205px;left:0;right:0;text-align:center;font:600 34px 'IBM Plex Sans Arabic';color:#E3FAF2}
+.s7 .ask{position:absolute;top:1268px;left:60px;right:60px;text-align:center;font:700 42px/1.45 'IBM Plex Sans Arabic';color:var(--ink)}
+.s7 .soc{position:absolute;top:1345px;left:0;right:0;display:flex;justify-content:center}
+.s7 .soc>div{display:flex;gap:26px;align-items:center;padding:12px 30px;border-radius:14px;background:#fff;color:var(--ink);font:600 30px 'IBM Plex Sans Arabic'}
+.see span.en{display:inline;background:none;color:var(--gr2);padding:0;margin:0;font-size:inherit;border-radius:0}
+</style></head><body><section class="slide s1"><div class="tag">تقنية · دوخة السيارة</div>
+<h1>تدوخ من جوالك<br><em>في السيارة؟</em></h1>
+<div class="em">😵‍💫</div>
+<div class="ph"><img src="assets/road.jpg" alt=""></div>
+<div class="chip"><span>جوالك فيه حل · وأغلب الناس ما تعرفه</span></div>
+<div class="swipe">اسحب ←</div><div class="hbar">{{HANDLES}}</div></section><section class="slide s2"><div class="tag">تقنية · دوخة السيارة</div><div class="pg">2/7</div>
+<h2>ليش<br><em>تدوخ أصلاً؟</em></h2>
+<div class="vis"><div class="card why"><div class="ico">👀</div><div class="t">عينك</div><div class="d">تشوف شاشة ثابتة</div></div>
+<div class="neq">≠</div>
+<div class="card why"><div class="ico">🚗</div><div class="t">جسمك</div><div class="d">يحس بحركة السيارة</div></div></div>
+<div class="txt">
+ <div class="big">التعارض بينهم هو اللي <b>يدوّخك</b></div>
+ <div class="sm">تبسيط للفكرة اللي بُنيت عليها الميزة</div>
+</div></section><section class="slide s3"><div class="tag">تقنية · دوخة السيارة</div><div class="pg">3/7</div>
+<h2>وش<br><em>الحل؟</em></h2>
+<div class="vis"><div class="phone"><div class="sc"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><span class="dot" style="left:26px;top:70px"></span><span class="dot" style="left:26px;top:150px"></span><span class="dot" style="left:26px;top:230px"></span><span class="dot" style="left:26px;top:310px"></span><span class="dot" style="left:26px;top:390px"></span><span class="dot" style="left:206px;top:70px"></span><span class="dot" style="left:206px;top:150px"></span><span class="dot" style="left:206px;top:230px"></span><span class="dot" style="left:206px;top:310px"></span><span class="dot" style="left:206px;top:390px"></span></div></div>
+<div class="exp"><div>نقاط صغيرة على <b>أطراف الشاشة</b></div><div>تتحرك مع <b>حركة السيارة</b></div><div>فتتوافق عينك مع <b>جسمك</b></div></div></div>
+<div class="txt">
+ <div class="big">ميزة جاهزة في <b>آيفون وأندرويد</b></div>
+ <div class="sm">رسم توضيحي وليس لقطة من الجوال</div>
+</div></section><section class="slide s4"><div class="tag">تقنية · دوخة السيارة</div><div class="pg">4/7</div>
+<div class="logo"><svg fill="#111111" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg></div>
+<h2 class="sh">في<br><em>الآيفون</em></h2>
+<div class="vis"><div class="rows">
+<div class="card it"><span class="n">1</span><span>افتح <b class="en">Settings</b></span></div>
+<div class="card it"><span class="n">2</span><span>ادخل <b class="en">Accessibility</b></span></div>
+<div class="card it"><span class="n">3</span><span>اختر <b class="en">Motion</b></span></div>
+<div class="card it"><span class="n">4</span><span>شغّل <b class="en">Show Vehicle Motion Cues</b></span></div></div></div>
+<div class="txt">
+ <div class="see"><span>نصيحة</span>اختر التشغيل التلقائي في السيارة</div>
+ <div class="sm">تحتاج <span class="en">iOS 18</span> أو أحدث</div>
+</div></section><section class="slide s5"><div class="tag">تقنية · دوخة السيارة</div><div class="pg">5/7</div>
+<div class="logo"><svg fill="#34A853" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.4395 5.5586c-.675 1.1664-1.352 2.3318-2.0274 3.498-.0366-.0155-.0742-.0286-.1113-.043-1.8249-.6957-3.484-.8-4.42-.787-1.8551.0185-3.3544.4643-4.2597.8203-.084-.1494-1.7526-3.021-2.0215-3.4864a1.1451 1.1451 0 0 0-.1406-.1914c-.3312-.364-.9054-.4859-1.379-.203-.475.282-.7136.9361-.3886 1.5019 1.9466 3.3696-.0966-.2158 1.9473 3.3593.0172.031-.4946.2642-1.3926 1.0177C2.8987 12.176.452 14.772 0 18.9902h24c-.119-1.1108-.3686-2.099-.7461-3.0683-.7438-1.9118-1.8435-3.2928-2.7402-4.1836a12.1048 12.1048 0 0 0-2.1309-1.6875c.6594-1.122 1.312-2.2559 1.9649-3.3848.2077-.3615.1886-.7956-.0079-1.1191a1.1001 1.1001 0 0 0-.8515-.5332c-.5225-.0536-.9392.3128-1.0488.5449zm-.0391 8.461c.3944.5926.324 1.3306-.1563 1.6503-.4799.3197-1.188.0985-1.582-.4941-.3944-.5927-.324-1.3307.1563-1.6504.4727-.315 1.1812-.1086 1.582.4941zM7.207 13.5273c.4803.3197.5506 1.0577.1563 1.6504-.394.5926-1.1038.8138-1.584.4941-.48-.3197-.5503-1.0577-.1563-1.6504.4008-.6021 1.1087-.8106 1.584-.4941z"/></svg></div>
+<h2 class="sh">في<br><em>الأندرويد</em></h2>
+<div class="vis"><div class="rows r3">
+<div class="card it"><span class="n">1</span><span>افتح <b class="en">Settings</b></span></div>
+<div class="card it"><span class="n">2</span><span>ابحث عن <b class="en">Motion Assist</b></span></div>
+<div class="card it"><span class="n">3</span><span>شغّلها وأضفها للإعدادات السريعة</span></div></div></div>
+<div class="txt">
+ <div class="see"><span>انتبه</span>تحتاج <span class="en">Android 17</span> وتوصل تدريجياً</div>
+ <div class="sm">بدأت على بكسل وتتوسع لباقي الأجهزة</div>
+</div></section><section class="slide s6"><div class="tag">تقنية · دوخة السيارة</div><div class="pg">6/7</div>
+<h2>احفظها<br><em>قبل الطلعة</em></h2>
+<div class="vis"><div class="rows">
+<div class="card it"><span class="n">✓</span><span>فعّلها قبل ما تركب السيارة</span></div>
+<div class="card it"><span class="n">✓</span><span>اختر التشغيل التلقائي</span></div>
+<div class="card it"><span class="n">✓</span><span>للراكب فقط، مو للسائق</span></div>
+<div class="card it"><span class="n">!</span><span>تخفف الدوخة، مو علاج لها</span></div></div></div>
+<div class="txt">
+ <div class="big">ما لقيتها؟ <b>حدّث جوالك</b> أول</div>
+ <div class="sm">اضغط حفظ 🔖 وأرسلها لمن يدوخ بالسيارة</div>
+</div></section><section class="slide s7" data-handles="off"><div class="tag">تقنية · دوخة السيارة</div><div class="pg">7/7</div>
+<h2>سفرة<br><em>بدون دوخة</em></h2>
+<div class="ring"><div class="face"><img src="{{AVATAR}}" alt=""></div></div>
+<div class="nm">علي التميمي</div><div class="ds">كل يوم جديد التقنية يوصلك</div>
+<div class="ask">مين يدوخ بالسيارة؟ منشنه 👇</div>
+<div class="soc"><div>{{HANDLES}}</div></div></section></body></html>
